@@ -377,3 +377,24 @@ def test_conectar_no_reintenta_si_el_primer_intento_ya_conecta(monkeypatch):
 
     assert len(intentos) == 1
     assert dormido == []
+
+
+def test_sell_no_manda_la_orden_si_la_cuenta_no_tiene_las_acciones():
+    ib = _IBFalso(_TradeFalso("Filled", avg_fill_price=50.0), posiciones=[])
+    with pytest.raises(ibkr_adapter.OrdenNoLlenada, match="no se vende en corto"):
+        ibkr_adapter.ejecutar_orden_mercado(ib, "KO", "SELL", 2)
+    assert ib._orden_colocada is False
+
+
+def test_sell_no_manda_la_orden_si_la_cuenta_tiene_menos_acciones_de_las_pedidas():
+    ib = _IBFalso(_TradeFalso("Filled", avg_fill_price=50.0), posiciones=[_PosicionFalsa("KO", 1)])
+    with pytest.raises(ibkr_adapter.OrdenNoLlenada):
+        ibkr_adapter.ejecutar_orden_mercado(ib, "KO", "SELL", 2)
+    assert ib._orden_colocada is False
+
+
+def test_sell_con_posicion_suficiente_si_manda_la_orden():
+    ib = _IBFalso(_TradeFalso("Filled", avg_fill_price=50.0), posiciones=[_PosicionFalsa("KO", 2)])
+    fill = ibkr_adapter.ejecutar_orden_mercado(ib, "KO", "SELL", 2)
+    assert ib._orden_colocada is True
+    assert fill.precio_promedio == 50.0

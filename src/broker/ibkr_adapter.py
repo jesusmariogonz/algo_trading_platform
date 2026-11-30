@@ -198,6 +198,16 @@ def ejecutar_orden_mercado(ib: IB, symbol: str, accion: str, shares: int) -> Fil
 
     shares_antes = posiciones_reales(ib).get(symbol, 0)
 
+    # Nunca vender más de lo que la cuenta tiene: una orden anterior que
+    # quedó en cola (PreSubmitted fuera de horario) puede llenarse sola a la
+    # apertura, y un reintento del motor la duplicaría y dejaría la cuenta
+    # en corto (DBC/XYZ 18-nov, MRK/XLV 19-nov).
+    if accion == "SELL" and shares_antes < shares:
+        raise OrdenNoLlenada(
+            f"{symbol} SELL {shares}: la cuenta tiene {shares_antes}, no se vende en corto "
+            "(¿una orden anterior en cola ya se llenó?)"
+        )
+
     orden = MarketOrder(accion, shares)
     # Si `tif` se deja vacío, TWS aplica el default de su "order
     # preset" y manda el aviso Error 10349 ("Order TIF was set to DAY
