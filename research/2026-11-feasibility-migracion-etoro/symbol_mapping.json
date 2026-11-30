@@ -1,0 +1,1722 @@
+{
+  "generated_at": "2026-11-30",
+  "fuente": "mcp__etoro__get-instruments-overview (conector OAuth de solo lectura, cuenta real jesusmariogonz)",
+  "universo_size": 143,
+  "nota": "Colisiones de ticker encontradas: el símbolo tal cual coincide con un token cripto en eToro para T, S, ABT, CVX, W. Se corrige con sufijo .US. DBC (Invesco DB Commodity Index) no existe en eToro; se usa PDBC (Invesco Optimum Yield Diversified Commodity Strategy) como sustituto MÁS CERCANO, no idéntico.",
+  "mappings": [
+    {
+      "symbol": "AAPL",
+      "etoro_symbol": "AAPL",
+      "etoro_instrument_id": 1001,
+      "etoro_name": "Apple",
+      "spread_pct_2026_11_30": 0.0751,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ABBV",
+      "etoro_symbol": "ABBV",
+      "etoro_instrument_id": 1452,
+      "etoro_name": "AbbVie Inc",
+      "spread_pct_2026_11_30": 1.3003,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ABT",
+      "etoro_symbol": "ABT.US",
+      "etoro_instrument_id": 1552,
+      "etoro_name": "Abbott Laboratories",
+      "spread_pct_2026_11_30": 0.0278,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "COLLISION_FIXED"
+    },
+    {
+      "symbol": "ADBE",
+      "etoro_symbol": "ADBE",
+      "etoro_instrument_id": 1126,
+      "etoro_name": "Adobe Systems Inc",
+      "spread_pct_2026_11_30": 0.6549,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "AFRM",
+      "etoro_symbol": "AFRM",
+      "etoro_instrument_id": 8108,
+      "etoro_name": "Affirm",
+      "spread_pct_2026_11_30": 1.6287,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "AGG",
+      "etoro_symbol": "AGG",
+      "etoro_instrument_id": 3140,
+      "etoro_name": "iShares Core U.S. Aggregate Bond ETF",
+      "spread_pct_2026_11_30": 0.0104,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "AI",
+      "etoro_symbol": "AI",
+      "etoro_instrument_id": 8954,
+      "etoro_name": "C3.ai Inc.",
+      "spread_pct_2026_11_30": 0.0978,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "AMD",
+      "etoro_symbol": "AMD",
+      "etoro_instrument_id": 1832,
+      "etoro_name": "Advanced Micro Devices Inc",
+      "spread_pct_2026_11_30": 0.1283,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "AMZN",
+      "etoro_symbol": "AMZN",
+      "etoro_instrument_id": 1005,
+      "etoro_name": "Amazon.com Inc",
+      "spread_pct_2026_11_30": 0.0464,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ASAN",
+      "etoro_symbol": "ASAN",
+      "etoro_instrument_id": 7993,
+      "etoro_name": "Asana",
+      "spread_pct_2026_11_30": 0.1,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "AVGO",
+      "etoro_symbol": "AVGO",
+      "etoro_instrument_id": 4236,
+      "etoro_name": "Broadcom Inc",
+      "spread_pct_2026_11_30": 0.1699,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "AXP",
+      "etoro_symbol": "AXP",
+      "etoro_instrument_id": 1009,
+      "etoro_name": "American Express CO",
+      "spread_pct_2026_11_30": 1.5219,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "BA",
+      "etoro_symbol": "BA",
+      "etoro_instrument_id": 1010,
+      "etoro_name": "Boeing",
+      "spread_pct_2026_11_30": 1.0881,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "BAC",
+      "etoro_symbol": "BAC",
+      "etoro_instrument_id": 1011,
+      "etoro_name": "Bank of America Corp",
+      "spread_pct_2026_11_30": 0.2634,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "BILL",
+      "etoro_symbol": "BILL",
+      "etoro_instrument_id": 5375,
+      "etoro_name": "BILL Holdings Inc",
+      "spread_pct_2026_11_30": 0.0162,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "C",
+      "etoro_symbol": "C",
+      "etoro_instrument_id": 1037,
+      "etoro_name": "Citigroup",
+      "spread_pct_2026_11_30": 1.2286,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CARG",
+      "etoro_symbol": "CARG",
+      "etoro_instrument_id": 6395,
+      "etoro_name": "Cargurus Inc",
+      "spread_pct_2026_11_30": 0.1813,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CAT",
+      "etoro_symbol": "CAT",
+      "etoro_instrument_id": 1012,
+      "etoro_name": "Caterpillar",
+      "spread_pct_2026_11_30": 2.1572,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CELH",
+      "etoro_symbol": "CELH",
+      "etoro_instrument_id": 8925,
+      "etoro_name": "Celsius Holdings Inc.",
+      "spread_pct_2026_11_30": 0.0661,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CHWY",
+      "etoro_symbol": "CHWY",
+      "etoro_instrument_id": 5505,
+      "etoro_name": "Chewy",
+      "spread_pct_2026_11_30": 0.049,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "COIN",
+      "etoro_symbol": "COIN",
+      "etoro_instrument_id": 6168,
+      "etoro_name": "Coinbase Global Inc",
+      "spread_pct_2026_11_30": 0.2957,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "COST",
+      "etoro_symbol": "COST",
+      "etoro_instrument_id": 1461,
+      "etoro_name": "Costco Wholesale Corp",
+      "spread_pct_2026_11_30": 0.685,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CRM",
+      "etoro_symbol": "CRM",
+      "etoro_instrument_id": 1839,
+      "etoro_name": "Salesforce Inc",
+      "spread_pct_2026_11_30": 0.707,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CRWD",
+      "etoro_symbol": "CRWD",
+      "etoro_instrument_id": 5506,
+      "etoro_name": "Crowdstrike Holdings",
+      "spread_pct_2026_11_30": 0.6998,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CSCO",
+      "etoro_symbol": "CSCO",
+      "etoro_instrument_id": 1013,
+      "etoro_name": "Cisco Systems Inc",
+      "spread_pct_2026_11_30": 0.4793,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CVNA",
+      "etoro_symbol": "CVNA",
+      "etoro_instrument_id": 4404,
+      "etoro_name": "Carvana Co",
+      "spread_pct_2026_11_30": 1.8368,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "CVX",
+      "etoro_symbol": "CVX.US",
+      "etoro_instrument_id": 1014,
+      "etoro_name": "Chevron",
+      "spread_pct_2026_11_30": 1.5752,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "COLLISION_FIXED"
+    },
+    {
+      "symbol": "DBC",
+      "etoro_symbol": "PDBC",
+      "etoro_instrument_id": 1099,
+      "etoro_name": "Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF ",
+      "spread_pct_2026_11_30": 0.0568,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "SUBSTITUTE_NOT_IDENTICAL"
+    },
+    {
+      "symbol": "DDOG",
+      "etoro_symbol": "DDOG",
+      "etoro_instrument_id": 6414,
+      "etoro_name": "Datadog Inc",
+      "spread_pct_2026_11_30": 1.4221,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "DE",
+      "etoro_symbol": "DE",
+      "etoro_instrument_id": 1526,
+      "etoro_name": "Deere & Co",
+      "spread_pct_2026_11_30": 0.1221,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "DIA",
+      "etoro_symbol": "DIA",
+      "etoro_instrument_id": 100580,
+      "etoro_name": "DIA",
+      "spread_pct_2026_11_30": 0.3413,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "DIS",
+      "etoro_symbol": "DIS",
+      "etoro_instrument_id": 1016,
+      "etoro_name": "Walt Disney",
+      "spread_pct_2026_11_30": 0.9609,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "DKNG",
+      "etoro_symbol": "DKNG",
+      "etoro_instrument_id": 7990,
+      "etoro_name": "Draftkings Inc",
+      "spread_pct_2026_11_30": 1.1099,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "DOCU",
+      "etoro_symbol": "DOCU",
+      "etoro_instrument_id": 4398,
+      "etoro_name": "DocuSign Inc",
+      "spread_pct_2026_11_30": 0.1856,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "DUK",
+      "etoro_symbol": "DUK",
+      "etoro_instrument_id": 1541,
+      "etoro_name": "Duke Energy Corp",
+      "spread_pct_2026_11_30": 0.0303,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "EEM",
+      "etoro_symbol": "EEM",
+      "etoro_instrument_id": 3001,
+      "etoro_name": "iShares MSCI Emerging Markets ETF",
+      "spread_pct_2026_11_30": 0.0172,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "EFA",
+      "etoro_symbol": "EFA",
+      "etoro_instrument_id": 3009,
+      "etoro_name": "iShares MSCI EAFE ETF",
+      "spread_pct_2026_11_30": 0.0099,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "EMB",
+      "etoro_symbol": "EMB",
+      "etoro_instrument_id": 4334,
+      "etoro_name": "iShares J.P. Morgan USD Emerging Markets Bond ETF",
+      "spread_pct_2026_11_30": 0.0219,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "EMR",
+      "etoro_symbol": "EMR",
+      "etoro_instrument_id": 1544,
+      "etoro_name": "Emerson Electric Co",
+      "spread_pct_2026_11_30": 0.0739,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ETN",
+      "etoro_symbol": "ETN",
+      "etoro_instrument_id": 4273,
+      "etoro_name": "Eaton Corp PLC",
+      "spread_pct_2026_11_30": 2.9262,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ETSY",
+      "etoro_symbol": "ETSY",
+      "etoro_instrument_id": 1159,
+      "etoro_name": "Etsy Inc",
+      "spread_pct_2026_11_30": 0.2508,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "EWJ",
+      "etoro_symbol": "EWJ",
+      "etoro_instrument_id": 3003,
+      "etoro_name": "Ishares MSCI JAPAN ETF",
+      "spread_pct_2026_11_30": 0.0112,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "FUBO",
+      "etoro_symbol": "FUBO",
+      "etoro_instrument_id": 9024,
+      "etoro_name": "FuboTV Inc",
+      "spread_pct_2026_11_30": 0.1908,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "FVRR",
+      "etoro_symbol": "FVRR",
+      "etoro_instrument_id": 5503,
+      "etoro_name": "Fiverr International ",
+      "spread_pct_2026_11_30": 1.6949,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "FXI",
+      "etoro_symbol": "FXI",
+      "etoro_instrument_id": 3010,
+      "etoro_name": "iShares China Large-Cap ETF",
+      "spread_pct_2026_11_30": 0.0313,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "GE",
+      "etoro_symbol": "GE",
+      "etoro_instrument_id": 1017,
+      "etoro_name": "General Electric Co",
+      "spread_pct_2026_11_30": 1.8364,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "GLD",
+      "etoro_symbol": "GLD",
+      "etoro_instrument_id": 3025,
+      "etoro_name": "SPDR Gold",
+      "spread_pct_2026_11_30": 0.0713,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "GOOGL",
+      "etoro_symbol": "GOOGL",
+      "etoro_instrument_id": 6434,
+      "etoro_name": "Alphabet Inc Class A",
+      "spread_pct_2026_11_30": 0.0537,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "GS",
+      "etoro_symbol": "GS",
+      "etoro_instrument_id": 1467,
+      "etoro_name": "Goldman Sachs Group Inc",
+      "spread_pct_2026_11_30": 1.806,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "HD",
+      "etoro_symbol": "HD",
+      "etoro_instrument_id": 1018,
+      "etoro_name": "Home Depot Inc",
+      "spread_pct_2026_11_30": 1.2656,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "HON",
+      "etoro_symbol": "HON",
+      "etoro_instrument_id": 1469,
+      "etoro_name": "Honeywell International Inc",
+      "spread_pct_2026_11_30": 0.0831,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "HOOD",
+      "etoro_symbol": "HOOD",
+      "etoro_instrument_id": 9272,
+      "etoro_name": "Robinhood Markets Inc.",
+      "spread_pct_2026_11_30": 0.2879,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "HYG",
+      "etoro_symbol": "HYG",
+      "etoro_instrument_id": 3023,
+      "etoro_name": "Iboxx $ High Yield Corporate Bd Ishares",
+      "spread_pct_2026_11_30": 0.0131,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "IBM",
+      "etoro_symbol": "IBM",
+      "etoro_instrument_id": 1020,
+      "etoro_name": "International Business Machines Corporation (IBM)",
+      "spread_pct_2026_11_30": 1.0028,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "IJH",
+      "etoro_symbol": "IJH",
+      "etoro_instrument_id": 3142,
+      "etoro_name": "iShares Core S&P Mid-Cap ETF",
+      "spread_pct_2026_11_30": 0.0138,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "IJR",
+      "etoro_symbol": "IJR",
+      "etoro_instrument_id": 3143,
+      "etoro_name": "iShares Core S&P Small-Cap ETF",
+      "spread_pct_2026_11_30": 0.0144,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "INTC",
+      "etoro_symbol": "INTC",
+      "etoro_instrument_id": 1021,
+      "etoro_name": "Intel",
+      "spread_pct_2026_11_30": 0.0682,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "IONQ",
+      "etoro_symbol": "IONQ",
+      "etoro_instrument_id": 9425,
+      "etoro_name": "IONQ Inc",
+      "spread_pct_2026_11_30": 0.0778,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "IWM",
+      "etoro_symbol": "IWM",
+      "etoro_instrument_id": 3005,
+      "etoro_name": "Ishares Russell 2000 ETF",
+      "spread_pct_2026_11_30": 0.0037,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "JNJ",
+      "etoro_symbol": "JNJ",
+      "etoro_instrument_id": 1022,
+      "etoro_name": "Johnson & Johnson",
+      "spread_pct_2026_11_30": 1.119,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "JPM",
+      "etoro_symbol": "JPM",
+      "etoro_instrument_id": 1023,
+      "etoro_name": "JPMorgan Chase & Co",
+      "spread_pct_2026_11_30": 0.1508,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "KO",
+      "etoro_symbol": "KO",
+      "etoro_instrument_id": 1024,
+      "etoro_name": "Coca-Cola",
+      "spread_pct_2026_11_30": 0.1948,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "LLY",
+      "etoro_symbol": "LLY",
+      "etoro_instrument_id": 1567,
+      "etoro_name": "Eli Lilly & Co",
+      "spread_pct_2026_11_30": 0.2514,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "LMT",
+      "etoro_symbol": "LMT",
+      "etoro_instrument_id": 1136,
+      "etoro_name": "Lockheed Martin Corporation",
+      "spread_pct_2026_11_30": 0.0396,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "LOW",
+      "etoro_symbol": "LOW",
+      "etoro_instrument_id": 1474,
+      "etoro_name": "Lowe's Companies Inc",
+      "spread_pct_2026_11_30": 0.1267,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "LQD",
+      "etoro_symbol": "LQD",
+      "etoro_instrument_id": 3124,
+      "etoro_name": "iShares iBoxx $ Investment Grade Corporate Bond ETF",
+      "spread_pct_2026_11_30": 0.0192,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "LYFT",
+      "etoro_symbol": "LYFT",
+      "etoro_instrument_id": 1183,
+      "etoro_name": "LYFT Inc",
+      "spread_pct_2026_11_30": 0.056,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MA",
+      "etoro_symbol": "MA",
+      "etoro_instrument_id": 1041,
+      "etoro_name": "Mastercard",
+      "spread_pct_2026_11_30": 1.1852,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MARA",
+      "etoro_symbol": "MARA",
+      "etoro_instrument_id": 6244,
+      "etoro_name": "Marathon Digital Holdings Inc.",
+      "spread_pct_2026_11_30": 0.5245,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MCD",
+      "etoro_symbol": "MCD",
+      "etoro_instrument_id": 1025,
+      "etoro_name": "McDonald's",
+      "spread_pct_2026_11_30": 1.2137,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "META",
+      "etoro_symbol": "META",
+      "etoro_instrument_id": 1003,
+      "etoro_name": "Meta Platforms Inc",
+      "spread_pct_2026_11_30": 0.2386,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MMM",
+      "etoro_symbol": "MMM",
+      "etoro_instrument_id": 1026,
+      "etoro_name": "3M",
+      "spread_pct_2026_11_30": 0.068,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MRK",
+      "etoro_symbol": "MRK",
+      "etoro_instrument_id": 1027,
+      "etoro_name": "Merck & Co.",
+      "spread_pct_2026_11_30": 1.1657,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MS",
+      "etoro_symbol": "MS",
+      "etoro_instrument_id": 1976,
+      "etoro_name": "Morgan Stanley",
+      "spread_pct_2026_11_30": 0.0819,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MSFT",
+      "etoro_symbol": "MSFT",
+      "etoro_instrument_id": 1004,
+      "etoro_name": "Microsoft",
+      "spread_pct_2026_11_30": 0.1734,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "MUB",
+      "etoro_symbol": "MUB",
+      "etoro_instrument_id": 4494,
+      "etoro_name": "iShares National Muni Bond ETF",
+      "spread_pct_2026_11_30": 0.0096,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "NEE",
+      "etoro_symbol": "NEE",
+      "etoro_instrument_id": 1594,
+      "etoro_name": "NextEra Energy Inc",
+      "spread_pct_2026_11_30": 1.3793,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "NET",
+      "etoro_symbol": "NET",
+      "etoro_instrument_id": 5712,
+      "etoro_name": "Cloudflare",
+      "spread_pct_2026_11_30": 0.2493,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "NFLX",
+      "etoro_symbol": "NFLX",
+      "etoro_instrument_id": 1127,
+      "etoro_name": "Netflix, Inc.",
+      "spread_pct_2026_11_30": 0.1472,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "NKE",
+      "etoro_symbol": "NKE",
+      "etoro_instrument_id": 1042,
+      "etoro_name": "NIKE",
+      "spread_pct_2026_11_30": 0.1603,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "NVDA",
+      "etoro_symbol": "NVDA",
+      "etoro_instrument_id": 1137,
+      "etoro_name": "NVIDIA Corporation",
+      "spread_pct_2026_11_30": 0.0465,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "OKTA",
+      "etoro_symbol": "OKTA",
+      "etoro_instrument_id": 4389,
+      "etoro_name": "Okta Inc",
+      "spread_pct_2026_11_30": 0.0963,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "OPEN",
+      "etoro_symbol": "OPEN",
+      "etoro_instrument_id": 8859,
+      "etoro_name": "Opendoor Technologies Inc",
+      "spread_pct_2026_11_30": 1.5748,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ORCL",
+      "etoro_symbol": "ORCL",
+      "etoro_instrument_id": 1135,
+      "etoro_name": "Oracle Corporation",
+      "spread_pct_2026_11_30": 0.2654,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PATH",
+      "etoro_symbol": "PATH",
+      "etoro_instrument_id": 6921,
+      "etoro_name": "UiPath Inc.",
+      "spread_pct_2026_11_30": 0.0789,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PENN",
+      "etoro_symbol": "PENN",
+      "etoro_instrument_id": 6038,
+      "etoro_name": "Penn National Gaming Inc",
+      "spread_pct_2026_11_30": 0.0517,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PEP",
+      "etoro_symbol": "PEP",
+      "etoro_instrument_id": 1043,
+      "etoro_name": "PepsiCo",
+      "spread_pct_2026_11_30": 1.3475,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PFE",
+      "etoro_symbol": "PFE",
+      "etoro_instrument_id": 1028,
+      "etoro_name": "Pfizer",
+      "spread_pct_2026_11_30": 0.349,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PG",
+      "etoro_symbol": "PG",
+      "etoro_instrument_id": 1029,
+      "etoro_name": "Procter & Gamble Co",
+      "spread_pct_2026_11_30": 1.2666,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PINS",
+      "etoro_symbol": "PINS",
+      "etoro_instrument_id": 1184,
+      "etoro_name": "Pinterest Inc",
+      "spread_pct_2026_11_30": 0.0491,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PLTR",
+      "etoro_symbol": "PLTR",
+      "etoro_instrument_id": 7991,
+      "etoro_name": "Palantir Technologies Inc.",
+      "spread_pct_2026_11_30": 0.2293,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PTON",
+      "etoro_symbol": "PTON",
+      "etoro_instrument_id": 5714,
+      "etoro_name": "Peloton Interactive",
+      "spread_pct_2026_11_30": 0.1779,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "PYPL",
+      "etoro_symbol": "PYPL",
+      "etoro_instrument_id": 1484,
+      "etoro_name": "PayPal Holdings",
+      "spread_pct_2026_11_30": 1.7333,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "QCOM",
+      "etoro_symbol": "QCOM",
+      "etoro_instrument_id": 1485,
+      "etoro_name": "Qualcomm Inc",
+      "spread_pct_2026_11_30": 0.3299,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "QQQ",
+      "etoro_symbol": "QQQ",
+      "etoro_instrument_id": 3006,
+      "etoro_name": "Invesco QQQ",
+      "spread_pct_2026_11_30": 0.0107,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "RBLX",
+      "etoro_symbol": "RBLX",
+      "etoro_instrument_id": 6916,
+      "etoro_name": "Roblox Corp.",
+      "spread_pct_2026_11_30": 0.0523,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "RIVN",
+      "etoro_symbol": "RIVN",
+      "etoro_instrument_id": 9287,
+      "etoro_name": "Rivian Automotive",
+      "spread_pct_2026_11_30": 0.7287,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ROKU",
+      "etoro_symbol": "ROKU",
+      "etoro_instrument_id": 4409,
+      "etoro_name": "Roku Inc",
+      "spread_pct_2026_11_30": 0.0062,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "RTX",
+      "etoro_symbol": "RTX",
+      "etoro_instrument_id": 1033,
+      "etoro_name": "Raytheon-Technologies",
+      "spread_pct_2026_11_30": 2.1647,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "S",
+      "etoro_symbol": "S.US",
+      "etoro_instrument_id": 9279,
+      "etoro_name": "SentinelOne Inc.",
+      "spread_pct_2026_11_30": 0.0789,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "COLLISION_FIXED"
+    },
+    {
+      "symbol": "SBUX",
+      "etoro_symbol": "SBUX",
+      "etoro_instrument_id": 1142,
+      "etoro_name": "Starbucks Corp",
+      "spread_pct_2026_11_30": 0.0368,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SCZ",
+      "etoro_symbol": "SCZ",
+      "etoro_instrument_id": 1094,
+      "etoro_name": "iShares MSCI EAFE Small-Cap ETF",
+      "spread_pct_2026_11_30": 0.2362,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SHOP",
+      "etoro_symbol": "SHOP",
+      "etoro_instrument_id": 4148,
+      "etoro_name": "Shopify Inc.",
+      "spread_pct_2026_11_30": 0.2787,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SHY",
+      "etoro_symbol": "SHY",
+      "etoro_instrument_id": 3100,
+      "etoro_name": "iShares 1-3 Year Treasury Bond ETF",
+      "spread_pct_2026_11_30": 0.0123,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SLV",
+      "etoro_symbol": "SLV",
+      "etoro_instrument_id": 4430,
+      "etoro_name": "iShares Silver Trust",
+      "spread_pct_2026_11_30": 0.0254,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SMCI",
+      "etoro_symbol": "SMCI",
+      "etoro_instrument_id": 1069,
+      "etoro_name": "Super Micro Computer, Inc",
+      "spread_pct_2026_11_30": 0.4103,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SNAP",
+      "etoro_symbol": "SNAP",
+      "etoro_instrument_id": 1979,
+      "etoro_name": "Snapchat Inc",
+      "spread_pct_2026_11_30": 1.8904,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SO",
+      "etoro_symbol": "SO",
+      "etoro_instrument_id": 1578,
+      "etoro_name": "Southern Co",
+      "spread_pct_2026_11_30": 1.6854,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SOFI",
+      "etoro_symbol": "SOFI",
+      "etoro_instrument_id": 9255,
+      "etoro_name": "SoFi Technologies Inc",
+      "spread_pct_2026_11_30": 0.2933,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "SPY",
+      "etoro_symbol": "SPY",
+      "etoro_instrument_id": 3000,
+      "etoro_name": "State Street SPDR S&P 500 ETF",
+      "spread_pct_2026_11_30": 0.0109,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "T",
+      "etoro_symbol": "T.US",
+      "etoro_instrument_id": 1030,
+      "etoro_name": "AT&T Inc",
+      "spread_pct_2026_11_30": 1.0278,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "COLLISION_FIXED"
+    },
+    {
+      "symbol": "TJX",
+      "etoro_symbol": "TJX",
+      "etoro_instrument_id": 1535,
+      "etoro_name": "TJX Companies Inc",
+      "spread_pct_2026_11_30": 1.3316,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "TLT",
+      "etoro_symbol": "TLT",
+      "etoro_instrument_id": 3020,
+      "etoro_name": "iShares 20+ Year Treasury Bond ETF",
+      "spread_pct_2026_11_30": 0.0001,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "TMO",
+      "etoro_symbol": "TMO",
+      "etoro_instrument_id": 1592,
+      "etoro_name": "Thermo Fisher Scientific Inc",
+      "spread_pct_2026_11_30": 0.0571,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "TTD",
+      "etoro_symbol": "TTD",
+      "etoro_instrument_id": 4399,
+      "etoro_name": "Trade Desk Inc",
+      "spread_pct_2026_11_30": 0.6177,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "TXN",
+      "etoro_symbol": "TXN",
+      "etoro_instrument_id": 1634,
+      "etoro_name": "Texas Instruments Inc",
+      "spread_pct_2026_11_30": 1.1816,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "U",
+      "etoro_symbol": "U",
+      "etoro_instrument_id": 7996,
+      "etoro_name": "Unity Software Inc.",
+      "spread_pct_2026_11_30": 0.4355,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "UNH",
+      "etoro_symbol": "UNH",
+      "etoro_instrument_id": 1032,
+      "etoro_name": "UnitedHealth",
+      "spread_pct_2026_11_30": 0.5253,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "UPS",
+      "etoro_symbol": "UPS",
+      "etoro_instrument_id": 1493,
+      "etoro_name": "United Parcel Service Inc",
+      "spread_pct_2026_11_30": 1.8983,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "UPST",
+      "etoro_symbol": "UPST",
+      "etoro_instrument_id": 8632,
+      "etoro_name": "Upstart Holdings Inc",
+      "spread_pct_2026_11_30": 0.0569,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "UPWK",
+      "etoro_symbol": "UPWK",
+      "etoro_instrument_id": 6556,
+      "etoro_name": "Upwork Inc",
+      "spread_pct_2026_11_30": 0.12,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "USO",
+      "etoro_symbol": "USO",
+      "etoro_instrument_id": 3007,
+      "etoro_name": "United States Oil Fund",
+      "spread_pct_2026_11_30": 0.0286,
+      "allowed_leverages_long": [],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "V",
+      "etoro_symbol": "V",
+      "etoro_instrument_id": 1046,
+      "etoro_name": "Visa",
+      "spread_pct_2026_11_30": 0.9754,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "VNQ",
+      "etoro_symbol": "VNQ",
+      "etoro_instrument_id": 4274,
+      "etoro_name": "Vanguard Real Estate ETF",
+      "spread_pct_2026_11_30": 0.0104,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "VNQI",
+      "etoro_symbol": "VNQI",
+      "etoro_instrument_id": 10819,
+      "etoro_name": "Vanguard Glbl Ex-Us Real Est",
+      "spread_pct_2026_11_30": 0.7611,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "VTI",
+      "etoro_symbol": "VTI",
+      "etoro_instrument_id": 4237,
+      "etoro_name": "Vanguard Morningstar Total Stock Market ETF",
+      "spread_pct_2026_11_30": 0.0334,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "VWO",
+      "etoro_symbol": "VWO",
+      "etoro_instrument_id": 4252,
+      "etoro_name": "Vanguard FTSE Emerging Markets",
+      "spread_pct_2026_11_30": 0.0185,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "VZ",
+      "etoro_symbol": "VZ",
+      "etoro_instrument_id": 1034,
+      "etoro_name": "Verizon",
+      "spread_pct_2026_11_30": 1.023,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "W",
+      "etoro_symbol": "W.US",
+      "etoro_instrument_id": 4182,
+      "etoro_name": "Wayfair Inc.",
+      "spread_pct_2026_11_30": 0.4241,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "COLLISION_FIXED"
+    },
+    {
+      "symbol": "WFC",
+      "etoro_symbol": "WFC",
+      "etoro_instrument_id": 1495,
+      "etoro_name": "Wells Fargo & Co",
+      "spread_pct_2026_11_30": 0.0243,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "WMT",
+      "etoro_symbol": "WMT",
+      "etoro_instrument_id": 1035,
+      "etoro_name": "Walmart Inc.",
+      "spread_pct_2026_11_30": 0.9955,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "WOLF",
+      "etoro_symbol": "WOLF",
+      "etoro_instrument_id": 13640,
+      "etoro_name": "Wolfspeed Inc",
+      "spread_pct_2026_11_30": 1.117,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XLE",
+      "etoro_symbol": "XLE",
+      "etoro_instrument_id": 3008,
+      "etoro_name": "State Street Energy Select Sector SPDR ETF",
+      "spread_pct_2026_11_30": 0.0162,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XLF",
+      "etoro_symbol": "XLF",
+      "etoro_instrument_id": 3004,
+      "etoro_name": "State Street Financial Select Sector SPDR ETF",
+      "spread_pct_2026_11_30": 0.0175,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XLI",
+      "etoro_symbol": "XLI",
+      "etoro_instrument_id": 3019,
+      "etoro_name": "State Street Industrial Select Sector SPDR ETF",
+      "spread_pct_2026_11_30": 0.0121,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XLK",
+      "etoro_symbol": "XLK",
+      "etoro_instrument_id": 3021,
+      "etoro_name": "State Street Technology Select Sector SPDR ETF",
+      "spread_pct_2026_11_30": 0.0313,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XLP",
+      "etoro_symbol": "XLP",
+      "etoro_instrument_id": 3022,
+      "etoro_name": "State Street Consumer Staples Select Sector SPDR ETF",
+      "spread_pct_2026_11_30": 0.0108,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XLV",
+      "etoro_symbol": "XLV",
+      "etoro_instrument_id": 3017,
+      "etoro_name": "State Street Health Care Select Sector SPDR ETF",
+      "spread_pct_2026_11_30": 0.0109,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XLY",
+      "etoro_symbol": "XLY",
+      "etoro_instrument_id": 3024,
+      "etoro_name": "State Street Consumer Discretionary Select Sector SPDR ETF",
+      "spread_pct_2026_11_30": 0.025,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XOM",
+      "etoro_symbol": "XOM",
+      "etoro_instrument_id": 1036,
+      "etoro_name": "ExxonMobil Holdings Corp",
+      "spread_pct_2026_11_30": 1.1688,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "XYZ",
+      "etoro_symbol": "XYZ",
+      "etoro_instrument_id": 1967,
+      "etoro_name": "Block Inc.",
+      "spread_pct_2026_11_30": 0.2545,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ZM",
+      "etoro_symbol": "ZM",
+      "etoro_instrument_id": 5958,
+      "etoro_name": "Zoom Video Communications Inc",
+      "spread_pct_2026_11_30": 0.2121,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    },
+    {
+      "symbol": "ZS",
+      "etoro_symbol": "ZS",
+      "etoro_instrument_id": 4403,
+      "etoro_name": "Zscaler Inc",
+      "spread_pct_2026_11_30": 1.0285,
+      "allowed_leverages_long": [
+        1
+      ],
+      "allowed_leverages_short": [],
+      "status": "OK"
+    }
+  ]
+}
