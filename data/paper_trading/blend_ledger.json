@@ -168,5 +168,15 @@
     "precio": 131.5145,
     "shares": 0.729774,
     "motivo": "financia la compra de KO"
+  },
+  {
+    "bucket": "largo_plazo",
+    "fecha": "2026-11-30",
+    "tipo": "venta",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 190.49,
+    "precio": 132.2102,
+    "shares": 1.440814,
+    "motivo": "financia la compra de VNQ"
   }
 ]
