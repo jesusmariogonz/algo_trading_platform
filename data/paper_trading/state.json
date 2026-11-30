@@ -10,7 +10,7 @@
         "strategy": "time_series_momentum",
         "entry_date": "2026-11-18",
         "entry_price": 137.2,
-        "stop_price": 130.09928676060267,
+        "stop_price": 130.80250222342355,
         "initial_stop_price": 129.42,
         "shares": 1
       }
@@ -83,16 +83,16 @@
         "reason": "stop_hit"
       }
     ],
-    "day_start_equity": 396.91013046456595,
-    "day_start_date": "2026-11-27",
+    "day_start_equity": 410.05194561346246,
+    "day_start_date": "2026-11-30",
     "daily_loss_tripped_today": false,
     "peak_equity": 435.43098527618366,
-    "last_equity": 410.05194561346246,
-    "blend_last_price": 131.57231467932735,
-    "blend_last_date": "2026-11-27",
+    "last_equity": 411.1984363000611,
+    "blend_last_price": 132.21020317231174,
+    "blend_last_date": "2026-11-30",
     "blend_last_components": {
-      "SPY": 721.64501953125,
-      "GLD": 332.5299987792969
+      "SPY": 731.2899780273438,
+      "GLD": 331.30999755859375
     },
     "suspended": true,
     "suspended_reason": "Drawdown 6.0% alcanzó el límite de revisión (6%)",
@@ -117,7 +117,7 @@
         "strategy": "trend_following",
         "entry_date": "2026-11-17",
         "entry_price": 57.13,
-        "stop_price": 54.648393630981445,
+        "stop_price": 54.75571359906878,
         "initial_stop_price": 54.35,
         "shares": 2
       },
@@ -185,16 +185,16 @@
         "reason": "stop_hit"
       }
     ],
-    "day_start_equity": 353.1731086469864,
-    "day_start_date": "2026-11-27",
+    "day_start_equity": 356.78959465120437,
+    "day_start_date": "2026-11-30",
     "daily_loss_tripped_today": false,
     "peak_equity": 369.27973439817663,
-    "last_equity": 356.78959465120437,
-    "blend_last_price": 131.57231467932735,
-    "blend_last_date": "2026-11-27",
+    "last_equity": 355.4985839177703,
+    "blend_last_price": 132.21020317231174,
+    "blend_last_date": "2026-11-30",
     "blend_last_components": {
-      "SPY": 721.64501953125,
-      "GLD": 332.5299987792969
+      "SPY": 731.2899780273438,
+      "GLD": 331.30999755859375
     }
   },
   "riesgo_alto": {
@@ -208,7 +208,7 @@
         "strategy": "trend_following",
         "entry_date": "2026-11-11",
         "entry_price": 23.8,
-        "stop_price": 21.325536591666086,
+        "stop_price": 21.86053548540388,
         "initial_stop_price": 20.14,
         "shares": 2
       },
@@ -232,16 +232,16 @@
       }
     ],
     "closed_positions": [],
-    "day_start_equity": 215.94835292592106,
-    "day_start_date": "2026-11-27",
+    "day_start_equity": 219.5658429642303,
+    "day_start_date": "2026-11-30",
     "daily_loss_tripped_today": false,
     "peak_equity": 221.29331767832812,
-    "last_equity": 219.5658429642303,
-    "blend_last_price": 130.6352534135126,
-    "blend_last_date": "2026-11-27",
+    "last_equity": 217.72454503054675,
+    "blend_last_price": 131.26859884893855,
+    "blend_last_date": "2026-11-30",
     "blend_last_components": {
-      "SPY": 721.64501953125,
-      "GLD": 332.5299987792969
+      "SPY": 731.2899780273438,
+      "GLD": 331.30999755859375
     }
   },
   "_blend_tracking": {
@@ -257,20 +257,20 @@
     "open_positions": [],
     "closed_positions": [],
     "peak_equity": 1683.23,
-    "day_start_equity": 1604.6034528840007,
-    "day_start_date": "2026-11-27",
+    "day_start_equity": 1644.19321755543,
+    "day_start_date": "2026-11-30",
     "suspended": false,
     "suspended_reason": null,
     "suspended_since": null,
     "daily_loss_tripped_today": false,
-    "blend_last_price": 117.40275098958386,
-    "blend_last_date": "2026-11-27",
+    "blend_last_price": 117.8316033867654,
+    "blend_last_date": "2026-11-30",
     "blend_last_components": {
-      "SPY": 721.64501953125,
-      "AGG": 96.4749984741211,
-      "GLD": 332.5299987792969,
-      "VNQ": 95.9800033569336
+      "SPY": 731.2899780273438,
+      "AGG": 96.20999908447266,
+      "GLD": 331.30999755859375,
+      "VNQ": 95.8499984741211
     },
-    "last_equity": 1644.19321755543
+    "last_equity": 1650.1991773547948
   }
 }
