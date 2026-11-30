@@ -94,9 +94,9 @@
       "SPY": 731.2899780273438,
       "GLD": 331.30999755859375
     },
-    "suspended": true,
-    "suspended_reason": "Drawdown 6.0% alcanzó el límite de revisión (6%)",
-    "suspended_since": "2026-11-27"
+    "suspended": false,
+    "suspended_reason": null,
+    "suspended_since": null
   },
   "mediano_plazo": {
     "starting_capital": 367.5,
