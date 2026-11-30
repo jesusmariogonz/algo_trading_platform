@@ -1,0 +1,12 @@
+=== time_series_momentum / etoro_mediana (fees=0.0 slip=0.001856) ===
+
+=== Walk-forward: Time-Series Momentum (12m/6m, solo largo) (v0.1.0) — 4 ventanas ===
+
+Ventana 1 [2021-11-22 -> 2023-02-20]: 278 operaciones, 34.01% de símbolos con retorno positivo (retorno prom./símbolo: -3.12%)
+Ventana 2 [2023-02-20 -> 2024-05-21]: 1226 operaciones, 56.22% de símbolos con retorno positivo (retorno prom./símbolo: 14.0%)
+Ventana 3 [2024-05-21 -> 2025-08-20]: 432 operaciones, 53.23% de símbolos con retorno positivo (retorno prom./símbolo: 7.13%)
+Ventana 4 [2025-08-20 -> 2026-11-19]: 757 operaciones, 42.05% de símbolos con retorno positivo (retorno prom./símbolo: 1.51%)
+
+Consistencia: 2/4 ventanas con ≥50% de símbolos en positivo.
+
+Resultados guardados en /home/user/jesusmariogonz/algo_trading_platform/src/backtesting/results/20261130_045554_time_series_momentum_v1_walkforward.json

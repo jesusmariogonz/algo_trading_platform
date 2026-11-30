@@ -1,0 +1,12 @@
+=== trend_following / baseline (fees=0.0005 slip=0.0005) ===
+
+=== Walk-forward: Trend Following (SMA alignment) (v0.1.0) — 4 ventanas ===
+
+Ventana 1 [2021-11-22 -> 2023-02-20]: 128 operaciones, 45.45% de símbolos con retorno positivo (retorno prom./símbolo: -0.02%)
+Ventana 2 [2023-02-20 -> 2024-05-21]: 333 operaciones, 69.67% de símbolos con retorno positivo (retorno prom./símbolo: 19.05%)
+Ventana 3 [2024-05-21 -> 2025-08-20]: 413 operaciones, 52.42% de símbolos con retorno positivo (retorno prom./símbolo: 8.27%)
+Ventana 4 [2025-08-20 -> 2026-11-19]: 258 operaciones, 51.14% de símbolos con retorno positivo (retorno prom./símbolo: 2.45%)
+
+Consistencia: 3/4 ventanas con ≥50% de símbolos en positivo.
+
+Resultados guardados en /home/user/jesusmariogonz/algo_trading_platform/src/backtesting/results/20261130_045556_trend_following_v1_walkforward.json

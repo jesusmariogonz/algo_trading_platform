@@ -1,0 +1,13 @@
+=== momentum_breakout / baseline (fees=0.0005 slip=0.0005) ===
+
+=== Walk-forward: Momentum / Breakout (VCP simplificado) (v0.1.0) — 4 ventanas ===
+
+Ventana 1 [2021-11-22 -> 2023-02-20]: 89 operaciones, 45.98% de símbolos con retorno positivo (retorno prom./símbolo: -0.22%)
+Ventana 2 [2023-02-20 -> 2024-05-21]: 229 operaciones, 52.22% de símbolos con retorno positivo (retorno prom./símbolo: 8.04%)
+Ventana 3 [2024-05-21 -> 2025-08-20]: 254 operaciones, 42.13% de símbolos con retorno positivo (retorno prom./símbolo: 4.33%)
+Ventana 4 [2025-08-20 -> 2026-11-19]: 149 operaciones, 36.51% de símbolos con retorno positivo (retorno prom./símbolo: -0.68%)
+
+Consistencia: 1/4 ventanas con ≥50% de símbolos en positivo.
+⚠ Menos de la mitad de las ventanas son consistentemente positivas. Esto es una señal de alerta, no de robustez — no se recomienda avanzar a Fase 1 con esta estrategia tal como está.
+
+Resultados guardados en /home/user/jesusmariogonz/algo_trading_platform/src/backtesting/results/20261130_045554_momentum_breakout_v1_walkforward.json
