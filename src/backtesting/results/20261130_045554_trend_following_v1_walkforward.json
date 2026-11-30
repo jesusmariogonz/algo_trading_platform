@@ -1,0 +1,4405 @@
+{
+  "run_id": "20261130_045554",
+  "strategy_id": "trend_following_v1",
+  "strategy_version": "0.1.0",
+  "params": {
+    "id": "trend_following_v1",
+    "name": "Trend Following (SMA alignment)",
+    "version": "0.1.0",
+    "atr_stop_multiple": 2.5,
+    "require_volume_confirmation": true
+  },
+  "n_windows": 4,
+  "fees": 0.0,
+  "slippage": 0.001856,
+  "windows": [
+    {
+      "window": 1,
+      "start": "2021-11-22",
+      "end": "2023-02-20",
+      "symbols_with_trades": 110,
+      "total_trades": 128,
+      "avg_return_pct_per_trade_sum": -0.13,
+      "pct_symbols_profitable": 44.55,
+      "detail": [
+        {
+          "symbol": "A",
+          "trades": 1,
+          "total_return_pct_sum": -6.14,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ADM",
+          "trades": 1,
+          "total_return_pct_sum": 5.76,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AFL",
+          "trades": 2,
+          "total_return_pct_sum": -4.31,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AJG",
+          "trades": 1,
+          "total_return_pct_sum": 5.37,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AME",
+          "trades": 1,
+          "total_return_pct_sum": 1.1,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "APD",
+          "trades": 2,
+          "total_return_pct_sum": -7.12,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ARES",
+          "trades": 1,
+          "total_return_pct_sum": -1.98,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AVY",
+          "trades": 1,
+          "total_return_pct_sum": 2.49,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BA",
+          "trades": 1,
+          "total_return_pct_sum": 2.21,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BEN",
+          "trades": 1,
+          "total_return_pct_sum": 6.58,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BIIB",
+          "trades": 1,
+          "total_return_pct_sum": -4.42,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BLK",
+          "trades": 1,
+          "total_return_pct_sum": -5.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BSX",
+          "trades": 1,
+          "total_return_pct_sum": 2.19,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CASY",
+          "trades": 1,
+          "total_return_pct_sum": 2.67,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CAT",
+          "trades": 1,
+          "total_return_pct_sum": 0.99,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CBOE",
+          "trades": 1,
+          "total_return_pct_sum": 2.46,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CEG",
+          "trades": 1,
+          "total_return_pct_sum": -6.29,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CELH",
+          "trades": 1,
+          "total_return_pct_sum": 1.41,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CHWY",
+          "trades": 1,
+          "total_return_pct_sum": -4.8,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CI",
+          "trades": 2,
+          "total_return_pct_sum": 4.41,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CSGP",
+          "trades": 1,
+          "total_return_pct_sum": -3.65,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CVX",
+          "trades": 1,
+          "total_return_pct_sum": -8.63,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DE",
+          "trades": 1,
+          "total_return_pct_sum": 5.66,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DG",
+          "trades": 2,
+          "total_return_pct_sum": -9.55,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DVN",
+          "trades": 2,
+          "total_return_pct_sum": -28.94,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EFX",
+          "trades": 1,
+          "total_return_pct_sum": -1.2,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EQT",
+          "trades": 1,
+          "total_return_pct_sum": -25.45,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ETN",
+          "trades": 1,
+          "total_return_pct_sum": 11.27,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ETSY",
+          "trades": 1,
+          "total_return_pct_sum": -7.26,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EVRG",
+          "trades": 1,
+          "total_return_pct_sum": 6.82,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EXE",
+          "trades": 2,
+          "total_return_pct_sum": -26.04,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "FERG",
+          "trades": 1,
+          "total_return_pct_sum": 2.32,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FIX",
+          "trades": 1,
+          "total_return_pct_sum": 25.73,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GIS",
+          "trades": 2,
+          "total_return_pct_sum": 3.14,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GS",
+          "trades": 2,
+          "total_return_pct_sum": 1.43,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "HCA",
+          "trades": 1,
+          "total_return_pct_sum": 0.34,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HD",
+          "trades": 1,
+          "total_return_pct_sum": -3.1,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HII",
+          "trades": 1,
+          "total_return_pct_sum": -3.76,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HON",
+          "trades": 1,
+          "total_return_pct_sum": -8.43,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HUM",
+          "trades": 1,
+          "total_return_pct_sum": 1.81,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IBM",
+          "trades": 3,
+          "total_return_pct_sum": -8.89,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "IEX",
+          "trades": 1,
+          "total_return_pct_sum": -0.45,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IJH",
+          "trades": 1,
+          "total_return_pct_sum": -0.3,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IJR",
+          "trades": 1,
+          "total_return_pct_sum": -0.01,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "INCY",
+          "trades": 1,
+          "total_return_pct_sum": -7.38,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IR",
+          "trades": 1,
+          "total_return_pct_sum": 5.01,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IT",
+          "trades": 1,
+          "total_return_pct_sum": 1.33,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "JCI",
+          "trades": 1,
+          "total_return_pct_sum": -2.37,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "JPM",
+          "trades": 1,
+          "total_return_pct_sum": 2.19,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "KEYS",
+          "trades": 1,
+          "total_return_pct_sum": 2.51,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "KMI",
+          "trades": 1,
+          "total_return_pct_sum": -2.23,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LIN",
+          "trades": 1,
+          "total_return_pct_sum": -3.35,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LLY",
+          "trades": 1,
+          "total_return_pct_sum": -1.55,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LMT",
+          "trades": 1,
+          "total_return_pct_sum": 2.35,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LOW",
+          "trades": 1,
+          "total_return_pct_sum": -4.15,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LVS",
+          "trades": 1,
+          "total_return_pct_sum": 17.74,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MA",
+          "trades": 1,
+          "total_return_pct_sum": -1.93,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MCD",
+          "trades": 1,
+          "total_return_pct_sum": -2.32,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MCK",
+          "trades": 1,
+          "total_return_pct_sum": 3.3,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MGM",
+          "trades": 1,
+          "total_return_pct_sum": -1.5,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MRK",
+          "trades": 2,
+          "total_return_pct_sum": 24.19,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MS",
+          "trades": 1,
+          "total_return_pct_sum": 14.63,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MTD",
+          "trades": 1,
+          "total_return_pct_sum": -1.32,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MUB",
+          "trades": 1,
+          "total_return_pct_sum": -2.03,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NDAQ",
+          "trades": 2,
+          "total_return_pct_sum": -16.71,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NEE",
+          "trades": 2,
+          "total_return_pct_sum": -10.84,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NRG",
+          "trades": 1,
+          "total_return_pct_sum": -19.57,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NVR",
+          "trades": 1,
+          "total_return_pct_sum": 3.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "OKE",
+          "trades": 1,
+          "total_return_pct_sum": -3.33,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ON",
+          "trades": 1,
+          "total_return_pct_sum": 12.25,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ORCL",
+          "trades": 1,
+          "total_return_pct_sum": -2.08,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "OTIS",
+          "trades": 1,
+          "total_return_pct_sum": 2.89,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PCG",
+          "trades": 1,
+          "total_return_pct_sum": 4.94,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PEP",
+          "trades": 1,
+          "total_return_pct_sum": 8.22,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PGR",
+          "trades": 1,
+          "total_return_pct_sum": 15.86,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PINS",
+          "trades": 1,
+          "total_return_pct_sum": -8.91,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PNW",
+          "trades": 1,
+          "total_return_pct_sum": 19.5,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PPL",
+          "trades": 1,
+          "total_return_pct_sum": -2.88,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PSX",
+          "trades": 1,
+          "total_return_pct_sum": -4.65,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "REGN",
+          "trades": 2,
+          "total_return_pct_sum": -11.38,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "RL",
+          "trades": 1,
+          "total_return_pct_sum": -0.23,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ROL",
+          "trades": 2,
+          "total_return_pct_sum": -2.68,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "RSG",
+          "trades": 1,
+          "total_return_pct_sum": -2.32,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "RTX",
+          "trades": 1,
+          "total_return_pct_sum": -0.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SBUX",
+          "trades": 2,
+          "total_return_pct_sum": 0.17,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "SLB",
+          "trades": 1,
+          "total_return_pct_sum": 2.09,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SMCI",
+          "trades": 1,
+          "total_return_pct_sum": 42.27,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SO",
+          "trades": 1,
+          "total_return_pct_sum": 1.18,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SRE",
+          "trades": 1,
+          "total_return_pct_sum": 6.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "STT",
+          "trades": 1,
+          "total_return_pct_sum": -0.49,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TJX",
+          "trades": 1,
+          "total_return_pct_sum": 2.17,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TKO",
+          "trades": 1,
+          "total_return_pct_sum": 17.18,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TPL",
+          "trades": 1,
+          "total_return_pct_sum": -11.51,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TSCO",
+          "trades": 1,
+          "total_return_pct_sum": -0.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TT",
+          "trades": 1,
+          "total_return_pct_sum": 4.92,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TXN",
+          "trades": 1,
+          "total_return_pct_sum": -5.26,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UNH",
+          "trades": 1,
+          "total_return_pct_sum": -1.33,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "V",
+          "trades": 1,
+          "total_return_pct_sum": -3.58,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "VICI",
+          "trades": 1,
+          "total_return_pct_sum": 10.51,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VMC",
+          "trades": 1,
+          "total_return_pct_sum": -1.18,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "VRSN",
+          "trades": 1,
+          "total_return_pct_sum": -4.33,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "WAT",
+          "trades": 2,
+          "total_return_pct_sum": -9.82,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "WM",
+          "trades": 1,
+          "total_return_pct_sum": -2.99,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "WRB",
+          "trades": 1,
+          "total_return_pct_sum": -6.01,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "WTW",
+          "trades": 2,
+          "total_return_pct_sum": -7.34,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "XLE",
+          "trades": 1,
+          "total_return_pct_sum": 1.13,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLF",
+          "trades": 1,
+          "total_return_pct_sum": -0.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "XLI",
+          "trades": 1,
+          "total_return_pct_sum": 0.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLV",
+          "trades": 1,
+          "total_return_pct_sum": -1.95,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "XOM",
+          "trades": 1,
+          "total_return_pct_sum": 8.83,
+          "win_rate_pct": 100.0
+        }
+      ]
+    },
+    {
+      "window": 2,
+      "start": "2023-02-20",
+      "end": "2024-05-21",
+      "symbols_with_trades": 211,
+      "total_trades": 333,
+      "avg_return_pct_per_trade_sum": 18.82,
+      "pct_symbols_profitable": 69.67,
+      "detail": [
+        {
+          "symbol": "A",
+          "trades": 1,
+          "total_return_pct_sum": 11.67,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AAPL",
+          "trades": 3,
+          "total_return_pct_sum": 3.0,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "ABBV",
+          "trades": 4,
+          "total_return_pct_sum": -12.15,
+          "win_rate_pct": 25.0
+        },
+        {
+          "symbol": "ABNB",
+          "trades": 2,
+          "total_return_pct_sum": 6.68,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ABT",
+          "trades": 2,
+          "total_return_pct_sum": -18.61,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ACN",
+          "trades": 1,
+          "total_return_pct_sum": 8.3,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ADBE",
+          "trades": 2,
+          "total_return_pct_sum": 10.78,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "AFL",
+          "trades": 3,
+          "total_return_pct_sum": 3.78,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "AFRM",
+          "trades": 2,
+          "total_return_pct_sum": 48.93,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "AGG",
+          "trades": 3,
+          "total_return_pct_sum": -0.8,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "AI",
+          "trades": 1,
+          "total_return_pct_sum": 8.89,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AJG",
+          "trades": 2,
+          "total_return_pct_sum": 21.53,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ALGN",
+          "trades": 1,
+          "total_return_pct_sum": 5.48,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AMAT",
+          "trades": 1,
+          "total_return_pct_sum": 84.43,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AMD",
+          "trades": 1,
+          "total_return_pct_sum": 52.01,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AMT",
+          "trades": 2,
+          "total_return_pct_sum": 0.33,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "AMZN",
+          "trades": 1,
+          "total_return_pct_sum": 37.63,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AON",
+          "trades": 2,
+          "total_return_pct_sum": 2.56,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "APD",
+          "trades": 2,
+          "total_return_pct_sum": -17.06,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "APP",
+          "trades": 2,
+          "total_return_pct_sum": 154.4,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ARES",
+          "trades": 1,
+          "total_return_pct_sum": 97.1,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AVGO",
+          "trades": 1,
+          "total_return_pct_sum": 140.16,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AVY",
+          "trades": 1,
+          "total_return_pct_sum": 17.59,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AXP",
+          "trades": 1,
+          "total_return_pct_sum": 35.48,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BA",
+          "trades": 1,
+          "total_return_pct_sum": 9.49,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BAC",
+          "trades": 1,
+          "total_return_pct_sum": 18.03,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BBY",
+          "trades": 2,
+          "total_return_pct_sum": -5.29,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BEN",
+          "trades": 1,
+          "total_return_pct_sum": -15.14,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BR",
+          "trades": 2,
+          "total_return_pct_sum": 17.2,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BSX",
+          "trades": 2,
+          "total_return_pct_sum": 41.48,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "C",
+          "trades": 1,
+          "total_return_pct_sum": 16.45,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CARG",
+          "trades": 2,
+          "total_return_pct_sum": -22.7,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CASY",
+          "trades": 1,
+          "total_return_pct_sum": 11.51,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CAT",
+          "trades": 1,
+          "total_return_pct_sum": 4.38,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CCL",
+          "trades": 1,
+          "total_return_pct_sum": 36.46,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CHD",
+          "trades": 2,
+          "total_return_pct_sum": -0.98,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CI",
+          "trades": 1,
+          "total_return_pct_sum": 8.27,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CL",
+          "trades": 2,
+          "total_return_pct_sum": 20.31,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CME",
+          "trades": 1,
+          "total_return_pct_sum": 12.65,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CMS",
+          "trades": 1,
+          "total_return_pct_sum": 2.72,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "COF",
+          "trades": 1,
+          "total_return_pct_sum": 28.28,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "COIN",
+          "trades": 1,
+          "total_return_pct_sum": 166.07,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "COO",
+          "trades": 2,
+          "total_return_pct_sum": -5.43,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "COST",
+          "trades": 2,
+          "total_return_pct_sum": 46.48,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CRM",
+          "trades": 2,
+          "total_return_pct_sum": 28.36,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CRWD",
+          "trades": 2,
+          "total_return_pct_sum": 90.81,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CSCO",
+          "trades": 4,
+          "total_return_pct_sum": 5.64,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CSGP",
+          "trades": 1,
+          "total_return_pct_sum": 2.47,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CTSH",
+          "trades": 1,
+          "total_return_pct_sum": 0.33,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CVNA",
+          "trades": 1,
+          "total_return_pct_sum": 145.7,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DASH",
+          "trades": 1,
+          "total_return_pct_sum": 56.78,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DBC",
+          "trades": 1,
+          "total_return_pct_sum": -9.42,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DDOG",
+          "trades": 2,
+          "total_return_pct_sum": -13.96,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "DE",
+          "trades": 1,
+          "total_return_pct_sum": 2.29,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DHR",
+          "trades": 1,
+          "total_return_pct_sum": 17.33,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DIA",
+          "trades": 1,
+          "total_return_pct_sum": 20.01,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DIS",
+          "trades": 1,
+          "total_return_pct_sum": -6.3,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DKNG",
+          "trades": 1,
+          "total_return_pct_sum": 136.48,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DOCU",
+          "trades": 1,
+          "total_return_pct_sum": 1.49,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DOW",
+          "trades": 2,
+          "total_return_pct_sum": 7.16,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "DTE",
+          "trades": 1,
+          "total_return_pct_sum": 0.54,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DUK",
+          "trades": 1,
+          "total_return_pct_sum": 9.38,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ECHO",
+          "trades": 1,
+          "total_return_pct_sum": -55.02,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EEM",
+          "trades": 3,
+          "total_return_pct_sum": 6.87,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "EFA",
+          "trades": 2,
+          "total_return_pct_sum": 11.53,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EFX",
+          "trades": 1,
+          "total_return_pct_sum": -7.01,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EMB",
+          "trades": 3,
+          "total_return_pct_sum": 4.55,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "EMR",
+          "trades": 2,
+          "total_return_pct_sum": 15.47,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ESS",
+          "trades": 1,
+          "total_return_pct_sum": 11.11,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ETN",
+          "trades": 2,
+          "total_return_pct_sum": 89.93,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EWJ",
+          "trades": 2,
+          "total_return_pct_sum": 14.65,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EXR",
+          "trades": 1,
+          "total_return_pct_sum": 5.87,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FAST",
+          "trades": 2,
+          "total_return_pct_sum": 22.05,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "FDX",
+          "trades": 2,
+          "total_return_pct_sum": 10.43,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FERG",
+          "trades": 2,
+          "total_return_pct_sum": 5.11,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FIS",
+          "trades": 1,
+          "total_return_pct_sum": 28.72,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FOXA",
+          "trades": 1,
+          "total_return_pct_sum": -6.7,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "FTNT",
+          "trades": 1,
+          "total_return_pct_sum": -10.46,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "FUBO",
+          "trades": 1,
+          "total_return_pct_sum": -24.2,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "GDDY",
+          "trades": 2,
+          "total_return_pct_sum": 28.69,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GE",
+          "trades": 1,
+          "total_return_pct_sum": 142.05,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GEN",
+          "trades": 3,
+          "total_return_pct_sum": 6.2,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "GIS",
+          "trades": 1,
+          "total_return_pct_sum": -7.6,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "GLD",
+          "trades": 1,
+          "total_return_pct_sum": 19.06,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GM",
+          "trades": 1,
+          "total_return_pct_sum": 14.23,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GOOGL",
+          "trades": 3,
+          "total_return_pct_sum": 28.96,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GRMN",
+          "trades": 1,
+          "total_return_pct_sum": 75.38,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HAL",
+          "trades": 1,
+          "total_return_pct_sum": -17.89,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HCA",
+          "trades": 1,
+          "total_return_pct_sum": 0.34,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HD",
+          "trades": 1,
+          "total_return_pct_sum": 13.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HII",
+          "trades": 2,
+          "total_return_pct_sum": 6.4,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "HON",
+          "trades": 1,
+          "total_return_pct_sum": -2.81,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HOOD",
+          "trades": 2,
+          "total_return_pct_sum": 75.24,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "HPQ",
+          "trades": 2,
+          "total_return_pct_sum": -2.93,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "HST",
+          "trades": 1,
+          "total_return_pct_sum": 14.77,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HYG",
+          "trades": 2,
+          "total_return_pct_sum": 4.78,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IBM",
+          "trades": 1,
+          "total_return_pct_sum": -0.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "INTC",
+          "trades": 2,
+          "total_return_pct_sum": 18.42,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "INVH",
+          "trades": 1,
+          "total_return_pct_sum": -1.14,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IONQ",
+          "trades": 1,
+          "total_return_pct_sum": -14.85,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IR",
+          "trades": 1,
+          "total_return_pct_sum": 2.56,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IT",
+          "trades": 1,
+          "total_return_pct_sum": 15.0,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IWM",
+          "trades": 1,
+          "total_return_pct_sum": 10.65,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "J",
+          "trades": 2,
+          "total_return_pct_sum": 1.39,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "JCI",
+          "trades": 2,
+          "total_return_pct_sum": -20.92,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "JPM",
+          "trades": 3,
+          "total_return_pct_sum": 42.62,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "KKR",
+          "trades": 2,
+          "total_return_pct_sum": 96.42,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "KO",
+          "trades": 1,
+          "total_return_pct_sum": -17.36,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "L",
+          "trades": 1,
+          "total_return_pct_sum": 25.84,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LH",
+          "trades": 1,
+          "total_return_pct_sum": -7.49,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LIN",
+          "trades": 1,
+          "total_return_pct_sum": 2.04,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LMT",
+          "trades": 1,
+          "total_return_pct_sum": 0.56,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LOW",
+          "trades": 1,
+          "total_return_pct_sum": 3.09,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LQD",
+          "trades": 2,
+          "total_return_pct_sum": -0.3,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LRCX",
+          "trades": 1,
+          "total_return_pct_sum": 81.63,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LVS",
+          "trades": 1,
+          "total_return_pct_sum": -14.36,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LYFT",
+          "trades": 1,
+          "total_return_pct_sum": 6.04,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MA",
+          "trades": 2,
+          "total_return_pct_sum": 13.17,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MARA",
+          "trades": 1,
+          "total_return_pct_sum": -20.22,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MAS",
+          "trades": 1,
+          "total_return_pct_sum": 25.71,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MCK",
+          "trades": 1,
+          "total_return_pct_sum": 9.98,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MDT",
+          "trades": 1,
+          "total_return_pct_sum": -1.83,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "META",
+          "trades": 1,
+          "total_return_pct_sum": 77.09,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MGM",
+          "trades": 1,
+          "total_return_pct_sum": -5.22,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MMM",
+          "trades": 2,
+          "total_return_pct_sum": 17.23,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MRVL",
+          "trades": 2,
+          "total_return_pct_sum": 32.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MS",
+          "trades": 2,
+          "total_return_pct_sum": -2.44,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MSFT",
+          "trades": 1,
+          "total_return_pct_sum": 35.84,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MTD",
+          "trades": 1,
+          "total_return_pct_sum": -31.68,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MUB",
+          "trades": 2,
+          "total_return_pct_sum": -1.71,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NDAQ",
+          "trades": 1,
+          "total_return_pct_sum": 11.89,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NET",
+          "trades": 2,
+          "total_return_pct_sum": -6.23,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "NFLX",
+          "trades": 3,
+          "total_return_pct_sum": 63.97,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NKE",
+          "trades": 1,
+          "total_return_pct_sum": -10.43,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NRG",
+          "trades": 1,
+          "total_return_pct_sum": 120.59,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NTRS",
+          "trades": 1,
+          "total_return_pct_sum": 2.82,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NVDA",
+          "trades": 1,
+          "total_return_pct_sum": 250.15,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NVR",
+          "trades": 2,
+          "total_return_pct_sum": 20.33,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NXPI",
+          "trades": 1,
+          "total_return_pct_sum": 55.95,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "OKE",
+          "trades": 1,
+          "total_return_pct_sum": 46.44,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "OKTA",
+          "trades": 2,
+          "total_return_pct_sum": 12.46,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "OPEN",
+          "trades": 2,
+          "total_return_pct_sum": -60.01,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ORCL",
+          "trades": 3,
+          "total_return_pct_sum": -16.29,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "OTIS",
+          "trades": 1,
+          "total_return_pct_sum": 5.32,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PANW",
+          "trades": 3,
+          "total_return_pct_sum": 15.45,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "PATH",
+          "trades": 1,
+          "total_return_pct_sum": 20.75,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PCG",
+          "trades": 1,
+          "total_return_pct_sum": 5.09,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PG",
+          "trades": 3,
+          "total_return_pct_sum": -0.5,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "PGR",
+          "trades": 4,
+          "total_return_pct_sum": 9.43,
+          "win_rate_pct": 25.0
+        },
+        {
+          "symbol": "PINS",
+          "trades": 2,
+          "total_return_pct_sum": 39.11,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PKG",
+          "trades": 1,
+          "total_return_pct_sum": 42.92,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PLTR",
+          "trades": 1,
+          "total_return_pct_sum": 44.94,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PM",
+          "trades": 2,
+          "total_return_pct_sum": 1.28,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "QCOM",
+          "trades": 2,
+          "total_return_pct_sum": 27.31,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "QQQ",
+          "trades": 1,
+          "total_return_pct_sum": 37.18,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "RBLX",
+          "trades": 2,
+          "total_return_pct_sum": -44.37,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "RCL",
+          "trades": 2,
+          "total_return_pct_sum": 103.49,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "REGN",
+          "trades": 2,
+          "total_return_pct_sum": 11.6,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ROL",
+          "trades": 3,
+          "total_return_pct_sum": -9.69,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "RTX",
+          "trades": 1,
+          "total_return_pct_sum": 3.97,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "S",
+          "trades": 2,
+          "total_return_pct_sum": 36.8,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "SBUX",
+          "trades": 1,
+          "total_return_pct_sum": -29.18,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SCZ",
+          "trades": 1,
+          "total_return_pct_sum": 6.46,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SHOP",
+          "trades": 2,
+          "total_return_pct_sum": 56.3,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "SHW",
+          "trades": 1,
+          "total_return_pct_sum": 25.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SHY",
+          "trades": 4,
+          "total_return_pct_sum": -2.37,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "SLV",
+          "trades": 1,
+          "total_return_pct_sum": 27.19,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SMCI",
+          "trades": 3,
+          "total_return_pct_sum": 173.3,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "SNAP",
+          "trades": 2,
+          "total_return_pct_sum": -43.37,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SOFI",
+          "trades": 2,
+          "total_return_pct_sum": -24.57,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SPY",
+          "trades": 1,
+          "total_return_pct_sum": 35.45,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "STT",
+          "trades": 2,
+          "total_return_pct_sum": -8.53,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "SW",
+          "trades": 6,
+          "total_return_pct_sum": -6.21,
+          "win_rate_pct": 16.67
+        },
+        {
+          "symbol": "SYF",
+          "trades": 2,
+          "total_return_pct_sum": -0.29,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "T",
+          "trades": 1,
+          "total_return_pct_sum": 1.82,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TECH",
+          "trades": 1,
+          "total_return_pct_sum": -0.33,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TFC",
+          "trades": 1,
+          "total_return_pct_sum": 5.7,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TKO",
+          "trades": 2,
+          "total_return_pct_sum": -25.6,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TMO",
+          "trades": 1,
+          "total_return_pct_sum": -2.34,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TRMB",
+          "trades": 1,
+          "total_return_pct_sum": 6.12,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TT",
+          "trades": 1,
+          "total_return_pct_sum": 93.3,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TTD",
+          "trades": 1,
+          "total_return_pct_sum": 6.47,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TXN",
+          "trades": 1,
+          "total_return_pct_sum": 11.77,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "U",
+          "trades": 1,
+          "total_return_pct_sum": -53.86,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UAL",
+          "trades": 1,
+          "total_return_pct_sum": -28.62,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UHS",
+          "trades": 4,
+          "total_return_pct_sum": -2.64,
+          "win_rate_pct": 25.0
+        },
+        {
+          "symbol": "UNH",
+          "trades": 2,
+          "total_return_pct_sum": -14.21,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UNP",
+          "trades": 1,
+          "total_return_pct_sum": 8.8,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "UPS",
+          "trades": 1,
+          "total_return_pct_sum": -1.58,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UPST",
+          "trades": 1,
+          "total_return_pct_sum": -37.16,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UPWK",
+          "trades": 1,
+          "total_return_pct_sum": -21.07,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "USB",
+          "trades": 1,
+          "total_return_pct_sum": -0.67,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "USO",
+          "trades": 2,
+          "total_return_pct_sum": -8.6,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "VNQ",
+          "trades": 3,
+          "total_return_pct_sum": -7.06,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "VNQI",
+          "trades": 2,
+          "total_return_pct_sum": 4.71,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VST",
+          "trades": 1,
+          "total_return_pct_sum": 292.43,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VTI",
+          "trades": 1,
+          "total_return_pct_sum": 33.6,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VWO",
+          "trades": 2,
+          "total_return_pct_sum": 10.56,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VZ",
+          "trades": 2,
+          "total_return_pct_sum": -5.97,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "W",
+          "trades": 1,
+          "total_return_pct_sum": 0.42,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WAT",
+          "trades": 1,
+          "total_return_pct_sum": 6.89,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WFC",
+          "trades": 2,
+          "total_return_pct_sum": 43.01,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "WM",
+          "trades": 1,
+          "total_return_pct_sum": 26.82,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WMT",
+          "trades": 2,
+          "total_return_pct_sum": 28.51,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WRB",
+          "trades": 2,
+          "total_return_pct_sum": 9.36,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "WTW",
+          "trades": 2,
+          "total_return_pct_sum": -11.54,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "XLF",
+          "trades": 1,
+          "total_return_pct_sum": 12.06,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLK",
+          "trades": 2,
+          "total_return_pct_sum": 36.44,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLP",
+          "trades": 1,
+          "total_return_pct_sum": 1.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLY",
+          "trades": 2,
+          "total_return_pct_sum": 3.27,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ZS",
+          "trades": 2,
+          "total_return_pct_sum": 11.67,
+          "win_rate_pct": 50.0
+        }
+      ]
+    },
+    {
+      "window": 3,
+      "start": "2024-05-21",
+      "end": "2025-08-20",
+      "symbols_with_trades": 227,
+      "total_trades": 413,
+      "avg_return_pct_per_trade_sum": 8.0,
+      "pct_symbols_profitable": 51.98,
+      "detail": [
+        {
+          "symbol": "A",
+          "trades": 1,
+          "total_return_pct_sum": -17.33,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ABBV",
+          "trades": 2,
+          "total_return_pct_sum": 13.74,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ABT",
+          "trades": 3,
+          "total_return_pct_sum": 2.88,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "ACN",
+          "trades": 2,
+          "total_return_pct_sum": -14.93,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "AEE",
+          "trades": 2,
+          "total_return_pct_sum": 23.81,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AFL",
+          "trades": 3,
+          "total_return_pct_sum": -5.18,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "AFRM",
+          "trades": 1,
+          "total_return_pct_sum": 12.55,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AGG",
+          "trades": 2,
+          "total_return_pct_sum": 2.41,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AJG",
+          "trades": 2,
+          "total_return_pct_sum": -12.46,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AME",
+          "trades": 2,
+          "total_return_pct_sum": -24.46,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AMT",
+          "trades": 1,
+          "total_return_pct_sum": -4.22,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AMZN",
+          "trades": 3,
+          "total_return_pct_sum": -14.98,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "AON",
+          "trades": 1,
+          "total_return_pct_sum": 7.57,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "APD",
+          "trades": 1,
+          "total_return_pct_sum": -8.85,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "APP",
+          "trades": 1,
+          "total_return_pct_sum": 17.58,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ARES",
+          "trades": 1,
+          "total_return_pct_sum": -0.97,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ASAN",
+          "trades": 1,
+          "total_return_pct_sum": -38.33,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AVGO",
+          "trades": 1,
+          "total_return_pct_sum": 40.16,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AXP",
+          "trades": 3,
+          "total_return_pct_sum": -4.81,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "BA",
+          "trades": 1,
+          "total_return_pct_sum": 9.19,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BAC",
+          "trades": 1,
+          "total_return_pct_sum": -0.92,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BEN",
+          "trades": 1,
+          "total_return_pct_sum": 7.57,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BILL",
+          "trades": 1,
+          "total_return_pct_sum": -29.85,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BLK",
+          "trades": 1,
+          "total_return_pct_sum": -12.93,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BR",
+          "trades": 1,
+          "total_return_pct_sum": 12.52,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BSX",
+          "trades": 1,
+          "total_return_pct_sum": 2.82,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "C",
+          "trades": 4,
+          "total_return_pct_sum": 15.58,
+          "win_rate_pct": 75.0
+        },
+        {
+          "symbol": "CASY",
+          "trades": 1,
+          "total_return_pct_sum": 22.59,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CAT",
+          "trades": 1,
+          "total_return_pct_sum": -18.4,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CEG",
+          "trades": 3,
+          "total_return_pct_sum": 40.76,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CHWY",
+          "trades": 2,
+          "total_return_pct_sum": 48.71,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CI",
+          "trades": 1,
+          "total_return_pct_sum": -14.61,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CL",
+          "trades": 1,
+          "total_return_pct_sum": -9.4,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CME",
+          "trades": 1,
+          "total_return_pct_sum": 8.61,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "COF",
+          "trades": 1,
+          "total_return_pct_sum": 21.45,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "COST",
+          "trades": 2,
+          "total_return_pct_sum": 11.67,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CPT",
+          "trades": 3,
+          "total_return_pct_sum": -0.32,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "CRM",
+          "trades": 1,
+          "total_return_pct_sum": -25.58,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CRWD",
+          "trades": 2,
+          "total_return_pct_sum": -3.43,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CSCO",
+          "trades": 3,
+          "total_return_pct_sum": 10.75,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "CSGP",
+          "trades": 1,
+          "total_return_pct_sum": 7.7,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CTSH",
+          "trades": 1,
+          "total_return_pct_sum": -8.3,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CVNA",
+          "trades": 1,
+          "total_return_pct_sum": 53.32,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CVX",
+          "trades": 1,
+          "total_return_pct_sum": -5.6,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DASH",
+          "trades": 2,
+          "total_return_pct_sum": 59.65,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DBC",
+          "trades": 2,
+          "total_return_pct_sum": -8.21,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DDOG",
+          "trades": 1,
+          "total_return_pct_sum": -6.69,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DE",
+          "trades": 1,
+          "total_return_pct_sum": 17.75,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DG",
+          "trades": 1,
+          "total_return_pct_sum": -1.43,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DIA",
+          "trades": 1,
+          "total_return_pct_sum": -4.9,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DIS",
+          "trades": 2,
+          "total_return_pct_sum": -28.02,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DKNG",
+          "trades": 1,
+          "total_return_pct_sum": 8.62,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DLTR",
+          "trades": 1,
+          "total_return_pct_sum": 14.63,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DOCU",
+          "trades": 1,
+          "total_return_pct_sum": 12.13,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DTE",
+          "trades": 1,
+          "total_return_pct_sum": 9.6,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DVN",
+          "trades": 1,
+          "total_return_pct_sum": -28.12,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ECHO",
+          "trades": 4,
+          "total_return_pct_sum": -20.43,
+          "win_rate_pct": 25.0
+        },
+        {
+          "symbol": "EEM",
+          "trades": 1,
+          "total_return_pct_sum": 8.23,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EFA",
+          "trades": 3,
+          "total_return_pct_sum": 2.33,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "EFX",
+          "trades": 1,
+          "total_return_pct_sum": 5.69,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EL",
+          "trades": 1,
+          "total_return_pct_sum": -4.77,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EMB",
+          "trades": 2,
+          "total_return_pct_sum": 7.46,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "EMR",
+          "trades": 3,
+          "total_return_pct_sum": -6.94,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "EQT",
+          "trades": 2,
+          "total_return_pct_sum": -3.8,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ESS",
+          "trades": 1,
+          "total_return_pct_sum": -4.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ETN",
+          "trades": 2,
+          "total_return_pct_sum": -16.83,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EVRG",
+          "trades": 3,
+          "total_return_pct_sum": 36.33,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EWJ",
+          "trades": 3,
+          "total_return_pct_sum": 17.03,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "EXE",
+          "trades": 1,
+          "total_return_pct_sum": -1.02,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "FAST",
+          "trades": 2,
+          "total_return_pct_sum": 29.9,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FDX",
+          "trades": 1,
+          "total_return_pct_sum": -9.69,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "FIX",
+          "trades": 3,
+          "total_return_pct_sum": 51.93,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FOXA",
+          "trades": 2,
+          "total_return_pct_sum": 66.71,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FTNT",
+          "trades": 3,
+          "total_return_pct_sum": -18.33,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "FUBO",
+          "trades": 2,
+          "total_return_pct_sum": -51.36,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "FVRR",
+          "trades": 1,
+          "total_return_pct_sum": -33.04,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "FXI",
+          "trades": 5,
+          "total_return_pct_sum": 47.74,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GDDY",
+          "trades": 1,
+          "total_return_pct_sum": 15.4,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GE",
+          "trades": 4,
+          "total_return_pct_sum": 18.57,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GEN",
+          "trades": 2,
+          "total_return_pct_sum": -7.6,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GIS",
+          "trades": 2,
+          "total_return_pct_sum": -19.05,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GLD",
+          "trades": 2,
+          "total_return_pct_sum": 35.49,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GM",
+          "trades": 2,
+          "total_return_pct_sum": 10.32,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GOOGL",
+          "trades": 2,
+          "total_return_pct_sum": -19.65,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GRMN",
+          "trades": 5,
+          "total_return_pct_sum": 25.52,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GS",
+          "trades": 3,
+          "total_return_pct_sum": 8.99,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "HCA",
+          "trades": 1,
+          "total_return_pct_sum": 13.29,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HII",
+          "trades": 2,
+          "total_return_pct_sum": -35.9,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HON",
+          "trades": 4,
+          "total_return_pct_sum": -1.9,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "HOOD",
+          "trades": 1,
+          "total_return_pct_sum": 338.65,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HPQ",
+          "trades": 1,
+          "total_return_pct_sum": -15.62,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HYG",
+          "trades": 4,
+          "total_return_pct_sum": 3.04,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "IBM",
+          "trades": 1,
+          "total_return_pct_sum": 20.9,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IJH",
+          "trades": 1,
+          "total_return_pct_sum": -12.12,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IJR",
+          "trades": 1,
+          "total_return_pct_sum": -17.42,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "INCY",
+          "trades": 3,
+          "total_return_pct_sum": -19.34,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "INVH",
+          "trades": 2,
+          "total_return_pct_sum": -7.19,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "IONQ",
+          "trades": 1,
+          "total_return_pct_sum": -6.77,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IR",
+          "trades": 1,
+          "total_return_pct_sum": -1.54,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IT",
+          "trades": 1,
+          "total_return_pct_sum": -12.84,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IWM",
+          "trades": 1,
+          "total_return_pct_sum": -16.58,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "J",
+          "trades": 3,
+          "total_return_pct_sum": -6.52,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "JCI",
+          "trades": 4,
+          "total_return_pct_sum": 21.64,
+          "win_rate_pct": 75.0
+        },
+        {
+          "symbol": "JNJ",
+          "trades": 2,
+          "total_return_pct_sum": 7.93,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "JPM",
+          "trades": 3,
+          "total_return_pct_sum": 24.99,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "KEYS",
+          "trades": 2,
+          "total_return_pct_sum": -8.86,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "KKR",
+          "trades": 2,
+          "total_return_pct_sum": 13.95,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "KMI",
+          "trades": 2,
+          "total_return_pct_sum": -3.71,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "KO",
+          "trades": 2,
+          "total_return_pct_sum": 15.92,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "L",
+          "trades": 2,
+          "total_return_pct_sum": 14.56,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LH",
+          "trades": 1,
+          "total_return_pct_sum": 18.02,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LIN",
+          "trades": 2,
+          "total_return_pct_sum": -1.33,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "LLY",
+          "trades": 1,
+          "total_return_pct_sum": -1.61,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LMT",
+          "trades": 1,
+          "total_return_pct_sum": -20.2,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LOW",
+          "trades": 1,
+          "total_return_pct_sum": -8.85,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LQD",
+          "trades": 2,
+          "total_return_pct_sum": -0.52,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LRCX",
+          "trades": 1,
+          "total_return_pct_sum": 9.37,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LYFT",
+          "trades": 1,
+          "total_return_pct_sum": 5.79,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MA",
+          "trades": 3,
+          "total_return_pct_sum": 2.66,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "MCD",
+          "trades": 2,
+          "total_return_pct_sum": 5.73,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MCK",
+          "trades": 2,
+          "total_return_pct_sum": 19.21,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MDT",
+          "trades": 3,
+          "total_return_pct_sum": 3.69,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "META",
+          "trades": 1,
+          "total_return_pct_sum": 50.76,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MMM",
+          "trades": 1,
+          "total_return_pct_sum": 2.75,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MOS",
+          "trades": 1,
+          "total_return_pct_sum": -14.73,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MRK",
+          "trades": 1,
+          "total_return_pct_sum": -10.22,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MRVL",
+          "trades": 3,
+          "total_return_pct_sum": -9.09,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "MS",
+          "trades": 4,
+          "total_return_pct_sum": 19.82,
+          "win_rate_pct": 75.0
+        },
+        {
+          "symbol": "MSFT",
+          "trades": 2,
+          "total_return_pct_sum": 2.37,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MTD",
+          "trades": 1,
+          "total_return_pct_sum": -5.67,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MUB",
+          "trades": 2,
+          "total_return_pct_sum": -2.83,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NDAQ",
+          "trades": 1,
+          "total_return_pct_sum": 9.74,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NEE",
+          "trades": 3,
+          "total_return_pct_sum": -21.06,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NEM",
+          "trades": 2,
+          "total_return_pct_sum": 34.71,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NET",
+          "trades": 1,
+          "total_return_pct_sum": 71.35,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NFLX",
+          "trades": 1,
+          "total_return_pct_sum": 27.54,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NRG",
+          "trades": 3,
+          "total_return_pct_sum": 40.14,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "NTRS",
+          "trades": 2,
+          "total_return_pct_sum": 5.33,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "OKE",
+          "trades": 1,
+          "total_return_pct_sum": 2.35,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "OKTA",
+          "trades": 2,
+          "total_return_pct_sum": -22.22,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ORCL",
+          "trades": 3,
+          "total_return_pct_sum": 68.49,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "OTIS",
+          "trades": 2,
+          "total_return_pct_sum": -7.49,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "PANW",
+          "trades": 2,
+          "total_return_pct_sum": 1.42,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "PCG",
+          "trades": 1,
+          "total_return_pct_sum": -17.95,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PENN",
+          "trades": 1,
+          "total_return_pct_sum": -23.07,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PEP",
+          "trades": 1,
+          "total_return_pct_sum": -8.48,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PFE",
+          "trades": 1,
+          "total_return_pct_sum": -23.05,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PG",
+          "trades": 3,
+          "total_return_pct_sum": -6.33,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "PGR",
+          "trades": 1,
+          "total_return_pct_sum": -1.2,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PINS",
+          "trades": 1,
+          "total_return_pct_sum": -4.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PLTR",
+          "trades": 1,
+          "total_return_pct_sum": 578.23,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PM",
+          "trades": 2,
+          "total_return_pct_sum": 35.5,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PNW",
+          "trades": 1,
+          "total_return_pct_sum": 2.81,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PPL",
+          "trades": 1,
+          "total_return_pct_sum": 10.45,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PTON",
+          "trades": 1,
+          "total_return_pct_sum": -19.21,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PYPL",
+          "trades": 1,
+          "total_return_pct_sum": 5.85,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "QCOM",
+          "trades": 1,
+          "total_return_pct_sum": -20.76,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "QQQ",
+          "trades": 2,
+          "total_return_pct_sum": -9.62,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "RBLX",
+          "trades": 2,
+          "total_return_pct_sum": 101.41,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "RCL",
+          "trades": 2,
+          "total_return_pct_sum": 91.72,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "RIVN",
+          "trades": 1,
+          "total_return_pct_sum": -14.13,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "RL",
+          "trades": 2,
+          "total_return_pct_sum": 3.54,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ROL",
+          "trades": 3,
+          "total_return_pct_sum": 18.8,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "RSG",
+          "trades": 3,
+          "total_return_pct_sum": 17.68,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "RTX",
+          "trades": 3,
+          "total_return_pct_sum": 18.78,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "SBAC",
+          "trades": 1,
+          "total_return_pct_sum": 1.32,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SBUX",
+          "trades": 3,
+          "total_return_pct_sum": -16.75,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "SCZ",
+          "trades": 3,
+          "total_return_pct_sum": 14.22,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "SHOP",
+          "trades": 3,
+          "total_return_pct_sum": -14.58,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "SHW",
+          "trades": 1,
+          "total_return_pct_sum": -10.62,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SHY",
+          "trades": 10,
+          "total_return_pct_sum": -2.07,
+          "win_rate_pct": 30.0
+        },
+        {
+          "symbol": "SLV",
+          "trades": 1,
+          "total_return_pct_sum": 12.45,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SMCI",
+          "trades": 1,
+          "total_return_pct_sum": -12.33,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SNAP",
+          "trades": 1,
+          "total_return_pct_sum": -38.65,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SO",
+          "trades": 1,
+          "total_return_pct_sum": 8.64,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SOFI",
+          "trades": 1,
+          "total_return_pct_sum": 40.31,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SOLV",
+          "trades": 2,
+          "total_return_pct_sum": -10.43,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SPY",
+          "trades": 2,
+          "total_return_pct_sum": -6.15,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "STT",
+          "trades": 3,
+          "total_return_pct_sum": 16.82,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "SW",
+          "trades": 1,
+          "total_return_pct_sum": -6.89,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SYF",
+          "trades": 3,
+          "total_return_pct_sum": 13.52,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "T",
+          "trades": 2,
+          "total_return_pct_sum": 6.22,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "TECH",
+          "trades": 1,
+          "total_return_pct_sum": -27.23,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TJX",
+          "trades": 1,
+          "total_return_pct_sum": 26.14,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TKO",
+          "trades": 2,
+          "total_return_pct_sum": 62.02,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TLT",
+          "trades": 1,
+          "total_return_pct_sum": -5.37,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TMO",
+          "trades": 1,
+          "total_return_pct_sum": -23.8,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TPL",
+          "trades": 3,
+          "total_return_pct_sum": 5.94,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "TRMB",
+          "trades": 2,
+          "total_return_pct_sum": -14.61,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "TSCO",
+          "trades": 2,
+          "total_return_pct_sum": -4.17,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "TT",
+          "trades": 1,
+          "total_return_pct_sum": 1.3,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "TTD",
+          "trades": 2,
+          "total_return_pct_sum": -21.76,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "U",
+          "trades": 1,
+          "total_return_pct_sum": 52.88,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "UAL",
+          "trades": 1,
+          "total_return_pct_sum": 13.41,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "UHS",
+          "trades": 1,
+          "total_return_pct_sum": -10.82,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UNH",
+          "trades": 2,
+          "total_return_pct_sum": -14.61,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UNP",
+          "trades": 1,
+          "total_return_pct_sum": -10.5,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UPST",
+          "trades": 1,
+          "total_return_pct_sum": -24.55,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UPWK",
+          "trades": 1,
+          "total_return_pct_sum": -11.96,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "USB",
+          "trades": 2,
+          "total_return_pct_sum": -19.15,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "USO",
+          "trades": 1,
+          "total_return_pct_sum": -8.04,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "V",
+          "trades": 4,
+          "total_return_pct_sum": 3.28,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "VICI",
+          "trades": 1,
+          "total_return_pct_sum": 4.54,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VNQ",
+          "trades": 1,
+          "total_return_pct_sum": 1.35,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VNQI",
+          "trades": 3,
+          "total_return_pct_sum": -2.22,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "VRSN",
+          "trades": 2,
+          "total_return_pct_sum": 34.57,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VST",
+          "trades": 3,
+          "total_return_pct_sum": 44.07,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "VTI",
+          "trades": 2,
+          "total_return_pct_sum": -6.77,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "VWO",
+          "trades": 1,
+          "total_return_pct_sum": 7.34,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VZ",
+          "trades": 5,
+          "total_return_pct_sum": 10.39,
+          "win_rate_pct": 80.0
+        },
+        {
+          "symbol": "W",
+          "trades": 1,
+          "total_return_pct_sum": -0.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "WEC",
+          "trades": 1,
+          "total_return_pct_sum": 14.82,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WFC",
+          "trades": 4,
+          "total_return_pct_sum": 19.94,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "WM",
+          "trades": 3,
+          "total_return_pct_sum": 10.83,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "WMT",
+          "trades": 1,
+          "total_return_pct_sum": 8.02,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WRB",
+          "trades": 3,
+          "total_return_pct_sum": 20.8,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "WTW",
+          "trades": 1,
+          "total_return_pct_sum": 2.89,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XEL",
+          "trades": 3,
+          "total_return_pct_sum": 8.67,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "XLF",
+          "trades": 2,
+          "total_return_pct_sum": 4.19,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "XLI",
+          "trades": 2,
+          "total_return_pct_sum": -1.44,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "XLK",
+          "trades": 2,
+          "total_return_pct_sum": -19.23,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "XLP",
+          "trades": 1,
+          "total_return_pct_sum": 7.11,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLY",
+          "trades": 2,
+          "total_return_pct_sum": 25.63,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "XYZ",
+          "trades": 1,
+          "total_return_pct_sum": -25.02,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ZBRA",
+          "trades": 1,
+          "total_return_pct_sum": 3.16,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ZM",
+          "trades": 1,
+          "total_return_pct_sum": -8.93,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ZS",
+          "trades": 1,
+          "total_return_pct_sum": 32.97,
+          "win_rate_pct": 100.0
+        }
+      ]
+    },
+    {
+      "window": 4,
+      "start": "2025-08-20",
+      "end": "2026-11-19",
+      "symbols_with_trades": 176,
+      "total_trades": 258,
+      "avg_return_pct_per_trade_sum": 2.26,
+      "pct_symbols_profitable": 50.57,
+      "detail": [
+        {
+          "symbol": "AAPL",
+          "trades": 2,
+          "total_return_pct_sum": 26.9,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ABBV",
+          "trades": 2,
+          "total_return_pct_sum": 32.13,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ABNB",
+          "trades": 2,
+          "total_return_pct_sum": 11.73,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ADM",
+          "trades": 1,
+          "total_return_pct_sum": 12.9,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AFL",
+          "trades": 1,
+          "total_return_pct_sum": 3.8,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AGG",
+          "trades": 2,
+          "total_return_pct_sum": -5.56,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AJG",
+          "trades": 1,
+          "total_return_pct_sum": -3.91,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ALGN",
+          "trades": 1,
+          "total_return_pct_sum": -10.51,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AMAT",
+          "trades": 1,
+          "total_return_pct_sum": 43.5,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "AMD",
+          "trades": 3,
+          "total_return_pct_sum": 91.3,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "AME",
+          "trades": 1,
+          "total_return_pct_sum": 17.54,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "APD",
+          "trades": 1,
+          "total_return_pct_sum": 3.56,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "APP",
+          "trades": 1,
+          "total_return_pct_sum": -25.4,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "AVGO",
+          "trades": 2,
+          "total_return_pct_sum": -28.23,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "AVY",
+          "trades": 1,
+          "total_return_pct_sum": -0.2,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "BBY",
+          "trades": 1,
+          "total_return_pct_sum": 18.58,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BIIB",
+          "trades": 1,
+          "total_return_pct_sum": 40.71,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BILL",
+          "trades": 1,
+          "total_return_pct_sum": 20.66,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "BLK",
+          "trades": 1,
+          "total_return_pct_sum": -1.18,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CARG",
+          "trades": 2,
+          "total_return_pct_sum": -15.56,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CAT",
+          "trades": 1,
+          "total_return_pct_sum": 37.29,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CBOE",
+          "trades": 1,
+          "total_return_pct_sum": 1.12,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "CCL",
+          "trades": 1,
+          "total_return_pct_sum": -19.04,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CHWY",
+          "trades": 1,
+          "total_return_pct_sum": -47.03,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CI",
+          "trades": 1,
+          "total_return_pct_sum": -5.26,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CL",
+          "trades": 1,
+          "total_return_pct_sum": 7.42,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "COF",
+          "trades": 1,
+          "total_return_pct_sum": -21.6,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "COIN",
+          "trades": 1,
+          "total_return_pct_sum": -69.14,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "COO",
+          "trades": 1,
+          "total_return_pct_sum": -23.75,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CSCO",
+          "trades": 2,
+          "total_return_pct_sum": 27.96,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "CVNA",
+          "trades": 1,
+          "total_return_pct_sum": -16.98,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "CVX",
+          "trades": 2,
+          "total_return_pct_sum": 35.31,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "DDOG",
+          "trades": 3,
+          "total_return_pct_sum": -60.96,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DE",
+          "trades": 1,
+          "total_return_pct_sum": 11.5,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DHR",
+          "trades": 2,
+          "total_return_pct_sum": -22.12,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DIA",
+          "trades": 1,
+          "total_return_pct_sum": 10.73,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DIS",
+          "trades": 1,
+          "total_return_pct_sum": -1.67,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DLTR",
+          "trades": 1,
+          "total_return_pct_sum": 37.14,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DOCU",
+          "trades": 1,
+          "total_return_pct_sum": 0.74,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "DOW",
+          "trades": 1,
+          "total_return_pct_sum": -21.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "DVN",
+          "trades": 2,
+          "total_return_pct_sum": 20.53,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "EEM",
+          "trades": 3,
+          "total_return_pct_sum": 5.74,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "EFA",
+          "trades": 3,
+          "total_return_pct_sum": 3.22,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "EL",
+          "trades": 1,
+          "total_return_pct_sum": -8.98,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EMR",
+          "trades": 1,
+          "total_return_pct_sum": 18.14,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "EQT",
+          "trades": 1,
+          "total_return_pct_sum": -19.12,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ESS",
+          "trades": 2,
+          "total_return_pct_sum": -5.74,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ETN",
+          "trades": 2,
+          "total_return_pct_sum": -15.19,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "ETSY",
+          "trades": 2,
+          "total_return_pct_sum": -14.76,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EWJ",
+          "trades": 3,
+          "total_return_pct_sum": 10.57,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "EXE",
+          "trades": 1,
+          "total_return_pct_sum": -28.13,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "EXR",
+          "trades": 1,
+          "total_return_pct_sum": 6.72,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FAST",
+          "trades": 3,
+          "total_return_pct_sum": -4.14,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "FDX",
+          "trades": 2,
+          "total_return_pct_sum": 35.14,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FERG",
+          "trades": 3,
+          "total_return_pct_sum": -9.24,
+          "win_rate_pct": 33.33
+        },
+        {
+          "symbol": "FOXA",
+          "trades": 1,
+          "total_return_pct_sum": -4.6,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "FTNT",
+          "trades": 1,
+          "total_return_pct_sum": 8.33,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "FXI",
+          "trades": 1,
+          "total_return_pct_sum": -16.98,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "GEN",
+          "trades": 1,
+          "total_return_pct_sum": 1.36,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "GLD",
+          "trades": 3,
+          "total_return_pct_sum": -3.92,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "GM",
+          "trades": 2,
+          "total_return_pct_sum": 17.49,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "GRMN",
+          "trades": 1,
+          "total_return_pct_sum": 15.38,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HAL",
+          "trades": 1,
+          "total_return_pct_sum": 10.82,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HCA",
+          "trades": 1,
+          "total_return_pct_sum": 4.68,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HII",
+          "trades": 1,
+          "total_return_pct_sum": -18.31,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HON",
+          "trades": 1,
+          "total_return_pct_sum": -10.77,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HPQ",
+          "trades": 1,
+          "total_return_pct_sum": -7.5,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "HST",
+          "trades": 2,
+          "total_return_pct_sum": 36.78,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HUM",
+          "trades": 1,
+          "total_return_pct_sum": 0.84,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "HYG",
+          "trades": 4,
+          "total_return_pct_sum": -4.91,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IBM",
+          "trades": 1,
+          "total_return_pct_sum": -13.11,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IEX",
+          "trades": 1,
+          "total_return_pct_sum": 10.34,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IJH",
+          "trades": 1,
+          "total_return_pct_sum": 9.48,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "IJR",
+          "trades": 1,
+          "total_return_pct_sum": 16.13,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "INCY",
+          "trades": 2,
+          "total_return_pct_sum": 32.4,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "INTC",
+          "trades": 2,
+          "total_return_pct_sum": 101.08,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "INVH",
+          "trades": 1,
+          "total_return_pct_sum": -11.54,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IR",
+          "trades": 1,
+          "total_return_pct_sum": -6.8,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "IWM",
+          "trades": 1,
+          "total_return_pct_sum": 10.95,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "J",
+          "trades": 1,
+          "total_return_pct_sum": -16.76,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "JCI",
+          "trades": 2,
+          "total_return_pct_sum": -3.82,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "JNJ",
+          "trades": 1,
+          "total_return_pct_sum": 3.95,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "KEYS",
+          "trades": 2,
+          "total_return_pct_sum": 60.47,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "KMI",
+          "trades": 1,
+          "total_return_pct_sum": 10.99,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "L",
+          "trades": 1,
+          "total_return_pct_sum": 0.66,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LH",
+          "trades": 1,
+          "total_return_pct_sum": 35.0,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LIN",
+          "trades": 1,
+          "total_return_pct_sum": -1.05,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LLY",
+          "trades": 1,
+          "total_return_pct_sum": 33.02,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LMT",
+          "trades": 1,
+          "total_return_pct_sum": 17.99,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "LOW",
+          "trades": 1,
+          "total_return_pct_sum": -10.87,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "LVS",
+          "trades": 1,
+          "total_return_pct_sum": 3.24,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MAS",
+          "trades": 2,
+          "total_return_pct_sum": 3.4,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MCK",
+          "trades": 2,
+          "total_return_pct_sum": 21.83,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MGM",
+          "trades": 1,
+          "total_return_pct_sum": -9.11,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MMM",
+          "trades": 1,
+          "total_return_pct_sum": 10.98,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MOS",
+          "trades": 1,
+          "total_return_pct_sum": -40.7,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MRK",
+          "trades": 1,
+          "total_return_pct_sum": 42.73,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MRVL",
+          "trades": 1,
+          "total_return_pct_sum": 53.18,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "MSFT",
+          "trades": 1,
+          "total_return_pct_sum": -7.02,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "MTD",
+          "trades": 2,
+          "total_return_pct_sum": -18.33,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "MUB",
+          "trades": 4,
+          "total_return_pct_sum": -5.45,
+          "win_rate_pct": 25.0
+        },
+        {
+          "symbol": "NDAQ",
+          "trades": 2,
+          "total_return_pct_sum": -2.94,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NEE",
+          "trades": 1,
+          "total_return_pct_sum": 1.27,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NEM",
+          "trades": 1,
+          "total_return_pct_sum": -11.51,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "NET",
+          "trades": 1,
+          "total_return_pct_sum": 5.14,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NVDA",
+          "trades": 1,
+          "total_return_pct_sum": 2.03,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "NXPI",
+          "trades": 1,
+          "total_return_pct_sum": 9.53,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "OKE",
+          "trades": 1,
+          "total_return_pct_sum": 0.35,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "OKTA",
+          "trades": 1,
+          "total_return_pct_sum": 18.7,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "ON",
+          "trades": 1,
+          "total_return_pct_sum": 48.32,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PANW",
+          "trades": 2,
+          "total_return_pct_sum": -12.6,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "PATH",
+          "trades": 1,
+          "total_return_pct_sum": -21.55,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PCG",
+          "trades": 1,
+          "total_return_pct_sum": -12.96,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PENN",
+          "trades": 1,
+          "total_return_pct_sum": -11.81,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PEP",
+          "trades": 1,
+          "total_return_pct_sum": -5.55,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PFE",
+          "trades": 1,
+          "total_return_pct_sum": 7.52,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PGR",
+          "trades": 1,
+          "total_return_pct_sum": 0.19,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PINS",
+          "trades": 1,
+          "total_return_pct_sum": -32.4,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "PKG",
+          "trades": 1,
+          "total_return_pct_sum": 6.56,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PM",
+          "trades": 1,
+          "total_return_pct_sum": 11.64,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PSX",
+          "trades": 2,
+          "total_return_pct_sum": 84.38,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "PYPL",
+          "trades": 1,
+          "total_return_pct_sum": -0.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "QCOM",
+          "trades": 2,
+          "total_return_pct_sum": -45.55,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "QQQ",
+          "trades": 2,
+          "total_return_pct_sum": 6.71,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "RCL",
+          "trades": 1,
+          "total_return_pct_sum": -2.69,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "REGN",
+          "trades": 1,
+          "total_return_pct_sum": -17.8,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ROL",
+          "trades": 2,
+          "total_return_pct_sum": -18.69,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "RSG",
+          "trades": 1,
+          "total_return_pct_sum": 10.74,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "S",
+          "trades": 1,
+          "total_return_pct_sum": -0.98,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SBUX",
+          "trades": 1,
+          "total_return_pct_sum": 14.29,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SCZ",
+          "trades": 3,
+          "total_return_pct_sum": 5.43,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "SHOP",
+          "trades": 1,
+          "total_return_pct_sum": -10.07,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SHW",
+          "trades": 1,
+          "total_return_pct_sum": -3.08,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SHY",
+          "trades": 13,
+          "total_return_pct_sum": -6.8,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SLB",
+          "trades": 1,
+          "total_return_pct_sum": 5.78,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SLV",
+          "trades": 1,
+          "total_return_pct_sum": -41.25,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SMCI",
+          "trades": 2,
+          "total_return_pct_sum": -95.69,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SOLV",
+          "trades": 1,
+          "total_return_pct_sum": -4.15,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SPY",
+          "trades": 3,
+          "total_return_pct_sum": 7.82,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "SRE",
+          "trades": 1,
+          "total_return_pct_sum": -10.61,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "STT",
+          "trades": 2,
+          "total_return_pct_sum": 38.95,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "SW",
+          "trades": 1,
+          "total_return_pct_sum": -20.6,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "SYF",
+          "trades": 1,
+          "total_return_pct_sum": -15.19,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TECH",
+          "trades": 1,
+          "total_return_pct_sum": -0.02,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TFC",
+          "trades": 2,
+          "total_return_pct_sum": 1.37,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "TJX",
+          "trades": 1,
+          "total_return_pct_sum": -19.4,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TLT",
+          "trades": 1,
+          "total_return_pct_sum": -8.41,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TMO",
+          "trades": 2,
+          "total_return_pct_sum": -17.42,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "TPL",
+          "trades": 2,
+          "total_return_pct_sum": -59.26,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TSCO",
+          "trades": 1,
+          "total_return_pct_sum": -13.93,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TT",
+          "trades": 1,
+          "total_return_pct_sum": -5.72,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "TXN",
+          "trades": 1,
+          "total_return_pct_sum": 23.05,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "UAL",
+          "trades": 1,
+          "total_return_pct_sum": -6.35,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UHS",
+          "trades": 2,
+          "total_return_pct_sum": -8.31,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UNH",
+          "trades": 1,
+          "total_return_pct_sum": -1.24,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "UNP",
+          "trades": 1,
+          "total_return_pct_sum": 26.32,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "UPS",
+          "trades": 2,
+          "total_return_pct_sum": -1.12,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "USB",
+          "trades": 1,
+          "total_return_pct_sum": 22.6,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "V",
+          "trades": 1,
+          "total_return_pct_sum": 12.45,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "VMC",
+          "trades": 1,
+          "total_return_pct_sum": -8.58,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "VNQI",
+          "trades": 2,
+          "total_return_pct_sum": -5.26,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "VRSN",
+          "trades": 2,
+          "total_return_pct_sum": -8.94,
+          "win_rate_pct": 50.0
+        },
+        {
+          "symbol": "VTI",
+          "trades": 3,
+          "total_return_pct_sum": 7.44,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "VWO",
+          "trades": 3,
+          "total_return_pct_sum": -2.22,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "VZ",
+          "trades": 1,
+          "total_return_pct_sum": 0.23,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WAT",
+          "trades": 1,
+          "total_return_pct_sum": 6.18,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WFC",
+          "trades": 1,
+          "total_return_pct_sum": -7.22,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "WMT",
+          "trades": 1,
+          "total_return_pct_sum": 21.57,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "WRB",
+          "trades": 1,
+          "total_return_pct_sum": 5.35,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLE",
+          "trades": 1,
+          "total_return_pct_sum": 40.32,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XLK",
+          "trades": 3,
+          "total_return_pct_sum": 19.42,
+          "win_rate_pct": 66.67
+        },
+        {
+          "symbol": "XLV",
+          "trades": 1,
+          "total_return_pct_sum": 18.9,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XOM",
+          "trades": 1,
+          "total_return_pct_sum": 43.9,
+          "win_rate_pct": 100.0
+        },
+        {
+          "symbol": "XYZ",
+          "trades": 1,
+          "total_return_pct_sum": -6.47,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ZBRA",
+          "trades": 1,
+          "total_return_pct_sum": -10.97,
+          "win_rate_pct": 0.0
+        },
+        {
+          "symbol": "ZM",
+          "trades": 1,
+          "total_return_pct_sum": 7.99,
+          "win_rate_pct": 100.0
+        }
+      ]
+    }
+  ]
+}
