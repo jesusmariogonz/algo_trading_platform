@@ -28,8 +28,10 @@ from src.broker.ibkr_adapter import (
     OrdenNoLlenada,
     conectar,
     desconectar,
+    ejecuciones_de_hoy,
     ejecutar_orden_mercado,
     equity_total_usd,
+    posiciones_reales,
     posiciones_reales_con_costo,
 )
 from src.portfolio.allocation import BUCKETS, get_usd_mxn_rate
@@ -597,5 +599,40 @@ def cerrar_posicion_manual_live(bucket: str, symbol: str, authorization: str | N
         raise HTTPException(status_code=400, detail=str(e))
     except OrdenNoLlenada as e:
         raise HTTPException(status_code=502, detail=f"Orden no se llenó, posición sigue abierta: {e}")
+    finally:
+        desconectar(ib)
+
+
+@app.get("/live/ejecuciones-hoy")
+def ejecuciones_hoy_live(authorization: str | None = Header(None)):
+    """Solo lectura: ejecuciones reales del día según IBKR (símbolo, lado,
+    acciones, precio, hora) — para conocer el precio de llenado de una orden
+    que quedó en cola y se ejecutó sola."""
+    _verificar_token(authorization)
+
+    ib = conectar()
+    try:
+        return {"ejecuciones": ejecuciones_de_hoy(ib)}
+    finally:
+        desconectar(ib)
+
+
+@app.post("/admin/live/registrar-cierre-sin-orden")
+def registrar_cierre_sin_orden_live(
+    bucket: str, symbol: str, precio_salida: float, fecha_salida: str | None = None,
+    authorization: str | None = Header(None),
+):
+    """Registra en state.json el cierre de una posición que YA se vendió en
+    la cuenta (orden que quedó en cola y se llenó sola), SIN mandar ninguna
+    orden. Verifica contra IBKR que la cuenta ya no tiene esas acciones; si
+    las tiene, se niega (usa /admin/live/cerrar-posicion-manual)."""
+    _verificar_token(authorization)
+
+    ib = conectar()
+    try:
+        en_cuenta = posiciones_reales(ib).get(symbol, 0)
+        return live_engine.registrar_cierre_sin_orden(bucket, symbol, precio_salida, en_cuenta, fecha_salida)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
     finally:
         desconectar(ib)

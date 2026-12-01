@@ -1055,6 +1055,65 @@ def cerrar_posicion_manual(bucket: str, symbol: str, ib) -> dict:
     }
 
 
+def registrar_cierre_sin_orden(
+    bucket: str, symbol: str, precio_salida: float, shares_en_cuenta: int, fecha_salida: str | None = None,
+) -> dict:
+    """Registra en el estado el cierre de una posición que YA se vendió en
+    la cuenta (típicamente una orden que quedó PreSubmitted y se llenó sola
+    a la apertura), sin mandar ninguna orden. Solo corrige el estado local.
+
+    Se niega si la cuenta todavía tiene las acciones (`shares_en_cuenta` >=
+    las de la posición): ahí el cierre no ocurrió y hay que usar
+    `cerrar_posicion_manual`, no inventar una venta que no pasó. El
+    producto va todo a cash, igual que en el cierre manual."""
+    if bucket not in ACTIVE_BUCKETS:
+        raise ValueError(f"'{bucket}' no es un bucket válido del motor en vivo ({ACTIVE_BUCKETS})")
+    if not (isinstance(precio_salida, (int, float)) and math.isfinite(precio_salida) and precio_salida > 0):
+        raise ValueError(f"precio_salida debe ser un número positivo, no {precio_salida!r}")
+
+    state = load_state()
+    bucket_state = state.get(bucket)
+    if bucket_state is None:
+        raise ValueError(f"'{bucket}' no tiene estado todavía (no ha corrido ningún tick)")
+
+    open_positions = bucket_state.get("open_positions", [])
+    pos = next((p for p in open_positions if p["symbol"] == symbol), None)
+    if pos is None:
+        raise ValueError(f"'{symbol}' no está abierto en '{bucket}' — nada que registrar")
+    if shares_en_cuenta >= pos["shares"]:
+        raise ValueError(
+            f"la cuenta todavía tiene {shares_en_cuenta} de {symbol} (el estado tiene {pos['shares']}): "
+            "la venta no ocurrió, usa cerrar-posicion-manual en vez de registrar un cierre"
+        )
+
+    proceeds = precio_salida * pos["shares"]
+    pnl = proceeds - pos["entry_price"] * pos["shares"]
+
+    cerrada = {
+        **pos,
+        "exit_date": fecha_salida or date.today().isoformat(),
+        "exit_price": round(precio_salida, 2),
+        "pnl": round(pnl, 2),
+        "pnl_pct": round((proceeds / (pos["entry_price"] * pos["shares"]) - 1) * 100, 2),
+        "reason": "orden_en_cola_llenada",
+    }
+
+    bucket_state["open_positions"] = [p for p in open_positions if p["symbol"] != symbol]
+    bucket_state.setdefault("closed_positions", []).append(cerrada)
+    bucket_state["cash"] = round(bucket_state.get("cash", 0.0) + proceeds, 2)
+    save_state(state)
+
+    return {
+        "bucket": bucket,
+        "symbol": symbol,
+        "shares": pos["shares"],
+        "precio_salida": round(precio_salida, 2),
+        "proceeds_usd": round(proceeds, 2),
+        "pnl": round(pnl, 2),
+        "cash_resultante": bucket_state["cash"],
+    }
+
+
 def corregir_retorno_historico(bucket: str, fecha: str) -> dict:
     """Recalcula cumulative_return_pct/drawdown_pct de UNA entrada ya
     guardada en el historial, usando el starting_capital ACTUAL del

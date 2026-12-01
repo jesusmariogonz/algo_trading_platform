@@ -1202,3 +1202,52 @@ def test_fusion_ignora_lo_de_otro_dia_y_quita_lo_que_ya_quedo_abierto():
     fusion = live_engine._fusionar_descartados(ayer, "2026-11-10", hoy, {"VTI"})
 
     assert [(c["symbol"], c["reason"]) for c in fusion] == [("ETSY", "mercado_cerrado")]
+
+
+def _estado_con_ko():
+    return {"mediano_plazo": {"cash": -287.05, "open_positions": [
+        {"symbol": "KO", "strategy": "trend_following", "entry_date": "2026-11-08", "entry_price": 94.37, "stop_price": 95.94, "shares": 2},
+        {"symbol": "PFE", "strategy": "trend_following", "entry_date": "2026-11-08", "entry_price": 28.93, "stop_price": 28.03, "shares": 7},
+    ], "closed_positions": []}}
+
+
+def test_registrar_cierre_sin_orden_mueve_a_cerradas_suma_al_cash_y_no_manda_ordenes(monkeypatch):
+    live_engine.save_state(_estado_con_ko())
+    monkeypatch.setattr(
+        live_engine, "ejecutar_orden_mercado",
+        lambda *a, **k: pytest.fail("no debe mandar ninguna orden"),
+    )
+
+    r = live_engine.registrar_cierre_sin_orden("mediano_plazo", "KO", 95.30, shares_en_cuenta=0, fecha_salida="2026-12-01")
+
+    assert r["proceeds_usd"] == 190.6
+    assert r["pnl"] == pytest.approx(190.6 - 188.74)
+    estado = live_engine.load_state()["mediano_plazo"]
+    assert [p["symbol"] for p in estado["open_positions"]] == ["PFE"]  # PFE no se tocó
+    assert estado["cash"] == pytest.approx(-287.05 + 190.6)
+    cerrada = estado["closed_positions"][0]
+    assert (cerrada["symbol"], cerrada["exit_price"], cerrada["exit_date"], cerrada["reason"]) == (
+        "KO", 95.3, "2026-12-01", "orden_en_cola_llenada",
+    )
+
+
+def test_registrar_cierre_sin_orden_se_niega_si_la_cuenta_todavia_tiene_las_acciones():
+    live_engine.save_state(_estado_con_ko())
+    with pytest.raises(ValueError, match="la venta no ocurrió"):
+        live_engine.registrar_cierre_sin_orden("mediano_plazo", "KO", 95.30, shares_en_cuenta=2)
+    assert len(live_engine.load_state()["mediano_plazo"]["open_positions"]) == 2  # estado intacto
+
+
+@pytest.mark.parametrize("precio", [0, -1.0, float("nan"), float("inf")])
+def test_registrar_cierre_sin_orden_rechaza_precios_invalidos(precio):
+    live_engine.save_state(_estado_con_ko())
+    with pytest.raises(ValueError, match="precio_salida"):
+        live_engine.registrar_cierre_sin_orden("mediano_plazo", "KO", precio, shares_en_cuenta=0)
+
+
+def test_registrar_cierre_sin_orden_falla_si_el_simbolo_no_esta_abierto_o_el_bucket_es_invalido():
+    live_engine.save_state(_estado_con_ko())
+    with pytest.raises(ValueError, match="no está abierto"):
+        live_engine.registrar_cierre_sin_orden("mediano_plazo", "AAPL", 100.0, shares_en_cuenta=0)
+    with pytest.raises(ValueError, match="no es un bucket válido"):
+        live_engine.registrar_cierre_sin_orden("bucket_inventado", "KO", 95.3, shares_en_cuenta=0)

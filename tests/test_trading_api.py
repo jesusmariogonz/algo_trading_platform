@@ -834,3 +834,63 @@ def test_segundo_plano_rechaza_una_segunda_corrida_si_ya_hay_una_en_curso(client
 def test_segundo_plano_y_ultima_corrida_requieren_token(client):
     assert client.post("/live/refrescar-en-segundo-plano").status_code == 401
     assert client.get("/live/ultima-corrida").status_code == 401
+
+
+def test_registrar_cierre_sin_orden_requiere_token(client):
+    r = client.post("/admin/live/registrar-cierre-sin-orden?bucket=mediano_plazo&symbol=KO&precio_salida=95.3")
+    assert r.status_code == 401
+
+
+def test_registrar_cierre_sin_orden_verifica_la_cuenta_registra_y_desconecta(client, monkeypatch):
+    llamadas = {}
+    monkeypatch.setattr(trading_api, "conectar", lambda: "ib-falso")
+    monkeypatch.setattr(trading_api, "desconectar", lambda ib: llamadas.setdefault("desconectado", ib))
+    monkeypatch.setattr(trading_api, "posiciones_reales", lambda ib: {"PFE": 7})  # KO ya no está en la cuenta
+
+    def registrar_falso(bucket, symbol, precio, en_cuenta, fecha):
+        llamadas["args"] = (bucket, symbol, precio, en_cuenta, fecha)
+        return {"symbol": symbol, "proceeds_usd": 190.6}
+
+    monkeypatch.setattr(trading_api.live_engine, "registrar_cierre_sin_orden", registrar_falso)
+
+    r = client.post(
+        "/admin/live/registrar-cierre-sin-orden?bucket=mediano_plazo&symbol=KO&precio_salida=95.3&fecha_salida=2026-12-01",
+        headers=HEADERS_OK,
+    )
+
+    assert r.status_code == 200
+    assert llamadas["args"] == ("mediano_plazo", "KO", 95.3, 0, "2026-12-01")
+    assert llamadas["desconectado"] == "ib-falso"
+
+
+def test_registrar_cierre_sin_orden_responde_400_si_el_motor_lo_rechaza(client, monkeypatch):
+    monkeypatch.setattr(trading_api, "conectar", lambda: "ib-falso")
+    monkeypatch.setattr(trading_api, "desconectar", lambda ib: None)
+    monkeypatch.setattr(trading_api, "posiciones_reales", lambda ib: {"KO": 2})
+
+    def rechaza(*a):
+        raise ValueError("la venta no ocurrió")
+
+    monkeypatch.setattr(trading_api.live_engine, "registrar_cierre_sin_orden", rechaza)
+
+    r = client.post(
+        "/admin/live/registrar-cierre-sin-orden?bucket=mediano_plazo&symbol=KO&precio_salida=95.3", headers=HEADERS_OK
+    )
+
+    assert r.status_code == 400
+    assert "la venta no ocurrió" in r.json()["detail"]
+
+
+def test_ejecuciones_hoy_requiere_token_y_devuelve_las_del_dia(client, monkeypatch):
+    assert client.get("/live/ejecuciones-hoy").status_code == 401
+    monkeypatch.setattr(trading_api, "conectar", lambda: "ib-falso")
+    monkeypatch.setattr(trading_api, "desconectar", lambda ib: None)
+    monkeypatch.setattr(
+        trading_api, "ejecuciones_de_hoy",
+        lambda ib: [{"symbol": "KO", "lado": "SLD", "shares": 2.0, "precio": 95.3, "hora": "2026-12-01 09:30:00"}],
+    )
+
+    r = client.get("/live/ejecuciones-hoy", headers=HEADERS_OK)
+
+    assert r.status_code == 200
+    assert r.json()["ejecuciones"][0]["precio"] == 95.3

@@ -398,3 +398,23 @@ def test_sell_con_posicion_suficiente_si_manda_la_orden():
     fill = ibkr_adapter.ejecutar_orden_mercado(ib, "KO", "SELL", 2)
     assert ib._orden_colocada is True
     assert fill.precio_promedio == 50.0
+
+
+class _FillEjecucionFalso:
+    def __init__(self, sec_type, symbol, side, shares, price):
+        self.contract = type("C", (), {"secType": sec_type, "symbol": symbol})()
+        self.execution = type("E", (), {"side": side, "shares": shares, "price": price})()
+        self.time = "2026-12-01 09:30:01"
+
+
+def test_ejecuciones_de_hoy_devuelve_solo_acciones_con_lado_y_precio():
+    class _IBConEjecuciones:
+        def reqExecutions(self):
+            return [
+                _FillEjecucionFalso("STK", "KO", "SLD", 2, 95.3),
+                _FillEjecucionFalso("CASH", "EUR", "BOT", 1000, 1.05),
+            ]
+
+    resultado = ibkr_adapter.ejecuciones_de_hoy(_IBConEjecuciones())
+
+    assert resultado == [{"symbol": "KO", "lado": "SLD", "shares": 2.0, "precio": 95.3, "hora": "2026-12-01 09:30:01"}]

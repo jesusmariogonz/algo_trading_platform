@@ -146,6 +146,24 @@ def posiciones_reales(ib: IB) -> dict[str, int]:
     return out
 
 
+def ejecuciones_de_hoy(ib: IB) -> list[dict]:
+    """Ejecuciones reales (fills) del día según IBKR, solo acciones — para
+    saber a qué precio se llenó una orden que quedó en cola y se ejecutó sola
+    a la apertura. IBKR solo devuelve las del día en curso."""
+    out = []
+    for f in ib.reqExecutions():
+        if f.contract.secType != "STK":
+            continue
+        out.append({
+            "symbol": f.contract.symbol,
+            "lado": f.execution.side,  # BOT = compra, SLD = venta
+            "shares": float(f.execution.shares),
+            "precio": float(f.execution.price),
+            "hora": str(f.time),
+        })
+    return out
+
+
 def posiciones_reales_con_costo(ib: IB) -> dict[str, dict]:
     """symbol -> {"shares": int, "avg_cost": float}, solo para
     acciones (Stock). `avgCost` de IBKR incluye comisiones promediadas
