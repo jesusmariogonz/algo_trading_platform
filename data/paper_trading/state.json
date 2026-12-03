@@ -92,16 +92,16 @@
         "reason": "stop_hit"
       }
     ],
-    "day_start_equity": 411.228199615933,
-    "day_start_date": "2026-12-02",
+    "day_start_equity": 412.70273143635023,
+    "day_start_date": "2026-12-03",
     "daily_loss_tripped_today": false,
     "peak_equity": 435.43098527618366,
-    "last_equity": 412.70273143635023,
-    "blend_last_price": 133.3732586060927,
-    "blend_last_date": "2026-12-02",
+    "last_equity": 411.5892059696872,
+    "blend_last_price": 135.27766522625944,
+    "blend_last_date": "2026-12-03",
     "blend_last_components": {
-      "SPY": 737.8099975585938,
-      "GLD": 334.18499755859375
+      "SPY": 735.080078125,
+      "GLD": 344.9649963378906
     },
     "suspended": false,
     "suspended_reason": null,
@@ -194,16 +194,16 @@
         "reason": "stop_hit"
       }
     ],
-    "day_start_equity": 351.0920597823639,
-    "day_start_date": "2026-12-02",
+    "day_start_equity": 353.7766929109347,
+    "day_start_date": "2026-12-03",
     "daily_loss_tripped_today": false,
     "peak_equity": 369.27973439817663,
-    "last_equity": 353.7766929109347,
-    "blend_last_price": 133.3732586060927,
-    "blend_last_date": "2026-12-02",
+    "last_equity": 351.33499445594987,
+    "blend_last_price": 135.27766522625944,
+    "blend_last_date": "2026-12-03",
     "blend_last_components": {
-      "SPY": 737.8099975585938,
-      "GLD": 334.18499755859375
+      "SPY": 735.080078125,
+      "GLD": 344.9649963378906
     }
   },
   "riesgo_alto": {
@@ -217,7 +217,7 @@
         "strategy": "trend_following",
         "entry_date": "2026-11-11",
         "entry_price": 23.8,
-        "stop_price": 22.401320729936874,
+        "stop_price": 23.37142937523978,
         "initial_stop_price": 20.14,
         "shares": 2
       },
@@ -241,16 +241,16 @@
       }
     ],
     "closed_positions": [],
-    "day_start_equity": 218.68057549456552,
-    "day_start_date": "2026-12-02",
+    "day_start_equity": 221.18919334847413,
+    "day_start_date": "2026-12-03",
     "daily_loss_tripped_today": false,
-    "peak_equity": 221.29331767832812,
-    "last_equity": 221.18919334847413,
-    "blend_last_price": 132.42337097327368,
-    "blend_last_date": "2026-12-02",
+    "peak_equity": 221.85343393468975,
+    "last_equity": 221.85343393468975,
+    "blend_last_price": 134.31421436258546,
+    "blend_last_date": "2026-12-03",
     "blend_last_components": {
-      "SPY": 737.8099975585938,
-      "GLD": 334.18499755859375
+      "SPY": 735.080078125,
+      "GLD": 344.9649963378906
     }
   },
   "_blend_tracking": {
@@ -266,20 +266,20 @@
     "open_positions": [],
     "closed_positions": [],
     "peak_equity": 1683.23,
-    "day_start_equity": 1650.957049708543,
-    "day_start_date": "2026-12-02",
+    "day_start_equity": 1652.577771438322,
+    "day_start_date": "2026-12-03",
     "suspended": false,
     "suspended_reason": null,
     "suspended_since": null,
     "daily_loss_tripped_today": false,
-    "blend_last_price": 118.00144564490878,
-    "blend_last_date": "2026-12-02",
+    "blend_last_price": 118.58313326149944,
+    "blend_last_date": "2026-12-03",
     "blend_last_components": {
-      "SPY": 737.8099975585938,
-      "AGG": 95.19499969482422,
-      "GLD": 334.18499755859375,
-      "VNQ": 95.19999694824219
+      "SPY": 735.080078125,
+      "AGG": 95.25499725341797,
+      "GLD": 344.9649963378906,
+      "VNQ": 94.9800033569336
     },
-    "last_equity": 1652.577771438322
+    "last_equity": 1660.724146424196
   }
 }
