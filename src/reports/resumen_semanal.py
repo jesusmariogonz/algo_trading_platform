@@ -194,10 +194,17 @@ def motor_reverse_winners(ruta: Path, dias: list[pd.Timestamp]) -> dict:
                       "pnl_dia_pct": round((eq / ant - 1) * 100, 2) if ant else None,
                       "compradas": len(compradas), "tickers_comprados": sorted(compradas)})
     total = round(sum(f["pnl_dia_usd"] or 0 for f in filas), 2)
+    fechas_semana = {dia.strftime("%Y-%m-%d") for dia in dias}
+    # Regla vigente desde 2026-12-04: sin stop y sin salida por antigüedad; la única salida es el
+    # recálculo del viernes, ejecutada a la apertura de la siguiente sesión.
     return {"id": "reverse_winners", "nombre": "Reverse Winners (paper portfolio, EXP-005)", "dias": filas,
             "pnl_semana_usd": total, "pnl_semana_pct": round(total / d["capital_inicial"] * 100, 2),
             "n_posiciones_abiertas": d["n_posiciones_abiertas"], "efectivo": d["efectivo"],
-            "primeras_ventas_estimadas": "tras 30 sesiones de mercado desde cada compra (las del 27-nov, ≈ 12-ene-2027)"}
+            "regla_salida": d.get("regla_salida"),
+            "ultimo_rebalanceo": d.get("ultimo_rebalanceo"),
+            "proximo_rebalanceo": d.get("proximo_rebalanceo"),
+            "salidas_programadas": sorted(p["ticker"] for p in d["posiciones_abiertas"] if p.get("salida_programada")),
+            "salidas_ejecutadas_semana": sorted(p["ticker"] for p in d["posiciones_cerradas"] if p.get("exit_fecha") in fechas_semana)}
 
 
 def candidatos(export: dict, paper_state: dict) -> dict:

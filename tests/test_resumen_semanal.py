@@ -70,3 +70,27 @@ def test_borrar_semanas_anteriores_conserva_solo_la_ultima(tmp_path):
     borradas = rs.borrar_semanas_anteriores(tmp_path / "2026-11-27.json")
     assert [b.name for b in borradas] == ["2026-11-20.json"]
     assert sorted(p.name for p in tmp_path.iterdir()) == ["2026-11-27.json", "otro.json"]
+
+
+def test_motor_reverse_winners_refleja_la_regla_de_salida_del_viernes(tmp_path):
+    import json
+    import pandas as pd
+    from src.reports.resumen_semanal import motor_reverse_winners
+
+    d = {
+        "capital_inicial": 1000.0, "efectivo": 0.0, "n_posiciones_abiertas": 2,
+        "regla_salida": "rebalanceo_viernes", "ultimo_rebalanceo": "2026-12-04", "proximo_rebalanceo": "2026-12-11",
+        "historial_diario": [{"fecha": "2026-12-03", "equity": 1100.0}, {"fecha": "2026-12-04", "equity": 1050.0}],
+        "posiciones_abiertas": [
+            {"ticker": "AAA", "entry_fecha": "2026-11-27", "salida_programada": {"decidida_fecha": "2026-12-04"}},
+            {"ticker": "BBB", "entry_fecha": "2026-11-27"},
+        ],
+        "posiciones_cerradas": [{"ticker": "CCC", "exit_fecha": "2026-12-03"}],
+    }
+    ruta = tmp_path / "rw.json"
+    ruta.write_text(json.dumps(d))
+    m = motor_reverse_winners(ruta, [pd.Timestamp("2026-12-03"), pd.Timestamp("2026-12-04")])
+    assert m["salidas_programadas"] == ["AAA"]
+    assert m["salidas_ejecutadas_semana"] == ["CCC"]
+    assert m["ultimo_rebalanceo"] == "2026-12-04" and m["regla_salida"] == "rebalanceo_viernes"
+    assert "primeras_ventas_estimadas" not in m
