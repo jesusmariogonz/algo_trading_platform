@@ -240,9 +240,52 @@ def tick() -> dict:
     }
 
 
+def exportar_dashboard(destino: Path) -> dict:
+    """Export para jesus-site: estado actual + posiciones con precio y
+    P&L no realizado + historial para la gráfica de equity. Se genera
+    SIEMPRE desde el estado ya guardado (no vuelve a correr el tick) —
+    es seguro llamarla tantas veces como se quiera, el mismo día o
+    distinto, sin afectar el estado real."""
+    state = load_state()
+    universo_crudo = load_universe()
+
+    posiciones = []
+    for p in state["open_positions"]:
+        df = universo_crudo.get(p["symbol"])
+        ultimo_precio = float(df.iloc[-1]["close"]) if df is not None and not df.empty else p["entry_price"]
+        valor = ultimo_precio * p["shares"]
+        costo = p["entry_price"] * p["shares"]
+        posiciones.append({
+            **p, "ultimo_precio": round(ultimo_precio, 2),
+            "pnl_no_realizado_usd": round(valor - costo, 2),
+            "pnl_no_realizado_pct": round((valor / costo - 1) * 100, 2),
+            "distancia_al_stop_pct": round((ultimo_precio / p["stop_price"] - 1) * 100, 2),
+        })
+
+    equity_actual = state["cash"] + sum(p["ultimo_precio"] * p["shares"] for p in posiciones)
+    salida = {
+        "nombre": "Piloto Mean Reversion RSI(2)",
+        "generado": datetime.now(timezone.utc).isoformat(),
+        "capital_inicial": state["starting_capital"],
+        "fecha_inicio": state["start_date"],
+        "cash": state["cash"],
+        "equity_actual": round(equity_actual, 2),
+        "retorno_acumulado_pct": round((equity_actual / state["starting_capital"] - 1) * 100, 2),
+        "posiciones_abiertas": posiciones,
+        "posiciones_cerradas": state["closed_positions"][-20:],
+        "historial_diario": state["daily_history"],
+    }
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(json.dumps(salida, indent=2, ensure_ascii=False))
+    return salida
+
+
 def main() -> None:
+    import sys
     resultado = tick()
     print(json.dumps(resultado, indent=2, ensure_ascii=False))
+    if len(sys.argv) > 1:
+        exportar_dashboard(Path(sys.argv[1]))
 
 
 if __name__ == "__main__":
