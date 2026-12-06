@@ -78,6 +78,7 @@ def load_state() -> dict:
             "open_positions": [],
             "closed_positions": [],
             "daily_history": [],
+            "senales_diarias": [],
         }
     return json.loads(STATE_PATH.read_text())
 
@@ -217,10 +218,17 @@ def tick() -> dict:
         for p in open_positions if universo_senalizado.get(p["symbol"]) is not None
     )
     equity_final = cash + valor_posiciones
+    entradas_hoy = [p for p in open_positions if p["entry_date"] == fecha_hoy]
 
     state["cash"] = round(cash, 2)
     state["open_positions"] = open_positions
     state["closed_positions"].extend(cerradas_hoy)
+    senales_diarias = state.setdefault("senales_diarias", [])
+    if not senales_diarias or senales_diarias[-1]["fecha"] != fecha_hoy:
+        senales_diarias.append({
+            "fecha": fecha_hoy, "entradas": entradas_hoy, "salidas": cerradas_hoy,
+            "descartadas": descartadas,
+        })
     historial = state["daily_history"]
     if not historial or historial[-1]["fecha"] != fecha_hoy:
         retorno_acumulado_pct = round((equity_final / state["starting_capital"] - 1) * 100, 2)
@@ -274,6 +282,7 @@ def exportar_dashboard(destino: Path) -> dict:
         "posiciones_abiertas": posiciones,
         "posiciones_cerradas": state["closed_positions"][-20:],
         "historial_diario": state["daily_history"],
+        "senales_diarias": state.get("senales_diarias", [])[-20:],
     }
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(json.dumps(salida, indent=2, ensure_ascii=False))
