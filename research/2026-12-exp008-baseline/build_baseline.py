@@ -49,6 +49,7 @@ sys.path.insert(0, str(ROOT))
 
 import harness  # noqa: E402
 from src.backtesting.run import load_universe  # noqa: E402
+from src.strategies.mean_reversion_rsi2 import MeanReversionRSI2Params, generate_signals as mean_reversion_signals  # noqa: E402
 
 OUT_DIR = Path(__file__).resolve().parent / "output"
 OUT_DIR.mkdir(exist_ok=True)
@@ -59,23 +60,60 @@ CAPITAL_TOTAL = 100_000.0  # base arbitraria: el resultado se reporta en % y en 
 BENCHMARK_DIVERSIFICADO_WEIGHTS = {"SPY": 0.40, "AGG": 0.30, "GLD": 0.20, "VNQ": 0.10}
 SESENTA_CUARENTA_WEIGHTS = {"SPY": 0.60, "AGG": 0.40}
 
+# Candidatas A-D de EXP-008 (inventario de PREREGISTRATION.md sección 2).
+# A/B/C son los 3 buckets de producción (mismo universo/risk_pct/estrategia
+# de siempre, solo renombrados A-C para la grilla). D (mean_reversion_rsi2)
+# NO está en harness.BUCKETS ni en STRATEGIES de run.py (se revirtió de
+# producción, ADR 0026/0027) — se agrega aquí con su universo y risk_pct
+# documentados en ADR 0019 (universo = config/universe_mean_reversion.txt,
+# unión de mediano_plazo+riesgo_alto; risk_pct = 2%, igual que largo/mediano
+# plazo). Ninguna de las 4 usa el filtro cross-sectional salvo A
+# (largo_plazo), igual que en producción/EXP-003.
+CANDIDATAS = {
+    "A_time_series_momentum": {"universe_file": "config/universe_largo_plazo.txt", "risk_pct": 0.02, "signal_fn": None, "cross_sectional": True, "bucket_harness": "largo_plazo"},
+    "B_trend_following": {"universe_file": "config/universe.txt", "risk_pct": 0.02, "signal_fn": None, "cross_sectional": False, "bucket_harness": "mediano_plazo"},
+    "C_momentum_breakout": {"universe_file": "config/universe_riesgo_alto.txt", "risk_pct": 0.05, "signal_fn": None, "cross_sectional": False, "bucket_harness": "riesgo_alto"},
+    "D_mean_reversion_rsi2": {"universe_file": "config/universe_mean_reversion.txt", "risk_pct": 0.02, "signal_fn": lambda df: mean_reversion_signals(df, MeanReversionRSI2Params()), "cross_sectional": False, "bucket_harness": None},
+}
 
-def _bucket_universe(bucket_key: str) -> dict[str, pd.DataFrame]:
-    universe = harness.signaled_universe(bucket_key)
-    if bucket_key in harness.CROSS_SECTIONAL_FILTER_BUCKETS:
-        universe = harness.apply_cross_sectional_filter(universe)
-    return universe
+
+def _candidata_universe(nombre: str) -> dict[str, pd.DataFrame]:
+    cfg = CANDIDATAS[nombre]
+    if cfg["bucket_harness"] is not None:
+        # A/B/C: exactamente el mismo camino que usa EXP-003 (harness.py),
+        # sin reimplementar nada.
+        universe = harness.signaled_universe(cfg["bucket_harness"])
+        if cfg["cross_sectional"]:
+            universe = harness.apply_cross_sectional_filter(universe)
+        return universe
+    # D: mismo patrón que harness.signaled_universe, pero con
+    # generate_signals de mean_reversion_rsi2 (no registrada en
+    # src.backtesting.run.STRATEGIES).
+    symbols = harness.read_universe_file(Path(cfg["universe_file"]))
+    universe_cruda = load_universe(symbols=symbols)
+    out = {}
+    for symbol, df in universe_cruda.items():
+        try:
+            sdf = cfg["signal_fn"](df)
+        except (ValueError, KeyError):
+            continue
+        sdf = sdf.dropna(subset=["sma_200", "atr_14"]).reset_index(drop=True)
+        if not sdf.empty:
+            out[symbol] = sdf
+    return out
 
 
-def full_period_curve(bucket_key: str, capital: float) -> pd.DataFrame:
-    """Curva diaria de equity del bucket completo, de su primera a su
+def full_period_curve(nombre: str, capital: float) -> pd.DataFrame:
+    """Curva diaria de equity de la candidata completa, de su primera a su
     última fecha con datos, SIN ventanas ni filtro de tamaño (baseline
-    exacto de hoy, igual criterio que EXP-003 Capa 1: filter_fn=None)."""
-    universe = _bucket_universe(bucket_key)
+    exacto de hoy para A-C, igual criterio que EXP-003 Capa 1:
+    filter_fn=None; para D, su único modo — nunca estuvo en producción
+    con un filtro de tamaño activo)."""
+    universe = _candidata_universe(nombre)
     all_dates = sorted({d for df in universe.values() for d in df["date"]})
     start, end = all_dates[0], all_dates[-1]
-    cfg = harness.BUCKETS[bucket_key]
-    sim = harness.simulate_bucket(universe, cfg["risk_pct"], start, end, capital=capital, filter_fn=None)
+    risk_pct = CANDIDATAS[nombre]["risk_pct"]
+    sim = harness.simulate_bucket(universe, risk_pct, start, end, capital=capital, filter_fn=None)
     return sim.equity_curve
 
 
@@ -157,10 +195,13 @@ def benchmark_rebalanceado_diario(pesos: dict[str, float], capital: float) -> pd
     return pd.DataFrame({"date": todas_fechas, "equity": equity.values})
 
 
-def ventanas_rolling_por_bucket() -> dict:
+def ventanas_rolling_por_candidata() -> dict:
+    """Para las 4 candidatas A-D (no solo los 3 buckets de producción):
+    necesarias para que el módulo `backtest` de EXP-008 pueda evaluar
+    CUALQUIER combinación de pesos de la grilla, no solo P0."""
     out = {}
-    for bucket_key, cfg in harness.BUCKETS.items():
-        universe = _bucket_universe(bucket_key)
+    for nombre, cfg in CANDIDATAS.items():
+        universe = _candidata_universe(nombre)
         all_dates = sorted({d for df in universe.values() for d in df["date"]})
         end_date = all_dates[-1]
         windows = harness.rolling_windows(end_date, n_windows=5)
@@ -179,20 +220,31 @@ def ventanas_rolling_por_bucket() -> dict:
                 "metricas_oos": m,
                 "curva_train_a_test": serie_para_json(sim.equity_curve),
             })
-        out[bucket_key] = ventanas
+        out[nombre] = ventanas
     return out
 
 
 def main() -> None:
-    curvas_bucket = {k: full_period_curve(k, WEIGHTS_P0[k] * CAPITAL_TOTAL) for k in harness.BUCKETS}
-    p0 = combinar_p0(curvas_bucket)
+    # P0 (baseline de producción): SOLO A/B/C al peso 13/10/7 — D nunca
+    # estuvo en producción y no es parte de P0, solo candidata de la grilla.
+    mapa_p0 = {"A_time_series_momentum": "largo_plazo", "B_trend_following": "mediano_plazo", "C_momentum_breakout": "riesgo_alto"}
+    curvas_candidatas = {nombre: full_period_curve(nombre, CAPITAL_TOTAL) for nombre in CANDIDATAS}
+    curvas_bucket_p0 = {bucket: full_period_curve(nombre, WEIGHTS_P0[bucket] * CAPITAL_TOTAL) for nombre, bucket in mapa_p0.items()}
+    p0 = combinar_p0(curvas_bucket_p0)
 
     baseline = {
         "capital_total": CAPITAL_TOTAL,
         "pesos": WEIGHTS_P0,
         "friccion_por_lado_pct": harness.FRICCION_POR_LADO * 100,
         "p0": {"resumen": resumen(p0), "serie": serie_para_json(p0)},
-        "buckets": {k: {"resumen": resumen(v), "serie": serie_para_json(v)} for k, v in curvas_bucket.items()},
+        "buckets": {k: {"resumen": resumen(v), "serie": serie_para_json(v)} for k, v in curvas_bucket_p0.items()},
+        "candidatas_a_d_capital_pleno": {
+            # Curva de cada candidata A-D con CAPITAL_TOTAL completo (no
+            # a su fracción de P0) — de aquí el módulo `adapters` deriva
+            # el RETORNO diario de cada una (independiente del capital),
+            # para recombinarlas a cualquier peso de la grilla.
+            nombre: {"resumen": resumen(v), "serie": serie_para_json(v)} for nombre, v in curvas_candidatas.items()
+        },
     }
     (OUT_DIR / "baseline_p0_full_period.json").write_text(json.dumps(baseline, indent=2, ensure_ascii=False))
 
@@ -231,12 +283,15 @@ def main() -> None:
     (OUT_DIR / "comparables_mismo_periodo_que_p0.json").write_text(json.dumps(comparables, indent=2, ensure_ascii=False))
     print("\nCOMPARABLES (mismo periodo que P0):", json.dumps(comparables, indent=2, ensure_ascii=False))
 
-    rolling = ventanas_rolling_por_bucket()
-    (OUT_DIR / "rolling_windows_por_bucket.json").write_text(json.dumps(rolling, indent=2, ensure_ascii=False))
+    rolling = ventanas_rolling_por_candidata()
+    (OUT_DIR / "rolling_windows_por_candidata.json").write_text(json.dumps(rolling, indent=2, ensure_ascii=False))
 
     print("P0:", json.dumps(resumen(p0), indent=2, ensure_ascii=False))
-    for k, v in curvas_bucket.items():
+    for k, v in curvas_bucket_p0.items():
         print(f"  {k}:", json.dumps(resumen(v), indent=2, ensure_ascii=False))
+    print("\nCandidatas A-D (capital pleno, no fracción de P0):")
+    for nombre, v in curvas_candidatas.items():
+        print(f"  {nombre}:", json.dumps(resumen(v), indent=2, ensure_ascii=False))
     for nombre, b in benchmarks.items():
         print(f"{nombre}:", json.dumps(b["resumen"], indent=2, ensure_ascii=False))
 
