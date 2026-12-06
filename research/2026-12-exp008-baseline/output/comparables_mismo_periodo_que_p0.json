@@ -1,0 +1,56 @@
+{
+  "rango_comun": {
+    "inicio": "2022-09-23",
+    "fin": "2026-12-04"
+  },
+  "p0": {
+    "fecha_inicio": "2022-09-23",
+    "fecha_fin": "2026-12-04",
+    "equity_inicial": 100000.0,
+    "equity_final": 225210.17,
+    "cagr_pct": 21.341,
+    "max_dd_pct": 13.083,
+    "sharpe": 1.374,
+    "n_dias": 1054
+  },
+  "spy_buy_hold": {
+    "fecha_inicio": "2022-09-23",
+    "fecha_fin": "2026-12-04",
+    "equity_inicial": 100000.0,
+    "equity_final": 197874.71,
+    "cagr_pct": 17.657,
+    "max_dd_pct": 18.999,
+    "sharpe": 1.09,
+    "n_dias": 1054
+  },
+  "qqq_buy_hold": {
+    "fecha_inicio": "2022-09-23",
+    "fecha_fin": "2026-12-04",
+    "equity_inicial": 100000.0,
+    "equity_final": 237526.75,
+    "cagr_pct": 22.89,
+    "max_dd_pct": 22.883,
+    "sharpe": 1.055,
+    "n_dias": 1054
+  },
+  "60_40_spy_agg": {
+    "fecha_inicio": "2022-09-23",
+    "fecha_fin": "2026-12-04",
+    "equity_inicial": 100000.0,
+    "equity_final": 151525.22,
+    "cagr_pct": 10.408,
+    "max_dd_pct": 11.86,
+    "sharpe": 1.001,
+    "n_dias": 1054
+  },
+  "benchmark_diversificado_40_30_20_10": {
+    "fecha_inicio": "2022-09-23",
+    "fecha_fin": "2026-12-04",
+    "equity_inicial": 100000.0,
+    "equity_final": 160453.47,
+    "cagr_pct": 11.925,
+    "max_dd_pct": 10.338,
+    "sharpe": 1.157,
+    "n_dias": 1054
+  }
+}
