@@ -96,7 +96,7 @@
     "day_start_date": "2026-12-08",
     "daily_loss_tripped_today": false,
     "peak_equity": 435.43098527618366,
-    "last_equity": 411.7983942356245,
+    "last_equity": 412.21839240456984,
     "blend_last_price": 134.60223131289655,
     "blend_last_date": "2026-12-08",
     "blend_last_components": {
@@ -198,7 +198,7 @@
     "day_start_date": "2026-12-08",
     "daily_loss_tripped_today": false,
     "peak_equity": 369.27973439817663,
-    "last_equity": 354.46605104466346,
+    "last_equity": 355.36605257054237,
     "blend_last_price": 134.60223131289655,
     "blend_last_date": "2026-12-08",
     "blend_last_components": {
@@ -217,7 +217,7 @@
         "strategy": "trend_following",
         "entry_date": "2026-11-11",
         "entry_price": 23.8,
-        "stop_price": 28.301427364349365,
+        "stop_price": 28.953214713505336,
         "initial_stop_price": 20.14,
         "shares": 2
       },
@@ -226,7 +226,7 @@
         "strategy": "trend_following",
         "entry_date": "2026-11-16",
         "entry_price": 57.69,
-        "stop_price": 59.71392672402518,
+        "stop_price": 59.88285827636719,
         "initial_stop_price": 52.06,
         "shares": 1
       },
@@ -244,8 +244,8 @@
     "day_start_equity": 241.07050550525716,
     "day_start_date": "2026-12-08",
     "daily_loss_tripped_today": false,
-    "peak_equity": 245.00050199573568,
-    "last_equity": 243.62215050181715,
+    "peak_equity": 245.26715858897535,
+    "last_equity": 245.26715858897535,
     "blend_last_price": 133.64359090618973,
     "blend_last_date": "2026-12-08",
     "blend_last_components": {
