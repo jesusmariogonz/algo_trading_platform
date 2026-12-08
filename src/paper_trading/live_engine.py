@@ -1114,6 +1114,62 @@ def registrar_cierre_sin_orden(
     }
 
 
+def traspasar_efectivo_entre_buckets(origen: str, destino: str, monto_usd: float, motivo: str = "") -> dict:
+    """Traspasa efectivo (capital) de un bucket a otro, SOLO en el estado
+    local: no manda ninguna orden ni toca la cuenta de IBKR, y no cambia
+    el capital total del motor.
+
+    Para cuándo sirve: un bucket quedó con efectivo negativo porque
+    compró más de su capital asignado (p. ej. por reconciliar una orden
+    que se llenó fuera de horario, ADR 0035) mientras otro tiene efectivo
+    ocioso. A diferencia de `fijar-estado-bucket`, funciona con posiciones
+    abiertas, porque no toca ninguna posición.
+
+    Es un movimiento de capital, no una ganancia ni una pérdida: se
+    ajustan igual `cash`, `starting_capital`, `peak_equity`,
+    `day_start_equity` y `last_equity` de ambos buckets, para que el
+    retorno acumulado, el drawdown y la pérdida diaria no vean un salto
+    falso y no se disparen los circuit breakers. Se niega si el origen
+    quedaría con efectivo negativo. Deja constancia en `traspasos_capital`
+    de cada bucket."""
+    for b in (origen, destino):
+        if b not in ACTIVE_BUCKETS:
+            raise ValueError(f"'{b}' no es un bucket válido del motor en vivo ({ACTIVE_BUCKETS})")
+    if origen == destino:
+        raise ValueError("origen y destino deben ser buckets distintos")
+    if not (isinstance(monto_usd, (int, float)) and math.isfinite(monto_usd) and monto_usd > 0):
+        raise ValueError(f"monto_usd debe ser un número positivo, no {monto_usd!r}")
+
+    state = load_state()
+    for b in (origen, destino):
+        if state.get(b) is None:
+            raise ValueError(f"'{b}' no tiene estado todavía (no ha corrido ningún tick)")
+    if state[origen].get("cash", 0.0) < monto_usd:
+        raise ValueError(
+            f"'{origen}' solo tiene ${state[origen].get('cash', 0.0):.2f} de efectivo: "
+            f"no alcanza para traspasar ${monto_usd:.2f} sin dejarlo en negativo"
+        )
+
+    monto = round(monto_usd, 2)
+    hoy = date.today().isoformat()
+    for bucket, signo in ((origen, -1), (destino, 1)):
+        bs = state[bucket]
+        for campo in ("cash", "starting_capital", "peak_equity", "day_start_equity", "last_equity"):
+            if bs.get(campo) is not None:
+                bs[campo] = round(bs[campo] + signo * monto, 2)
+        bs.setdefault("traspasos_capital", []).append({
+            "fecha": hoy, "monto_usd": round(signo * monto, 2),
+            "contraparte": destino if bucket == origen else origen, "motivo": motivo,
+        })
+    save_state(state)
+
+    return {
+        "origen": {"bucket": origen, "cash": state[origen]["cash"], "starting_capital": state[origen]["starting_capital"]},
+        "destino": {"bucket": destino, "cash": state[destino]["cash"], "starting_capital": state[destino]["starting_capital"]},
+        "monto_usd": monto,
+    }
+
+
 def corregir_retorno_historico(bucket: str, fecha: str) -> dict:
     """Recalcula cumulative_return_pct/drawdown_pct de UNA entrada ya
     guardada en el historial, usando el starting_capital ACTUAL del

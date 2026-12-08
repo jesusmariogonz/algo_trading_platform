@@ -894,3 +894,24 @@ def test_ejecuciones_hoy_requiere_token_y_devuelve_las_del_dia(client, monkeypat
 
     assert r.status_code == 200
     assert r.json()["ejecuciones"][0]["precio"] == 95.3
+
+
+def test_traspasar_efectivo_requiere_token(client):
+    r = client.post("/admin/live/traspasar-efectivo?origen=riesgo_alto&destino=largo_plazo&monto_usd=10")
+    assert r.status_code == 401
+
+
+def test_traspasar_efectivo_llama_al_motor_y_devuelve_400_si_se_niega(client, monkeypatch):
+    llamadas = []
+    monkeypatch.setattr(
+        trading_api.live_engine, "traspasar_efectivo_entre_buckets",
+        lambda o, d, m, motivo="": llamadas.append((o, d, m, motivo)) or {"monto_usd": m},
+    )
+    ok = client.post("/admin/live/traspasar-efectivo?origen=riesgo_alto&destino=largo_plazo&monto_usd=10&motivo=x", headers=HEADERS_OK)
+    assert ok.status_code == 200 and llamadas == [("riesgo_alto", "largo_plazo", 10.0, "x")]
+
+    def niega(*a, **k):
+        raise ValueError("no alcanza")
+    monkeypatch.setattr(trading_api.live_engine, "traspasar_efectivo_entre_buckets", niega)
+    r = client.post("/admin/live/traspasar-efectivo?origen=riesgo_alto&destino=largo_plazo&monto_usd=10", headers=HEADERS_OK)
+    assert r.status_code == 400

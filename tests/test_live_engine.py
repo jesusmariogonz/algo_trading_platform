@@ -1251,3 +1251,55 @@ def test_registrar_cierre_sin_orden_falla_si_el_simbolo_no_esta_abierto_o_el_buc
         live_engine.registrar_cierre_sin_orden("mediano_plazo", "AAPL", 100.0, shares_en_cuenta=0)
     with pytest.raises(ValueError, match="no es un bucket válido"):
         live_engine.registrar_cierre_sin_orden("bucket_inventado", "KO", 95.3, shares_en_cuenta=0)
+
+
+def _estado_para_traspaso():
+    return {
+        "largo_plazo": {"cash": -98.2, "starting_capital": 466.83, "peak_equity": 470.0, "day_start_equity": 465.0,
+                        "last_equity": 460.57, "open_positions": [{"symbol": "VNQ", "shares": 3}], "closed_positions": []},
+        "riesgo_alto": {"cash": 187.38, "starting_capital": 400.0, "peak_equity": 470.0, "day_start_equity": 462.0,
+                        "last_equity": 461.83, "open_positions": [{"symbol": "DOCU", "shares": 1}], "closed_positions": []},
+    }
+
+
+def test_traspasar_efectivo_mueve_capital_con_posiciones_abiertas_sin_cambiar_el_total(monkeypatch):
+    live_engine.save_state(_estado_para_traspaso())
+    monkeypatch.setattr(live_engine, "ejecutar_orden_mercado", lambda *a, **k: pytest.fail("no debe mandar ninguna orden"))
+
+    r = live_engine.traspasar_efectivo_entre_buckets("riesgo_alto", "largo_plazo", 98.20, motivo="cuadre")
+
+    est = live_engine.load_state()
+    assert r["monto_usd"] == 98.2
+    assert est["largo_plazo"]["cash"] == pytest.approx(0.0)
+    assert est["riesgo_alto"]["cash"] == pytest.approx(89.18)
+    for campo in ("cash", "starting_capital", "peak_equity", "day_start_equity", "last_equity"):
+        assert est["largo_plazo"][campo] + est["riesgo_alto"][campo] == pytest.approx(
+            _estado_para_traspaso()["largo_plazo"][campo] + _estado_para_traspaso()["riesgo_alto"][campo]
+        )
+    assert est["largo_plazo"]["starting_capital"] == pytest.approx(466.83 + 98.2)
+    assert est["riesgo_alto"]["starting_capital"] == pytest.approx(400.0 - 98.2)
+    assert [p["symbol"] for p in est["largo_plazo"]["open_positions"]] == ["VNQ"]  # posiciones intactas
+    assert est["largo_plazo"]["traspasos_capital"][0]["contraparte"] == "riesgo_alto"
+    assert est["riesgo_alto"]["traspasos_capital"][0]["monto_usd"] == -98.2
+
+
+def test_traspasar_efectivo_se_niega_si_el_origen_quedaria_en_negativo():
+    live_engine.save_state(_estado_para_traspaso())
+    with pytest.raises(ValueError, match="no alcanza"):
+        live_engine.traspasar_efectivo_entre_buckets("riesgo_alto", "largo_plazo", 500.0)
+    assert live_engine.load_state()["riesgo_alto"]["cash"] == 187.38  # estado intacto
+
+
+@pytest.mark.parametrize("monto", [0, -5.0, float("nan"), float("inf")])
+def test_traspasar_efectivo_rechaza_montos_invalidos(monto):
+    live_engine.save_state(_estado_para_traspaso())
+    with pytest.raises(ValueError, match="monto_usd"):
+        live_engine.traspasar_efectivo_entre_buckets("riesgo_alto", "largo_plazo", monto)
+
+
+def test_traspasar_efectivo_rechaza_buckets_invalidos_o_iguales():
+    live_engine.save_state(_estado_para_traspaso())
+    with pytest.raises(ValueError, match="no es un bucket válido"):
+        live_engine.traspasar_efectivo_entre_buckets("inventado", "largo_plazo", 10.0)
+    with pytest.raises(ValueError, match="distintos"):
+        live_engine.traspasar_efectivo_entre_buckets("largo_plazo", "largo_plazo", 10.0)
