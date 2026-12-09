@@ -617,6 +617,22 @@ def ejecuciones_hoy_live(authorization: str | None = Header(None)):
         desconectar(ib)
 
 
+@app.post("/admin/live/traspasar-efectivo")
+def traspasar_efectivo_live(
+    origen: str, destino: str, monto_usd: float, motivo: str = "",
+    authorization: str | None = Header(None),
+):
+    """Traspasa efectivo (capital) entre dos buckets del motor en vivo,
+    solo en el estado local: no manda órdenes ni toca la cuenta de IBKR
+    ni cambia el capital total. Funciona con posiciones abiertas. Ver
+    `live_engine.traspasar_efectivo_entre_buckets`."""
+    _verificar_token(authorization)
+    try:
+        return live_engine.traspasar_efectivo_entre_buckets(origen, destino, monto_usd, motivo)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+
 @app.post("/admin/live/registrar-cierre-sin-orden")
 def registrar_cierre_sin_orden_live(
     bucket: str, symbol: str, precio_salida: float, fecha_salida: str | None = None,
