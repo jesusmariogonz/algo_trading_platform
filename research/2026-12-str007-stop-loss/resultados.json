@@ -1,0 +1,1176 @@
+{
+  "dsr_fuente": "prl.stats.deflated_sharpe_ratio (pulso-research-lab, import cross-repo)",
+  "nota_sizing_sin_stop": "Para la variante 'sin_stop', el tamaño de posición se calcula con un riesgo nocional por accion = atr_stop_multiple * ATR14 (el mismo k que usa el stop de producción), SOLO para sizing -- no se usa para cerrar la posicion. Esto no estaba especificado exactamente en el PREREGISTRATION.md; se declara aqui en vez de dejarlo implicito.",
+  "resultados": [
+    {
+      "bucket": "largo_plazo",
+      "strategy": "time_series_momentum",
+      "variante": "sin_stop",
+      "atr_stop_multiple": 3.0,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 10.98,
+        "max_dd_oos_promedio": 19.6,
+        "sortino_oos_promedio": 0.34,
+        "calmar_oos_promedio": 1.39,
+        "n_trades_total": 5
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": -0.01,
+          "return_pct": -1.09,
+          "max_dd_pct": 16.46,
+          "n_trades": 1,
+          "cagr": -2.19,
+          "sortino": -0.02,
+          "calmar": -0.13,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 2.93,
+          "return_pct": 27.46,
+          "max_dd_pct": 8.3,
+          "n_trades": 0,
+          "cagr": 62.3,
+          "sortino": 3.47,
+          "calmar": 7.5,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 1.27,
+          "return_pct": 24.56,
+          "max_dd_pct": 25.99,
+          "n_trades": 1,
+          "cagr": 56.92,
+          "sortino": 1.28,
+          "calmar": 2.19,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": -1.22,
+          "return_pct": -19.52,
+          "max_dd_pct": 26.49,
+          "n_trades": 1,
+          "cagr": -35.48,
+          "sortino": -1.59,
+          "calmar": -1.34,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -1.04,
+          "return_pct": -14.39,
+          "max_dd_pct": 20.76,
+          "n_trades": 2,
+          "cagr": -26.67,
+          "sortino": -1.42,
+          "calmar": -1.28,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 2,
+      "sharpe_oos_promedio": 0.39,
+      "dsr_n_trials_12": 0.1029
+    },
+    {
+      "bucket": "largo_plazo",
+      "strategy": "time_series_momentum",
+      "variante": "fijo_entrada",
+      "atr_stop_multiple": 3.0,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 11.36,
+        "max_dd_oos_promedio": 18.88,
+        "sortino_oos_promedio": 0.32,
+        "calmar_oos_promedio": 1.36,
+        "n_trades_total": 7
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": -0.01,
+          "return_pct": -1.09,
+          "max_dd_pct": 16.46,
+          "n_trades": 1,
+          "cagr": -2.19,
+          "sortino": -0.02,
+          "calmar": -0.13,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 2.93,
+          "return_pct": 27.16,
+          "max_dd_pct": 8.23,
+          "n_trades": 0,
+          "cagr": 61.54,
+          "sortino": 3.48,
+          "calmar": 7.48,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 1.3,
+          "return_pct": 25.33,
+          "max_dd_pct": 25.78,
+          "n_trades": 1,
+          "cagr": 58.93,
+          "sortino": 1.31,
+          "calmar": 2.29,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": -1.21,
+          "return_pct": -19.28,
+          "max_dd_pct": 26.22,
+          "n_trades": 1,
+          "cagr": -35.09,
+          "sortino": -1.58,
+          "calmar": -1.34,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -1.19,
+          "return_pct": -14.23,
+          "max_dd_pct": 17.7,
+          "n_trades": 4,
+          "cagr": -26.39,
+          "sortino": -1.61,
+          "calmar": -1.49,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 2,
+      "sharpe_oos_promedio": 0.36,
+      "dsr_n_trials_12": 0.1061
+    },
+    {
+      "bucket": "largo_plazo",
+      "strategy": "time_series_momentum",
+      "variante": "atr_sin_ratchet",
+      "atr_stop_multiple": 3.0,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 10.98,
+        "max_dd_oos_promedio": 19.6,
+        "sortino_oos_promedio": 0.34,
+        "calmar_oos_promedio": 1.39,
+        "n_trades_total": 5
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": -0.01,
+          "return_pct": -1.09,
+          "max_dd_pct": 16.46,
+          "n_trades": 1,
+          "cagr": -2.19,
+          "sortino": -0.02,
+          "calmar": -0.13,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 2.93,
+          "return_pct": 27.46,
+          "max_dd_pct": 8.3,
+          "n_trades": 0,
+          "cagr": 62.3,
+          "sortino": 3.47,
+          "calmar": 7.5,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 1.27,
+          "return_pct": 24.56,
+          "max_dd_pct": 25.99,
+          "n_trades": 1,
+          "cagr": 56.92,
+          "sortino": 1.28,
+          "calmar": 2.19,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": -1.22,
+          "return_pct": -19.52,
+          "max_dd_pct": 26.49,
+          "n_trades": 1,
+          "cagr": -35.48,
+          "sortino": -1.59,
+          "calmar": -1.34,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -1.04,
+          "return_pct": -14.39,
+          "max_dd_pct": 20.76,
+          "n_trades": 2,
+          "cagr": -26.67,
+          "sortino": -1.42,
+          "calmar": -1.28,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 2,
+      "sharpe_oos_promedio": 0.39,
+      "dsr_n_trials_12": 0.1029
+    },
+    {
+      "bucket": "largo_plazo",
+      "strategy": "time_series_momentum",
+      "variante": "trailing_ratchet",
+      "atr_stop_multiple": 3.0,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 11.33,
+        "max_dd_oos_promedio": 10.54,
+        "sortino_oos_promedio": 0.68,
+        "calmar_oos_promedio": 1.21,
+        "n_trades_total": 72
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": -0.09,
+          "return_pct": -1.12,
+          "max_dd_pct": 11.89,
+          "n_trades": 15,
+          "cagr": -2.25,
+          "sortino": -0.12,
+          "calmar": -0.19,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 1.55,
+          "return_pct": 9.6,
+          "max_dd_pct": 5.83,
+          "n_trades": 8,
+          "cagr": 20.07,
+          "sortino": 2.0,
+          "calmar": 3.44,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 1.92,
+          "return_pct": 21.53,
+          "max_dd_pct": 12.98,
+          "n_trades": 12,
+          "cagr": 49.21,
+          "sortino": 2.36,
+          "calmar": 3.79,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 0.34,
+          "return_pct": 2.38,
+          "max_dd_pct": 11.36,
+          "n_trades": 19,
+          "cagr": 4.86,
+          "sortino": 0.53,
+          "calmar": 0.43,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -0.94,
+          "return_pct": -7.95,
+          "max_dd_pct": 10.66,
+          "n_trades": 18,
+          "cagr": -15.24,
+          "sortino": -1.37,
+          "calmar": -1.43,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 3,
+      "sharpe_oos_promedio": 0.56,
+      "dsr_n_trials_12": 0.2303
+    },
+    {
+      "bucket": "largo_plazo",
+      "strategy": "time_series_momentum",
+      "variante": "chandelier",
+      "atr_stop_multiple": 3.0,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 0.2,
+        "max_dd_oos_promedio": 10.91,
+        "sortino_oos_promedio": 0.09,
+        "calmar_oos_promedio": 0.3,
+        "n_trades_total": 69
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 0.19,
+          "return_pct": 0.84,
+          "max_dd_pct": 13.12,
+          "n_trades": 11,
+          "cagr": 1.7,
+          "sortino": 0.26,
+          "calmar": 0.13,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 1.42,
+          "return_pct": 8.61,
+          "max_dd_pct": 5.99,
+          "n_trades": 7,
+          "cagr": 17.93,
+          "sortino": 1.89,
+          "calmar": 2.99,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 0.55,
+          "return_pct": 4.07,
+          "max_dd_pct": 11.66,
+          "n_trades": 12,
+          "cagr": 8.53,
+          "sortino": 0.67,
+          "calmar": 0.73,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": -0.36,
+          "return_pct": -3.99,
+          "max_dd_pct": 12.79,
+          "n_trades": 23,
+          "cagr": -7.89,
+          "sortino": -0.52,
+          "calmar": -0.62,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -1.41,
+          "return_pct": -10.17,
+          "max_dd_pct": 11.0,
+          "n_trades": 16,
+          "cagr": -19.27,
+          "sortino": -1.83,
+          "calmar": -1.75,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 3,
+      "sharpe_oos_promedio": 0.08,
+      "dsr_n_trials_12": 0.0539
+    },
+    {
+      "bucket": "mediano_plazo",
+      "strategy": "trend_following",
+      "variante": "sin_stop",
+      "atr_stop_multiple": 2.5,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": -18.2,
+        "max_dd_oos_promedio": 16.83,
+        "sortino_oos_promedio": -1.49,
+        "calmar_oos_promedio": -0.92,
+        "n_trades_total": 739
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": -2.22,
+          "return_pct": -17.21,
+          "max_dd_pct": 24.33,
+          "n_trades": 135,
+          "cagr": -31.69,
+          "sortino": -2.68,
+          "calmar": -1.3,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 0.35,
+          "return_pct": 2.76,
+          "max_dd_pct": 12.1,
+          "n_trades": 130,
+          "cagr": 5.58,
+          "sortino": 0.54,
+          "calmar": 0.46,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": -2.02,
+          "return_pct": -17.5,
+          "max_dd_pct": 19.64,
+          "n_trades": 134,
+          "cagr": -32.62,
+          "sortino": -2.66,
+          "calmar": -1.66,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": -0.2,
+          "return_pct": -3.14,
+          "max_dd_pct": 11.34,
+          "n_trades": 170,
+          "cagr": -6.23,
+          "sortino": -0.3,
+          "calmar": -0.55,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -1.5,
+          "return_pct": -14.04,
+          "max_dd_pct": 16.76,
+          "n_trades": 170,
+          "cagr": -26.06,
+          "sortino": -2.37,
+          "calmar": -1.56,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 1,
+      "sharpe_oos_promedio": -1.12,
+      "dsr_n_trials_12": 0.0007
+    },
+    {
+      "bucket": "mediano_plazo",
+      "strategy": "trend_following",
+      "variante": "fijo_entrada",
+      "atr_stop_multiple": 2.5,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 13.68,
+        "max_dd_oos_promedio": 16.36,
+        "sortino_oos_promedio": 0.97,
+        "calmar_oos_promedio": 0.91,
+        "n_trades_total": 7
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 1.17,
+          "return_pct": 21.73,
+          "max_dd_pct": 29.2,
+          "n_trades": 0,
+          "cagr": 48.72,
+          "sortino": 1.67,
+          "calmar": 1.67,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 0.12,
+          "return_pct": 0.37,
+          "max_dd_pct": 12.18,
+          "n_trades": 0,
+          "cagr": 0.75,
+          "sortino": 0.2,
+          "calmar": 0.06,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 0.84,
+          "return_pct": 4.93,
+          "max_dd_pct": 6.42,
+          "n_trades": 3,
+          "cagr": 10.39,
+          "sortino": 1.59,
+          "calmar": 1.62,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 1.17,
+          "return_pct": 13.04,
+          "max_dd_pct": 13.21,
+          "n_trades": 3,
+          "cagr": 28.07,
+          "sortino": 2.01,
+          "calmar": 2.12,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -0.44,
+          "return_pct": -10.31,
+          "max_dd_pct": 20.77,
+          "n_trades": 1,
+          "cagr": -19.51,
+          "sortino": -0.64,
+          "calmar": -0.94,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 4,
+      "sharpe_oos_promedio": 0.57,
+      "dsr_n_trials_12": 0.2002
+    },
+    {
+      "bucket": "mediano_plazo",
+      "strategy": "trend_following",
+      "variante": "atr_sin_ratchet",
+      "atr_stop_multiple": 2.5,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 24.96,
+        "max_dd_oos_promedio": 15.65,
+        "sortino_oos_promedio": 1.97,
+        "calmar_oos_promedio": 2.96,
+        "n_trades_total": 0
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 0.75,
+          "return_pct": 10.8,
+          "max_dd_pct": 25.63,
+          "n_trades": 0,
+          "cagr": 23.0,
+          "sortino": 1.13,
+          "calmar": 0.9,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 3.66,
+          "return_pct": 39.01,
+          "max_dd_pct": 7.07,
+          "n_trades": 0,
+          "cagr": 92.97,
+          "sortino": 7.69,
+          "calmar": 13.15,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 0.43,
+          "return_pct": 3.27,
+          "max_dd_pct": 11.56,
+          "n_trades": 0,
+          "cagr": 6.83,
+          "sortino": 0.57,
+          "calmar": 0.59,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 0.09,
+          "return_pct": -0.52,
+          "max_dd_pct": 20.01,
+          "n_trades": 0,
+          "cagr": -1.04,
+          "sortino": 0.12,
+          "calmar": -0.05,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": 0.25,
+          "return_pct": 1.52,
+          "max_dd_pct": 13.98,
+          "n_trades": 0,
+          "cagr": 3.06,
+          "sortino": 0.32,
+          "calmar": 0.22,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 5,
+      "sharpe_oos_promedio": 1.04,
+      "dsr_n_trials_12": 0.4047
+    },
+    {
+      "bucket": "mediano_plazo",
+      "strategy": "trend_following",
+      "variante": "trailing_ratchet",
+      "atr_stop_multiple": 2.5,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 9.91,
+        "max_dd_oos_promedio": 11.38,
+        "sortino_oos_promedio": 0.67,
+        "calmar_oos_promedio": 1.14,
+        "n_trades_total": 102
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": -1.53,
+          "return_pct": -13.09,
+          "max_dd_pct": 16.25,
+          "n_trades": 21,
+          "cagr": -24.66,
+          "sortino": -2.22,
+          "calmar": -1.52,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 1.76,
+          "return_pct": 17.45,
+          "max_dd_pct": 10.45,
+          "n_trades": 13,
+          "cagr": 37.86,
+          "sortino": 2.93,
+          "calmar": 3.62,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": 0.41,
+          "return_pct": 3.62,
+          "max_dd_pct": 11.31,
+          "n_trades": 23,
+          "cagr": 7.56,
+          "sortino": 0.58,
+          "calmar": 0.67,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 1.52,
+          "return_pct": 17.1,
+          "max_dd_pct": 9.68,
+          "n_trades": 25,
+          "cagr": 37.52,
+          "sortino": 2.53,
+          "calmar": 3.88,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -0.31,
+          "return_pct": -4.48,
+          "max_dd_pct": 9.19,
+          "n_trades": 20,
+          "cagr": -8.74,
+          "sortino": -0.46,
+          "calmar": -0.95,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 3,
+      "sharpe_oos_promedio": 0.37,
+      "dsr_n_trials_12": 0.1585
+    },
+    {
+      "bucket": "mediano_plazo",
+      "strategy": "trend_following",
+      "variante": "chandelier",
+      "atr_stop_multiple": 2.5,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 5.56,
+        "max_dd_oos_promedio": 14.32,
+        "sortino_oos_promedio": 0.36,
+        "calmar_oos_promedio": 0.77,
+        "n_trades_total": 98
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": -0.38,
+          "return_pct": -4.07,
+          "max_dd_pct": 16.29,
+          "n_trades": 14,
+          "cagr": -8.04,
+          "sortino": -0.56,
+          "calmar": -0.49,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 1.83,
+          "return_pct": 21.69,
+          "max_dd_pct": 11.92,
+          "n_trades": 12,
+          "cagr": 47.96,
+          "sortino": 2.87,
+          "calmar": 4.02,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": -0.68,
+          "return_pct": -9.51,
+          "max_dd_pct": 20.69,
+          "n_trades": 23,
+          "cagr": -18.54,
+          "sortino": -0.92,
+          "calmar": -0.9,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 0.96,
+          "return_pct": 10.92,
+          "max_dd_pct": 9.33,
+          "n_trades": 25,
+          "cagr": 23.26,
+          "sortino": 1.41,
+          "calmar": 2.49,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -0.66,
+          "return_pct": -8.83,
+          "max_dd_pct": 13.37,
+          "n_trades": 24,
+          "cagr": -16.84,
+          "sortino": -1.02,
+          "calmar": -1.26,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 2,
+      "sharpe_oos_promedio": 0.21,
+      "dsr_n_trials_12": 0.0965
+    },
+    {
+      "bucket": "riesgo_alto",
+      "strategy": "momentum_breakout",
+      "variante": "sin_stop",
+      "atr_stop_multiple": 1.75,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 3.94,
+        "max_dd_oos_promedio": 12.4,
+        "sortino_oos_promedio": 0.35,
+        "calmar_oos_promedio": 1.29,
+        "n_trades_total": 84
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 2.35,
+          "return_pct": 31.96,
+          "max_dd_pct": 8.01,
+          "n_trades": 29,
+          "cagr": 75.01,
+          "sortino": 2.91,
+          "calmar": 9.37,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 1.07,
+          "return_pct": 11.6,
+          "max_dd_pct": 9.59,
+          "n_trades": 23,
+          "cagr": 24.5,
+          "sortino": 1.1,
+          "calmar": 2.55,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": -1.6,
+          "return_pct": -8.56,
+          "max_dd_pct": 8.56,
+          "n_trades": 10,
+          "cagr": -16.78,
+          "sortino": -0.57,
+          "calmar": -1.96,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": -2.06,
+          "return_pct": -22.48,
+          "max_dd_pct": 22.92,
+          "n_trades": 11,
+          "cagr": -40.18,
+          "sortino": -0.81,
+          "calmar": -1.75,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -1.76,
+          "return_pct": -12.19,
+          "max_dd_pct": 12.92,
+          "n_trades": 11,
+          "cagr": -22.85,
+          "sortino": -0.88,
+          "calmar": -1.77,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 2,
+      "sharpe_oos_promedio": -0.4,
+      "dsr_n_trials_12": 0.0379
+    },
+    {
+      "bucket": "riesgo_alto",
+      "strategy": "momentum_breakout",
+      "variante": "fijo_entrada",
+      "atr_stop_multiple": 1.75,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 46.44,
+        "max_dd_oos_promedio": 35.23,
+        "sortino_oos_promedio": -0.21,
+        "calmar_oos_promedio": 1.11,
+        "n_trades_total": 6
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 2.13,
+          "return_pct": 98.55,
+          "max_dd_pct": 46.24,
+          "n_trades": 0,
+          "cagr": 299.09,
+          "sortino": 3.32,
+          "calmar": 6.47,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 1.48,
+          "return_pct": 33.68,
+          "max_dd_pct": 23.85,
+          "n_trades": 0,
+          "cagr": 78.49,
+          "sortino": 1.87,
+          "calmar": 3.29,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": -1.46,
+          "return_pct": -36.02,
+          "max_dd_pct": 48.7,
+          "n_trades": 0,
+          "cagr": -60.0,
+          "sortino": -2.12,
+          "calmar": -1.23,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": -1.22,
+          "return_pct": -20.04,
+          "max_dd_pct": 28.33,
+          "n_trades": 1,
+          "cagr": -36.31,
+          "sortino": -2.23,
+          "calmar": -1.28,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -1.84,
+          "return_pct": -28.68,
+          "max_dd_pct": 29.01,
+          "n_trades": 5,
+          "cagr": -49.06,
+          "sortino": -1.88,
+          "calmar": -1.69,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 2,
+      "sharpe_oos_promedio": -0.18,
+      "dsr_n_trials_12": 0.0981
+    },
+    {
+      "bucket": "riesgo_alto",
+      "strategy": "momentum_breakout",
+      "variante": "atr_sin_ratchet",
+      "atr_stop_multiple": 1.75,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 42.95,
+        "max_dd_oos_promedio": 42.82,
+        "sortino_oos_promedio": 0.26,
+        "calmar_oos_promedio": 0.95,
+        "n_trades_total": 0
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 2.13,
+          "return_pct": 98.55,
+          "max_dd_pct": 46.24,
+          "n_trades": 0,
+          "cagr": 299.09,
+          "sortino": 3.32,
+          "calmar": 6.47,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 0.09,
+          "return_pct": -5.34,
+          "max_dd_pct": 48.75,
+          "n_trades": 0,
+          "cagr": -10.37,
+          "sortino": 0.12,
+          "calmar": -0.21,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": -1.46,
+          "return_pct": -36.02,
+          "max_dd_pct": 48.7,
+          "n_trades": 0,
+          "cagr": -60.0,
+          "sortino": -2.12,
+          "calmar": -1.23,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 0.64,
+          "return_pct": 10.42,
+          "max_dd_pct": 32.29,
+          "n_trades": 0,
+          "cagr": 22.14,
+          "sortino": 0.78,
+          "calmar": 0.69,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -0.55,
+          "return_pct": -20.09,
+          "max_dd_pct": 38.14,
+          "n_trades": 0,
+          "cagr": -36.09,
+          "sortino": -0.8,
+          "calmar": -0.95,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 3,
+      "sharpe_oos_promedio": 0.17,
+      "dsr_n_trials_12": 0.1332
+    },
+    {
+      "bucket": "riesgo_alto",
+      "strategy": "momentum_breakout",
+      "variante": "trailing_ratchet",
+      "atr_stop_multiple": 1.75,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 26.96,
+        "max_dd_oos_promedio": 13.63,
+        "sortino_oos_promedio": 1.08,
+        "calmar_oos_promedio": 2.46,
+        "n_trades_total": 31
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 2.08,
+          "return_pct": 42.63,
+          "max_dd_pct": 11.57,
+          "n_trades": 8,
+          "cagr": 104.74,
+          "sortino": 3.65,
+          "calmar": 9.06,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 0.86,
+          "return_pct": 16.2,
+          "max_dd_pct": 15.58,
+          "n_trades": 8,
+          "cagr": 34.94,
+          "sortino": 1.49,
+          "calmar": 2.24,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": -1.95,
+          "return_pct": -16.04,
+          "max_dd_pct": 19.5,
+          "n_trades": 6,
+          "cagr": -30.15,
+          "sortino": -1.53,
+          "calmar": -1.55,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 1.24,
+          "return_pct": 14.07,
+          "max_dd_pct": 10.06,
+          "n_trades": 3,
+          "cagr": 30.43,
+          "sortino": 1.89,
+          "calmar": 3.02,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -0.06,
+          "return_pct": -2.61,
+          "max_dd_pct": 11.46,
+          "n_trades": 6,
+          "cagr": -5.15,
+          "sortino": -0.1,
+          "calmar": -0.45,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 3,
+      "sharpe_oos_promedio": 0.43,
+      "dsr_n_trials_12": 0.3096
+    },
+    {
+      "bucket": "riesgo_alto",
+      "strategy": "momentum_breakout",
+      "variante": "chandelier",
+      "atr_stop_multiple": 1.75,
+      "metricas_periodo_completo": {
+        "cagr_oos_promedio": 59.64,
+        "max_dd_oos_promedio": 15.83,
+        "sortino_oos_promedio": 1.45,
+        "calmar_oos_promedio": 4.46,
+        "n_trades_total": 29
+      },
+      "ventanas_oos": [
+        {
+          "sharpe": 3.24,
+          "return_pct": 77.98,
+          "max_dd_pct": 14.29,
+          "n_trades": 5,
+          "cagr": 220.05,
+          "sortino": 5.16,
+          "calmar": 15.39,
+          "window": 1,
+          "test_start": "2025-02-04",
+          "test_end": "2025-08-04"
+        },
+        {
+          "sharpe": 1.69,
+          "return_pct": 43.11,
+          "max_dd_pct": 17.26,
+          "n_trades": 6,
+          "cagr": 104.51,
+          "sortino": 2.86,
+          "calmar": 6.05,
+          "window": 2,
+          "test_start": "2025-06-04",
+          "test_end": "2025-12-04"
+        },
+        {
+          "sharpe": -2.24,
+          "return_pct": -18.78,
+          "max_dd_pct": 21.63,
+          "n_trades": 6,
+          "cagr": -34.74,
+          "sortino": -1.74,
+          "calmar": -1.61,
+          "window": 3,
+          "test_start": "2025-10-04",
+          "test_end": "2026-04-04"
+        },
+        {
+          "sharpe": 1.11,
+          "return_pct": 12.69,
+          "max_dd_pct": 7.78,
+          "n_trades": 4,
+          "cagr": 27.27,
+          "sortino": 1.71,
+          "calmar": 3.5,
+          "window": 4,
+          "test_start": "2026-02-04",
+          "test_end": "2026-08-04"
+        },
+        {
+          "sharpe": -0.47,
+          "return_pct": -9.95,
+          "max_dd_pct": 18.17,
+          "n_trades": 8,
+          "cagr": -18.87,
+          "sortino": -0.73,
+          "calmar": -1.04,
+          "window": 5,
+          "test_start": "2026-06-04",
+          "test_end": "2026-12-04"
+        }
+      ],
+      "ventanas_positivas": 3,
+      "sharpe_oos_promedio": 0.67,
+      "dsr_n_trials_12": 0.5348
+    }
+  ]
+}
