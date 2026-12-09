@@ -3484,5 +3484,172 @@
       }
     },
     "alertas": []
+  },
+  {
+    "date": "2026-12-09",
+    "buckets": {
+      "largo_plazo": {
+        "date": "2026-12-09",
+        "equity": 411.67,
+        "cash": 83.92,
+        "unrealized_pnl": 0.05,
+        "open_count": 2,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -3.93,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [
+          {
+            "symbol": "SPY",
+            "strategy": "time_series_momentum",
+            "reason": "capital_insuficiente",
+            "entry_price": 724.79,
+            "stop_price": 682.07,
+            "risk_per_share": 42.72,
+            "risk_amount": 8.23,
+            "shares_calculadas": 0,
+            "costo_estimado": 0.0
+          },
+          {
+            "symbol": "VTI",
+            "strategy": "time_series_momentum",
+            "reason": "capital_insuficiente",
+            "entry_price": 358.07,
+            "stop_price": 337.48,
+            "risk_per_share": 20.59,
+            "risk_amount": 8.23,
+            "shares_calculadas": 0,
+            "costo_estimado": 0.0
+          },
+          {
+            "symbol": "DIA",
+            "strategy": "time_series_momentum",
+            "reason": "capital_insuficiente",
+            "entry_price": 507.41,
+            "stop_price": 483.38,
+            "risk_per_share": 24.03,
+            "risk_amount": 8.23,
+            "shares_calculadas": 0,
+            "costo_estimado": 0.0
+          },
+          {
+            "symbol": "EFA",
+            "strategy": "time_series_momentum",
+            "reason": "efectivo_insuficiente",
+            "entry_price": 101.57,
+            "stop_price": 97.81,
+            "risk_per_share": 3.76,
+            "risk_amount": 8.23,
+            "shares_calculadas": 2,
+            "costo_estimado": 203.33
+          },
+          {
+            "symbol": "EWJ",
+            "strategy": "time_series_momentum",
+            "reason": "efectivo_insuficiente",
+            "entry_price": 89.62,
+            "stop_price": 84.51,
+            "risk_per_share": 5.11,
+            "risk_amount": 8.23,
+            "shares_calculadas": 1,
+            "costo_estimado": 89.71
+          },
+          {
+            "symbol": "SHY",
+            "strategy": "time_series_momentum",
+            "reason": "efectivo_insuficiente",
+            "entry_price": 81.29,
+            "stop_price": 80.9,
+            "risk_per_share": 0.39,
+            "risk_amount": 8.23,
+            "shares_calculadas": 21,
+            "costo_estimado": 1708.69
+          },
+          {
+            "symbol": "DBC",
+            "strategy": "time_series_momentum",
+            "reason": "efectivo_insuficiente",
+            "entry_price": 29.73,
+            "stop_price": 28.56,
+            "risk_per_share": 1.17,
+            "risk_amount": 8.23,
+            "shares_calculadas": 7,
+            "costo_estimado": 208.32
+          },
+          {
+            "symbol": "USO",
+            "strategy": "time_series_momentum",
+            "reason": "capital_insuficiente",
+            "entry_price": 138.9,
+            "stop_price": 126.48,
+            "risk_per_share": 12.42,
+            "risk_amount": 8.23,
+            "shares_calculadas": 0,
+            "costo_estimado": 0.0
+          }
+        ],
+        "daily_loss_pct": 0.13,
+        "drawdown_pct": 5.46,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      },
+      "mediano_plazo": {
+        "date": "2026-12-09",
+        "equity": 354.67,
+        "cash": 53.64,
+        "unrealized_pnl": -1.24,
+        "open_count": 3,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -3.49,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": 0.2,
+        "drawdown_pct": 3.96,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      },
+      "riesgo_alto": {
+        "date": "2026-12-09",
+        "equity": 243.57,
+        "cash": 27.18,
+        "unrealized_pnl": 35.09,
+        "open_count": 3,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": 15.09,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": 0.69,
+        "drawdown_pct": 0.69,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      },
+      "benchmark_diversificado": {
+        "date": "2026-12-09",
+        "equity": 1656.78,
+        "cash": 1656.78,
+        "unrealized_pnl": 0.0,
+        "open_count": 0,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -1.57,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": -0.03,
+        "drawdown_pct": 1.57,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      }
+    },
+    "alertas": []
   }
 ]
