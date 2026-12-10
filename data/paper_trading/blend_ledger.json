@@ -178,5 +178,15 @@
     "precio": 132.2102,
     "shares": 1.440814,
     "motivo": "financia la compra de VNQ"
+  },
+  {
+    "bucket": "mediano_plazo",
+    "fecha": "2026-12-10",
+    "tipo": "compra",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 109.8,
+    "precio": 134.5945,
+    "shares": 0.815798,
+    "motivo": "producto de cerrar XLF"
   }
 ]

@@ -94,24 +94,24 @@
     ],
     "day_start_equity": 413.96074041744885,
     "day_start_date": "2026-12-10",
-    "daily_loss_tripped_today": false,
+    "daily_loss_tripped_today": true,
     "peak_equity": 435.43098527618366,
-    "last_equity": 412.2835687304905,
+    "last_equity": 405.8235772754124,
     "blend_last_price": 134.5945015047107,
     "blend_last_date": "2026-12-10",
     "blend_last_components": {
       "SPY": 725.5,
       "GLD": 345.94000244140625
     },
-    "suspended": false,
-    "suspended_reason": null,
-    "suspended_since": null
+    "suspended": true,
+    "suspended_reason": "Drawdown 6.8% alcanzó el límite de revisión (6%)",
+    "suspended_since": "2026-12-10"
   },
   "mediano_plazo": {
     "starting_capital": 367.5,
     "start_date": "2026-10-31",
     "cash": 0.0,
-    "bench_shares": 0.3981809794333345,
+    "bench_shares": 1.2139786208803767,
     "open_positions": [
       {
         "symbol": "XLP",
@@ -120,15 +120,6 @@
         "entry_price": 92.03,
         "stop_price": 89.80159950256348,
         "shares": 1
-      },
-      {
-        "symbol": "XLF",
-        "strategy": "trend_following",
-        "entry_date": "2026-11-17",
-        "entry_price": 57.13,
-        "stop_price": 54.95589433397566,
-        "initial_stop_price": 54.35,
-        "shares": 2
       },
       {
         "symbol": "KO",
@@ -192,13 +183,27 @@
         "pnl": 1.35,
         "pnl_pct": 1.43,
         "reason": "stop_hit"
+      },
+      {
+        "symbol": "XLF",
+        "strategy": "trend_following",
+        "entry_date": "2026-11-17",
+        "entry_price": 57.13,
+        "stop_price": 54.95589433397566,
+        "initial_stop_price": 54.35,
+        "shares": 2,
+        "exit_date": "2026-12-10",
+        "exit_price": 54.96,
+        "pnl": -4.46,
+        "pnl_pct": -3.9,
+        "reason": "stop_hit"
       }
     ],
     "day_start_equity": 353.5059039393735,
     "day_start_date": "2026-12-10",
     "daily_loss_tripped_today": false,
     "peak_equity": 369.27973439817663,
-    "last_equity": 352.0979676889051,
+    "last_equity": 348.4848512820556,
     "blend_last_price": 134.5945015047107,
     "blend_last_date": "2026-12-10",
     "blend_last_components": {
@@ -245,7 +250,7 @@
     "day_start_date": "2026-12-10",
     "daily_loss_tripped_today": false,
     "peak_equity": 245.26715858897535,
-    "last_equity": 238.325596592497,
+    "last_equity": 235.96559216744816,
     "blend_last_price": 133.63591614988817,
     "blend_last_date": "2026-12-10",
     "blend_last_components": {
