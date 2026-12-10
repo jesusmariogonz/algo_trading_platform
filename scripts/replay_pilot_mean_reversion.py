@@ -47,12 +47,40 @@ def correr(modulo, universo_completo, fechas, tmp):
     return dias, estado
 
 
+def sembrar_b(estado, destino, a, fechas, universo):
+    """Escribe el estado REAL del piloto B con el replay, marcando cada día como reconstruido
+    (no fue una corrida real), y exporta el dashboard con precios al cierre de `--hasta`."""
+    if destino.exists():
+        raise SystemExit(f"{destino} ya existe: no se sobrescribe un estado real. Bórralo a mano si es lo que quieres.")
+    nota = (f"Del {fechas[0]} al {fechas[-1]} los datos son una RECONSTRUCCIÓN RETROACTIVA (simulación con datos "
+            "truncados a cada día), no corridas reales; desde el día siguiente son corridas diarias reales.")
+    for h in estado["daily_history"]:
+        h["origen"] = "reconstruido"
+    for sd in estado.get("senales_diarias", []):
+        sd["origen"] = "reconstruido"
+    estado["reconstruido"] = {"desde": fechas[0], "hasta": fechas[-1], "nota": nota}
+    estado["start_date"] = fechas[0]
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(json.dumps(estado, indent=2, ensure_ascii=False))
+    corte = pd.Timestamp(fechas[-1])
+    trunc = {s: df[df["date"] <= corte].reset_index(drop=True) for s, df in universo.items()}
+    pb.STATE_PATH = destino
+    pb.load_universe = lambda symbols=None: trunc
+    salida = pb.exportar_dashboard(Path(a.sembrar_b))
+    salida["reconstruido"] = estado["reconstruido"]
+    Path(a.sembrar_b).write_text(json.dumps(salida, indent=2, ensure_ascii=False))
+    print(f"sembrado: {destino} y {a.sembrar_b}")
+    pb.STATE_PATH = Path(tempfile.gettempdir()) / "pilot_b_replay_tmp.json"  # que el resto del replay no toque el real
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--desde", required=True)
     ap.add_argument("--hasta", required=True)
     ap.add_argument("--json")
+    ap.add_argument("--sembrar-b", metavar="DASHBOARD_JSON", help="siembra el estado REAL del piloto B con el replay (marcado como reconstruido) y exporta su dashboard a esa ruta")
     a = ap.parse_args()
+    estado_real_b = pb.STATE_PATH
 
     universo = load_universe(symbols=pa.read_universe_file(pa.UNIVERSE_FILE) + ["SPY"])
     spy = universo["SPY"].set_index("date")["close"]
@@ -64,6 +92,8 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         for nombre, mod in (("A (estrategia original)", pa), ("B (variante: entrada con prioridad)", pb)):
             dias, estado = correr(mod, universo_sin_spy_extra, fechas, tmp)
+            if mod is pb and a.sembrar_b:
+                sembrar_b(estado, estado_real_b, a, fechas, universo)
             last = universo_sin_spy_extra
             abiertas = []
             for p in estado["open_positions"]:
