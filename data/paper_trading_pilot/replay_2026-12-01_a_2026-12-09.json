@@ -1,0 +1,182 @@
+{
+  "desde": "2026-12-01",
+  "hasta": "2026-12-09",
+  "fechas": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "pilotos": {
+    "A (estrategia original)": {
+      "equity_final": 1000.0,
+      "retorno_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "entradas": 0,
+      "cerradas": [],
+      "abiertas": [],
+      "efectivo": 1000.0,
+      "historial": [
+        [
+          "2026-12-01",
+          1000.0,
+          0
+        ],
+        [
+          "2026-12-02",
+          1000.0,
+          0
+        ],
+        [
+          "2026-12-03",
+          1000.0,
+          0
+        ],
+        [
+          "2026-12-04",
+          1000.0,
+          0
+        ],
+        [
+          "2026-12-07",
+          1000.0,
+          0
+        ],
+        [
+          "2026-12-08",
+          1000.0,
+          0
+        ],
+        [
+          "2026-12-09",
+          1000.0,
+          0
+        ]
+      ]
+    },
+    "B (variante: entrada con prioridad)": {
+      "equity_final": 1007.97,
+      "retorno_pct": 0.8,
+      "max_drawdown_pct": 0.9,
+      "entradas": 7,
+      "cerradas": [
+        {
+          "symbol": "KO",
+          "entrada": "2026-12-01",
+          "salida": "2026-12-04",
+          "razon": "rsi_recupero",
+          "pnl_usd": 7.77,
+          "pnl_pct": 1.65
+        },
+        {
+          "symbol": "ABBV",
+          "entrada": "2026-12-01",
+          "salida": "2026-12-04",
+          "razon": "rsi_recupero",
+          "pnl_usd": 4.15,
+          "pnl_pct": 1.46
+        },
+        {
+          "symbol": "AAPL",
+          "entrada": "2026-12-04",
+          "salida": "2026-12-08",
+          "razon": "rsi_recupero",
+          "pnl_usd": 7.48,
+          "pnl_pct": 2.16
+        }
+      ],
+      "abiertas": [
+        {
+          "symbol": "XLY",
+          "entry_date": "2026-12-07",
+          "entry_price": 117.45,
+          "stop_price": 111.74,
+          "shares": 3,
+          "sesiones": 2,
+          "rsi_2_entrada": 3.95,
+          "ultima_fecha": "2026-12-09",
+          "ultimo": 116.71,
+          "pnl_usd": -2.22
+        },
+        {
+          "symbol": "LYFT",
+          "entry_date": "2026-12-07",
+          "entry_price": 16.57,
+          "stop_price": 14.84,
+          "shares": 11,
+          "sesiones": 2,
+          "rsi_2_entrada": 5.8,
+          "ultima_fecha": "2026-12-09",
+          "ultimo": 15.76,
+          "pnl_usd": -8.91
+        },
+        {
+          "symbol": "W",
+          "entry_date": "2026-12-08",
+          "entry_price": 93.55,
+          "stop_price": 84.32285635811942,
+          "shares": 1,
+          "sesiones": 1,
+          "rsi_2_entrada": 4.01,
+          "ultima_fecha": "2026-12-09",
+          "ultimo": 94.95,
+          "pnl_usd": 1.4
+        },
+        {
+          "symbol": "SBUX",
+          "entry_date": "2026-12-08",
+          "entry_price": 108.66,
+          "stop_price": 103.25,
+          "shares": 3,
+          "sesiones": 1,
+          "rsi_2_entrada": 7.13,
+          "ultima_fecha": "2026-12-09",
+          "ultimo": 108.08,
+          "pnl_usd": -1.74
+        }
+      ],
+      "efectivo": 65.29,
+      "historial": [
+        [
+          "2026-12-01",
+          999.25,
+          2
+        ],
+        [
+          "2026-12-02",
+          1003.62,
+          2
+        ],
+        [
+          "2026-12-03",
+          1004.37,
+          2
+        ],
+        [
+          "2026-12-04",
+          1011.56,
+          1
+        ],
+        [
+          "2026-12-07",
+          1014.62,
+          3
+        ],
+        [
+          "2026-12-08",
+          1005.48,
+          4
+        ],
+        [
+          "2026-12-09",
+          1007.97,
+          4
+        ]
+      ]
+    }
+  },
+  "spy_retorno_pct": -1.93
+}
