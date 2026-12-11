@@ -96,7 +96,7 @@
     "day_start_date": "2026-12-11",
     "daily_loss_tripped_today": false,
     "peak_equity": 435.43098527618366,
-    "last_equity": 405.10970028713865,
+    "last_equity": 404.57471188381834,
     "blend_last_price": 131.56265926729358,
     "blend_last_date": "2026-12-11",
     "blend_last_components": {
@@ -111,16 +111,8 @@
     "starting_capital": 367.5,
     "start_date": "2026-10-31",
     "cash": 0.0,
-    "bench_shares": 1.2139786208803767,
+    "bench_shares": 1.8958726963170474,
     "open_positions": [
-      {
-        "symbol": "XLP",
-        "strategy": "trend_following",
-        "entry_date": "2026-11-04",
-        "entry_price": 92.03,
-        "stop_price": 89.80159950256348,
-        "shares": 1
-      },
       {
         "symbol": "KO",
         "strategy": "trend_following",
@@ -197,13 +189,26 @@
         "pnl": -4.46,
         "pnl_pct": -3.9,
         "reason": "stop_hit"
+      },
+      {
+        "symbol": "XLP",
+        "strategy": "trend_following",
+        "entry_date": "2026-11-04",
+        "entry_price": 92.03,
+        "stop_price": 89.80159950256348,
+        "shares": 1,
+        "exit_date": "2026-12-11",
+        "exit_price": 89.8,
+        "pnl": -2.32,
+        "pnl_pct": -2.52,
+        "reason": "stop_hit"
       }
     ],
     "day_start_equity": 348.4848512820556,
     "day_start_date": "2026-12-11",
     "daily_loss_tripped_today": false,
     "peak_equity": 369.27973439817663,
-    "last_equity": 345.6342614550038,
+    "last_equity": 343.6060538649007,
     "blend_last_price": 131.56265926729358,
     "blend_last_date": "2026-12-11",
     "blend_last_components": {
@@ -250,7 +255,7 @@
     "day_start_date": "2026-12-11",
     "daily_loss_tripped_today": false,
     "peak_equity": 245.26715858897535,
-    "last_equity": 234.80389658053977,
+    "last_equity": 232.373896275364,
     "blend_last_price": 130.6256667675612,
     "blend_last_date": "2026-12-11",
     "blend_last_components": {
