@@ -208,5 +208,25 @@
     "precio": 131.6282,
     "shares": 0.708748,
     "motivo": "producto de cerrar KO"
+  },
+  {
+    "bucket": "largo_plazo",
+    "fecha": "2026-12-14",
+    "tipo": "compra",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 131.84,
+    "precio": 131.6282,
+    "shares": 1.001605,
+    "motivo": "producto de cerrar IJR"
+  },
+  {
+    "bucket": "mediano_plazo",
+    "fecha": "2026-12-14",
+    "tipo": "venta",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 104.53,
+    "precio": 131.6282,
+    "shares": 0.794164,
+    "motivo": "financia la compra de SBUX"
   }
 ]
