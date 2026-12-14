@@ -44,6 +44,14 @@
       "drawdown_pct": 0.0,
       "posiciones_abiertas": 0,
       "cerradas_hoy": 0
+    },
+    {
+      "fecha": "2026-12-14",
+      "equity": 1000.0,
+      "retorno_acumulado_pct": 0.0,
+      "drawdown_pct": 0.0,
+      "posiciones_abiertas": 0,
+      "cerradas_hoy": 0
     }
   ],
   "senales_diarias": [
@@ -73,6 +81,12 @@
     },
     {
       "fecha": "2026-12-11",
+      "entradas": [],
+      "salidas": [],
+      "descartadas": []
+    },
+    {
+      "fecha": "2026-12-14",
       "entradas": [],
       "salidas": [],
       "descartadas": []
