@@ -198,5 +198,15 @@
     "precio": 131.5627,
     "shares": 0.681894,
     "motivo": "producto de cerrar XLP"
+  },
+  {
+    "bucket": "mediano_plazo",
+    "fecha": "2026-12-14",
+    "tipo": "compra",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 93.29,
+    "precio": 131.6282,
+    "shares": 0.708748,
+    "motivo": "producto de cerrar KO"
   }
 ]
