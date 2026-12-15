@@ -228,5 +228,35 @@
     "precio": 131.6282,
     "shares": 0.794164,
     "motivo": "financia la compra de SBUX"
+  },
+  {
+    "bucket": "mediano_plazo",
+    "fecha": "2026-12-15",
+    "tipo": "venta",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 129.85,
+    "precio": 130.5799,
+    "shares": 0.994408,
+    "motivo": "financia la compra de DIS"
+  },
+  {
+    "bucket": "riesgo_alto",
+    "fecha": "2026-12-15",
+    "tipo": "compra",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 80.36,
+    "precio": 129.6499,
+    "shares": 0.619839,
+    "motivo": "producto de cerrar DOCU"
+  },
+  {
+    "bucket": "riesgo_alto",
+    "fecha": "2026-12-15",
+    "tipo": "venta",
+    "simbolo": "BLEND_SPY_GLD",
+    "monto_usd": 47.76,
+    "precio": 129.6499,
+    "shares": 0.368359,
+    "motivo": "financia la compra de U"
   }
 ]
