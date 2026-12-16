@@ -10,8 +10,9 @@
       "entry_price": 125.52,
       "stop_price": 121.87,
       "shares": 5,
-      "sesiones": 0,
-      "rsi_2_entrada": 0.4
+      "sesiones": 1,
+      "rsi_2_entrada": 0.4,
+      "ultima_fecha": "2026-12-16"
     },
     {
       "symbol": "WMT",
@@ -19,8 +20,9 @@
       "entry_price": 120.48,
       "stop_price": 115.26,
       "shares": 3,
-      "sesiones": 0,
-      "rsi_2_entrada": 0.74
+      "sesiones": 1,
+      "rsi_2_entrada": 0.74,
+      "ultima_fecha": "2026-12-16"
     }
   ],
   "closed_positions": [],
@@ -30,6 +32,14 @@
       "equity": 999.01,
       "retorno_acumulado_pct": -0.1,
       "drawdown_pct": 0.1,
+      "posiciones_abiertas": 2,
+      "cerradas_hoy": 0
+    },
+    {
+      "fecha": "2026-12-16",
+      "equity": 988.87,
+      "retorno_acumulado_pct": -1.11,
+      "drawdown_pct": 1.11,
       "posiciones_abiertas": 2,
       "cerradas_hoy": 0
     }
@@ -220,6 +230,105 @@
           "shares_calculadas": 5,
           "costo_estimado": 265.52,
           "rsi_2": 9.71
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-16",
+      "candidatas": 13,
+      "entradas": [],
+      "salidas": [],
+      "descartadas": [
+        {
+          "symbol": "XLP",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 7,
+          "costo_estimado": 614.65,
+          "rsi_2": 0.48
+        },
+        {
+          "symbol": "LMT",
+          "reason": "capital_insuficiente",
+          "shares_calculadas": 0,
+          "costo_estimado": 0.0,
+          "rsi_2": 0.63
+        },
+        {
+          "symbol": "MRK",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 3,
+          "costo_estimado": 403.21,
+          "rsi_2": 0.7
+        },
+        {
+          "symbol": "AAPL",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 1,
+          "costo_estimado": 326.9,
+          "rsi_2": 1.6
+        },
+        {
+          "symbol": "HD",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 1,
+          "costo_estimado": 328.87,
+          "rsi_2": 2.17
+        },
+        {
+          "symbol": "LLY",
+          "reason": "capital_insuficiente",
+          "shares_calculadas": 0,
+          "costo_estimado": 0.0,
+          "rsi_2": 2.61
+        },
+        {
+          "symbol": "KO",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 6,
+          "costo_estimado": 559.4,
+          "rsi_2": 3.1
+        },
+        {
+          "symbol": "DIS",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 3,
+          "costo_estimado": 379.1,
+          "rsi_2": 3.15
+        },
+        {
+          "symbol": "U",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 3,
+          "costo_estimado": 139.43,
+          "rsi_2": 3.6
+        },
+        {
+          "symbol": "RTX",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 2,
+          "costo_estimado": 393.61,
+          "rsi_2": 3.89
+        },
+        {
+          "symbol": "PENN",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 15,
+          "costo_estimado": 268.17,
+          "rsi_2": 4.23
+        },
+        {
+          "symbol": "COST",
+          "reason": "capital_insuficiente",
+          "shares_calculadas": 0,
+          "costo_estimado": 0.0,
+          "rsi_2": 8.51
+        },
+        {
+          "symbol": "JNJ",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 1,
+          "costo_estimado": 253.75,
+          "rsi_2": 8.55
         }
       ]
     }
