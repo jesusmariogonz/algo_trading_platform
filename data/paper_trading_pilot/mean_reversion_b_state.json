@@ -2,7 +2,7 @@
   "variante": "B — entrada con prioridad + salida por RSI(2)>70 / stop ATR / 15 sesiones (exploratoria)",
   "starting_capital": 1000.0,
   "start_date": "2026-12-01",
-  "cash": 70.9,
+  "cash": 24.64,
   "open_positions": [
     {
       "symbol": "XLY",
@@ -10,19 +10,9 @@
       "entry_price": 117.45,
       "stop_price": 111.74,
       "shares": 3,
-      "sesiones": 6,
+      "sesiones": 7,
       "rsi_2_entrada": 3.95,
-      "ultima_fecha": "2026-12-15"
-    },
-    {
-      "symbol": "W",
-      "entry_date": "2026-12-08",
-      "entry_price": 93.55,
-      "stop_price": 84.32285635811942,
-      "shares": 1,
-      "sesiones": 5,
-      "rsi_2_entrada": 4.01,
-      "ultima_fecha": "2026-12-15"
+      "ultima_fecha": "2026-12-16"
     },
     {
       "symbol": "SBUX",
@@ -30,18 +20,28 @@
       "entry_price": 102.86,
       "stop_price": 99.66841561453683,
       "shares": 3,
-      "sesiones": 2,
+      "sesiones": 3,
       "rsi_2_entrada": 0.22,
-      "ultima_fecha": "2026-12-15"
+      "ultima_fecha": "2026-12-16"
     },
     {
       "symbol": "DOCU",
       "entry_date": "2026-12-15",
       "entry_price": 79.16,
-      "stop_price": 69.97,
+      "stop_price": 71.6827152797154,
       "shares": 2,
+      "sesiones": 1,
+      "rsi_2_entrada": 3.92,
+      "ultima_fecha": "2026-12-16"
+    },
+    {
+      "symbol": "U",
+      "entry_date": "2026-12-16",
+      "entry_price": 46.48,
+      "stop_price": 40.71,
+      "shares": 3,
       "sesiones": 0,
-      "rsi_2_entrada": 3.92
+      "rsi_2_entrada": 3.6
     }
   ],
   "closed_positions": [
@@ -119,6 +119,21 @@
       "pnl": -19.19,
       "pnl_pct": -10.53,
       "reason": "stop_hit"
+    },
+    {
+      "symbol": "W",
+      "entry_date": "2026-12-08",
+      "entry_price": 93.55,
+      "stop_price": 84.32285635811942,
+      "shares": 1,
+      "sesiones": 6,
+      "rsi_2_entrada": 4.01,
+      "ultima_fecha": "2026-12-16",
+      "exit_date": "2026-12-16",
+      "exit_price": 93.26,
+      "pnl": -0.38,
+      "pnl_pct": -0.41,
+      "reason": "rsi_recupero"
     }
   ],
   "daily_history": [
@@ -214,6 +229,14 @@
       "equity": 967.68,
       "retorno_acumulado_pct": -3.23,
       "drawdown_pct": 4.63,
+      "posiciones_abiertas": 4,
+      "cerradas_hoy": 1
+    },
+    {
+      "fecha": "2026-12-16",
+      "equity": 967.55,
+      "retorno_acumulado_pct": -3.25,
+      "drawdown_pct": 4.64,
       "posiciones_abiertas": 4,
       "cerradas_hoy": 1
     }
@@ -1099,6 +1122,138 @@
           "shares_calculadas": 5,
           "costo_estimado": 265.52,
           "rsi_2": 9.71
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-16",
+      "candidatas": 15,
+      "entradas": [
+        {
+          "symbol": "U",
+          "entry_date": "2026-12-16",
+          "entry_price": 46.48,
+          "stop_price": 40.71,
+          "shares": 3,
+          "sesiones": 0,
+          "rsi_2_entrada": 3.6
+        }
+      ],
+      "salidas": [
+        {
+          "symbol": "W",
+          "entry_date": "2026-12-08",
+          "entry_price": 93.55,
+          "stop_price": 84.32285635811942,
+          "shares": 1,
+          "sesiones": 6,
+          "rsi_2_entrada": 4.01,
+          "ultima_fecha": "2026-12-16",
+          "exit_date": "2026-12-16",
+          "exit_price": 93.26,
+          "pnl": -0.38,
+          "pnl_pct": -0.41,
+          "reason": "rsi_recupero"
+        }
+      ],
+      "descartadas": [
+        {
+          "symbol": "DUK",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 5,
+          "costo_estimado": 620.22,
+          "rsi_2": 0.17
+        },
+        {
+          "symbol": "WMT",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 3,
+          "costo_estimado": 358.65,
+          "rsi_2": 0.47
+        },
+        {
+          "symbol": "XLP",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 7,
+          "costo_estimado": 614.65,
+          "rsi_2": 0.48
+        },
+        {
+          "symbol": "LMT",
+          "reason": "capital_insuficiente",
+          "shares_calculadas": 0,
+          "costo_estimado": 0.0,
+          "rsi_2": 0.63
+        },
+        {
+          "symbol": "MRK",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 3,
+          "costo_estimado": 403.21,
+          "rsi_2": 0.7
+        },
+        {
+          "symbol": "AAPL",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 1,
+          "costo_estimado": 326.9,
+          "rsi_2": 1.6
+        },
+        {
+          "symbol": "HD",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 1,
+          "costo_estimado": 328.87,
+          "rsi_2": 2.17
+        },
+        {
+          "symbol": "LLY",
+          "reason": "capital_insuficiente",
+          "shares_calculadas": 0,
+          "costo_estimado": 0.0,
+          "rsi_2": 2.61
+        },
+        {
+          "symbol": "KO",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 6,
+          "costo_estimado": 559.4,
+          "rsi_2": 3.1
+        },
+        {
+          "symbol": "DIS",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 3,
+          "costo_estimado": 379.1,
+          "rsi_2": 3.15
+        },
+        {
+          "symbol": "RTX",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 2,
+          "costo_estimado": 393.61,
+          "rsi_2": 3.89
+        },
+        {
+          "symbol": "PENN",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 15,
+          "costo_estimado": 268.17,
+          "rsi_2": 4.23
+        },
+        {
+          "symbol": "COST",
+          "reason": "capital_insuficiente",
+          "shares_calculadas": 0,
+          "costo_estimado": 0.0,
+          "rsi_2": 8.51
+        },
+        {
+          "symbol": "JNJ",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 1,
+          "costo_estimado": 253.75,
+          "rsi_2": 8.55
         }
       ]
     }
