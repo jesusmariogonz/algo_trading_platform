@@ -4195,5 +4195,83 @@
       }
     },
     "alertas": []
+  },
+  {
+    "date": "2026-12-16",
+    "buckets": {
+      "largo_plazo": {
+        "date": "2026-12-16",
+        "equity": 398.21,
+        "cash": 209.59,
+        "unrealized_pnl": -1.88,
+        "open_count": 1,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -7.07,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": 0.79,
+        "drawdown_pct": 8.55,
+        "daily_loss_breaker_tripped": false,
+        "suspended": true,
+        "suspended_reason": "Drawdown 6.8% alcanzó el límite de revisión (6%)",
+        "newly_suspended_today": false
+      },
+      "mediano_plazo": {
+        "date": "2026-12-16",
+        "equity": 331.66,
+        "cash": 105.28,
+        "unrealized_pnl": -8.0,
+        "open_count": 2,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -9.75,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": 2.22,
+        "drawdown_pct": 10.19,
+        "daily_loss_breaker_tripped": true,
+        "suspended": true,
+        "suspended_reason": "Drawdown 10.2% alcanzó el límite de revisión (10%)",
+        "newly_suspended_today": true
+      },
+      "riesgo_alto": {
+        "date": "2026-12-16",
+        "equity": 230.17,
+        "cash": 58.24,
+        "unrealized_pnl": 18.88,
+        "open_count": 3,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": 8.76,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": 0.8,
+        "drawdown_pct": 6.15,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      },
+      "benchmark_diversificado": {
+        "date": "2026-12-16",
+        "equity": 1614.31,
+        "cash": 1614.31,
+        "unrealized_pnl": 0.0,
+        "open_count": 0,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -4.09,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": 0.89,
+        "drawdown_pct": 4.09,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      }
+    },
+    "alertas": []
   }
 ]
