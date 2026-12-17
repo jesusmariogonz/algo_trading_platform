@@ -4285,5 +4285,95 @@
       }
     },
     "alertas": []
+  },
+  {
+    "date": "2026-12-17",
+    "buckets": {
+      "largo_plazo": {
+        "date": "2026-12-17",
+        "equity": 403.19,
+        "cash": 213.05,
+        "unrealized_pnl": -0.36,
+        "open_count": 1,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -5.91,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": -0.98,
+        "drawdown_pct": 7.4,
+        "daily_loss_breaker_tripped": false,
+        "suspended": true,
+        "suspended_reason": "Drawdown 6.8% alcanzó el límite de revisión (6%)",
+        "newly_suspended_today": false
+      },
+      "mediano_plazo": {
+        "date": "2026-12-17",
+        "equity": 334.32,
+        "cash": 107.02,
+        "unrealized_pnl": -7.08,
+        "open_count": 2,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -9.03,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": -0.66,
+        "drawdown_pct": 9.47,
+        "daily_loss_breaker_tripped": false,
+        "suspended": true,
+        "suspended_reason": "Drawdown 10.2% alcanzó el límite de revisión (10%)",
+        "newly_suspended_today": false
+      },
+      "riesgo_alto": {
+        "date": "2026-12-17",
+        "equity": 230.41,
+        "cash": 59.2,
+        "unrealized_pnl": 18.16,
+        "open_count": 3,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": 8.87,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [
+          {
+            "symbol": "WOLF",
+            "strategy": "momentum_breakout",
+            "reason": "efectivo_insuficiente",
+            "entry_price": 28.55,
+            "stop_price": 24.79,
+            "risk_per_share": 3.76,
+            "risk_amount": 11.52,
+            "shares_calculadas": 3,
+            "costo_estimado": 85.74
+          }
+        ],
+        "daily_loss_pct": -0.06,
+        "drawdown_pct": 6.06,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      },
+      "benchmark_diversificado": {
+        "date": "2026-12-17",
+        "equity": 1631.5,
+        "cash": 1631.5,
+        "unrealized_pnl": 0.0,
+        "open_count": 0,
+        "closed_today": 0,
+        "realized_pnl_today": 0,
+        "cumulative_return_pct": -3.07,
+        "closed_today_detail": [],
+        "discarded_candidates_today": [],
+        "daily_loss_pct": -1.06,
+        "drawdown_pct": 3.07,
+        "daily_loss_breaker_tripped": false,
+        "suspended": false,
+        "suspended_reason": null,
+        "newly_suspended_today": false
+      }
+    },
+    "alertas": []
   }
 ]
