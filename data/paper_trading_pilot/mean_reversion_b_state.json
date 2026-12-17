@@ -2,27 +2,17 @@
   "variante": "B — entrada con prioridad + salida por RSI(2)>70 / stop ATR / 15 sesiones (exploratoria)",
   "starting_capital": 1000.0,
   "start_date": "2026-12-01",
-  "cash": 24.64,
+  "cash": 117.2,
   "open_positions": [
-    {
-      "symbol": "XLY",
-      "entry_date": "2026-12-07",
-      "entry_price": 117.45,
-      "stop_price": 111.74,
-      "shares": 3,
-      "sesiones": 7,
-      "rsi_2_entrada": 3.95,
-      "ultima_fecha": "2026-12-16"
-    },
     {
       "symbol": "SBUX",
       "entry_date": "2026-12-11",
       "entry_price": 102.86,
       "stop_price": 99.66841561453683,
       "shares": 3,
-      "sesiones": 3,
+      "sesiones": 4,
       "rsi_2_entrada": 0.22,
-      "ultima_fecha": "2026-12-16"
+      "ultima_fecha": "2026-12-17"
     },
     {
       "symbol": "DOCU",
@@ -30,18 +20,28 @@
       "entry_price": 79.16,
       "stop_price": 71.6827152797154,
       "shares": 2,
-      "sesiones": 1,
+      "sesiones": 2,
       "rsi_2_entrada": 3.92,
-      "ultima_fecha": "2026-12-16"
+      "ultima_fecha": "2026-12-17"
     },
     {
       "symbol": "U",
       "entry_date": "2026-12-16",
       "entry_price": 46.48,
-      "stop_price": 40.71,
+      "stop_price": 41.75728389195034,
       "shares": 3,
+      "sesiones": 1,
+      "rsi_2_entrada": 3.6,
+      "ultima_fecha": "2026-12-17"
+    },
+    {
+      "symbol": "JNJ",
+      "entry_date": "2026-12-17",
+      "entry_price": 253.17,
+      "stop_price": 241.14,
+      "shares": 1,
       "sesiones": 0,
-      "rsi_2_entrada": 3.6
+      "rsi_2_entrada": 6.99
     }
   ],
   "closed_positions": [
@@ -133,6 +133,21 @@
       "exit_price": 93.26,
       "pnl": -0.38,
       "pnl_pct": -0.41,
+      "reason": "rsi_recupero"
+    },
+    {
+      "symbol": "XLY",
+      "entry_date": "2026-12-07",
+      "entry_price": 117.45,
+      "stop_price": 111.74,
+      "shares": 3,
+      "sesiones": 8,
+      "rsi_2_entrada": 3.95,
+      "ultima_fecha": "2026-12-17",
+      "exit_date": "2026-12-17",
+      "exit_price": 115.36,
+      "pnl": -6.62,
+      "pnl_pct": -1.88,
       "reason": "rsi_recupero"
     }
   ],
@@ -237,6 +252,14 @@
       "equity": 967.55,
       "retorno_acumulado_pct": -3.25,
       "drawdown_pct": 4.64,
+      "posiciones_abiertas": 4,
+      "cerradas_hoy": 1
+    },
+    {
+      "fecha": "2026-12-17",
+      "equity": 977.21,
+      "retorno_acumulado_pct": -2.28,
+      "drawdown_pct": 3.69,
       "posiciones_abiertas": 4,
       "cerradas_hoy": 1
     }
@@ -1254,6 +1277,68 @@
           "shares_calculadas": 1,
           "costo_estimado": 253.75,
           "rsi_2": 8.55
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-17",
+      "candidatas": 5,
+      "entradas": [
+        {
+          "symbol": "JNJ",
+          "entry_date": "2026-12-17",
+          "entry_price": 253.17,
+          "stop_price": 241.14,
+          "shares": 1,
+          "sesiones": 0,
+          "rsi_2_entrada": 6.99
+        }
+      ],
+      "salidas": [
+        {
+          "symbol": "XLY",
+          "entry_date": "2026-12-07",
+          "entry_price": 117.45,
+          "stop_price": 111.74,
+          "shares": 3,
+          "sesiones": 8,
+          "rsi_2_entrada": 3.95,
+          "ultima_fecha": "2026-12-17",
+          "exit_date": "2026-12-17",
+          "exit_price": 115.36,
+          "pnl": -6.62,
+          "pnl_pct": -1.88,
+          "reason": "rsi_recupero"
+        }
+      ],
+      "descartadas": [
+        {
+          "symbol": "KO",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 6,
+          "costo_estimado": 557.3,
+          "rsi_2": 1.51
+        },
+        {
+          "symbol": "LLY",
+          "reason": "capital_insuficiente",
+          "shares_calculadas": 0,
+          "costo_estimado": 0.0,
+          "rsi_2": 1.87
+        },
+        {
+          "symbol": "RTX",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 2,
+          "costo_estimado": 393.57,
+          "rsi_2": 3.86
+        },
+        {
+          "symbol": "DIS",
+          "reason": "efectivo_insuficiente",
+          "shares_calculadas": 3,
+          "costo_estimado": 379.49,
+          "rsi_2": 9.76
         }
       ]
     }
